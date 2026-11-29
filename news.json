@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "articles": [
+    {
+      "title": "Alberta passes captive ownership and contractor reforms in Bill 41",
+      "date": "2026-11-27",
+      "source": "Captive Insurance Times",
+      "category": "Canadian Domiciles",
+      "summary": "Alberta's Bill 41 passed third reading on November 25, letting parents own just over 50% of a pure captive and opening coverage to contractors; it awaits royal assent and proclamation.",
+      "url": "https://www.captiveinsurancetimes.com/captiveinsurancenews/industryarticle.php?article_id=10784"
+    },
+    {
+      "title": "Barbados At 60: From Captive Pioneer To Global Insurance Jurisdiction",
+      "date": "2026-11-23",
+      "source": "IFC Review",
+      "category": "Offshore Domiciles",
+      "summary": "Barbados had 281 insurance registrants, including 158 pure captives, at September 30, 2026, with Canada its main source market at 51%, supported by treaty access and segregated cell legislation.",
+      "url": "https://www.ifcreview.com/articles/2026/november/barbados-at-60-from-captive-pioneer-to-global-insurance-jurisdiction/"
+    },
     {
       "title": "Transfer pricing: can your captive show its working?",
       "date": "2026-11-20",
@@ -18,12 +34,12 @@
       "url": "https://www.blg.com/en/insights/2026/11/bill-41-introduces-major-updates-for-alberta-captives"
     },
     {
-      "title": "The Case for a Captive-First Mentality and the Cayman Advantage",
-      "date": "2026-11-19",
-      "source": "Captive.com",
+      "title": "Captives: The evolution of risk financing",
+      "date": "2026-11-18",
+      "source": "Canadian Underwriter",
       "category": "Offshore Domiciles",
-      "summary": "IMAC's Kevin Poole urges owners to set captive retentions before renewal; CIMA Q3 2026 data show 337 pure and 149 group captives among 720 Cayman insurers, with rent-a-cell entry options.",
-      "url": "https://www.captive.com/news/the-case-for-a-captive-first-mentality-and-the-cayman-advantage"
+      "summary": "IMAC's Kevin Poole explains why Cayman still attracts Canadian captive owners, urging capital set to actual exposures and specialist Canadian tax advice, since Cayman's zero tax doesn't settle Canadian taxation.",
+      "url": "https://canadianunderwriter.ca/news/risk/captives-the-evolution-of-risk-financing/"
     },
     {
       "title": "AM Best Report Outlines Rating Considerations for Captive Insurers",
@@ -32,22 +48,6 @@
       "category": "Market Trends",
       "summary": "AM Best's new FAQ explains how it rates captives and cell companies, applying a weakest-link test to unincorporated cells and generally capping captive business profile assessments at Neutral.",
       "url": "https://www.captive.com/news/am-best-report-outlines-rating-considerations-for-captive-insurers"
-    },
-    {
-      "title": "BMA licences one new captive in October",
-      "date": "2026-11-11",
-      "source": "Captive Review",
-      "category": "Offshore Domiciles",
-      "summary": "Bermuda licensed one captive-class insurer in October, Class A long-term captive Project Pearl ISAC Ltd, bringing 2026 captive-class formations to eight through the first 10 months.",
-      "url": "https://captivereview.com/news/bma-licences-one-new-captive-in-october/"
-    },
-    {
-      "title": "Why some Canadian companies are bringing captive risks home to Alberta",
-      "date": "2026-10-30",
-      "source": "Canadian Underwriter",
-      "category": "Canadian Domiciles",
-      "summary": "Hub International says Canadian firms are redomiciling captive risks from offshore to Alberta, citing flexible rules now allowing surety, lower premiums, and better tax outcomes than offshore captives taxed under FAPI.",
-      "url": "https://canadianunderwriter.ca/news/industry/why-some-canadian-companies-are-bringing-captive-risks-home-to-alberta/"
     }
   ]
 }
