@@ -154,6 +154,15 @@ function statDisplay(domicile) {
             otherFallback: 'The stored total is captive reinsurers only',
         };
     }
+    if (domicile.slug === 'british-virgin-islands') {
+        return {
+            total: 'Captive insurers at year-end 2024',
+            newLabel: 'New licences, each year 2021-2024',
+            exitLabel: 'Discontinued in 2024',
+            pureFallback: 'Not classified as pure or group (regulator correspondence, November 2026)',
+            groupFallback: 'Not classified as pure or group (regulator correspondence, November 2026)',
+        };
+    }
     if (domicile.slug === 'british-columbia') {
         return {
             pureLabel: 'Pure Captives',
