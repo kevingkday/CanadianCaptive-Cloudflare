@@ -1953,35 +1953,125 @@
   },
   {
     "name": "Illinois",
-    "summary": "Illinois modernized its Insurance Code in 2018 to lower capital and surplus requirements and filing fees, making the state a more viable captive domicile. The state now allows captives to make loans to affiliates with prior approval and permits captive reinsurance pools. Despite having one of the highest GDPs in the US, Illinois has only recently become an active competitor in the captive space.",
-    "jurisdiction": "Onshore (USA)",
-    "legislation": "Illinois Insurance Code (2018 Amendment)",
-    "min_capital": {
-      "Pure": "$250,000",
-      "Industrial Insured": "$500,000",
-      "Association": "$750,000"
-    },
-    "tax_notes": "$2,000 filing fee (lowered from $7,000)",
     "slug": "illinois",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (USA)",
+    "summary": "Illinois licenses a domestic captive insurance company under Article VIIC of the Illinois Insurance Code, 215 ILCS 5/123C-1 and following. The General Assembly full-text compilation marks the article for repeal on January 1, 2037. Section 4.37 of the Regulatory Sunset Act is published in more than one Public Act text: Public Acts 104-532, 104-746 and 104-796 still name Article VIIC among the articles repealed on January 1, 2027, and the text of Public Act 104-730 does not. A captive is a pure captive, an industrial insured captive, or an association captive. The Director sets unencumbered capital and surplus, which may not be less than $250,000 for a pure captive, $500,000 for an industrial insured captive, or $750,000 for an association captive. The Department of Insurance 2024 annual report lists two domestic pure stock captives and no association or industrial insured captives. Section 123C-17 charges $2,000 to file the documents for incorporation, organization, or certification. The Department formation checklist still tells an applicant to send $7,000 under Section 408. A captive pays the Section 409 privilege tax, 0.5 percent of net taxable premium, or 0.4 percent on accident and health premium, by March 15.",
+    "legislation": "Article VIIC of the Illinois Insurance Code (215 ILCS 5/123C-1 and following), including the capital and fee text from Public Act 100-1118",
+    "legislation_year": 2018,
+    "applicable_legislation": "Article VIIC of the Illinois Insurance Code, 215 ILCS 5/123C-1 through 123C-28. The current minimum-capital text, the affiliate-loan power, and the $2,000 filing fee carry the source note Public Act 100-1118, effective November 27, 2018. Section 123C-16 applies the privilege tax in Section 409. Section 123C-17 sets the captive filing fees and leaves other fees to Section 408 except where subsection A provides otherwise. The full-text compilation of the Code marks Article VIIC for repeal on January 1, 2037. The Regulatory Sunset Act, 5 ILCS 80/4.37, is published in conflicting Public Act texts, some of which still repeal Article VIIC on January 1, 2027.",
+    "min_capital": {
+      "Pure captive insurance company": "Not less than $250,000 of unencumbered capital and surplus. The Director sets the amount after considering premium, assets, reinsurance, the business covered, underwriting, and any other operational factor the Director finds significant (215 ILCS 5/123C-3)",
+      "Industrial insured captive insurance company": "Not less than $500,000 of unencumbered capital and surplus, set by the Director on the same factors (215 ILCS 5/123C-3)",
+      "Association captive insurance company": "Not less than $750,000 of unencumbered capital and surplus, set by the Director on the same factors (215 ILCS 5/123C-3)",
+      "Form of the required capital and surplus": "United States currency; an irrevocable letter of credit in a form the Director approves, not secured by an affiliate guarantee, naming the Director as beneficiary, and issued by a bank the Director approves; bonds of Illinois; or bonds or other evidences of indebtedness of the United States whose principal and interest are guaranteed by the United States (215 ILCS 5/123C-3(C))"
+    },
+    "tax_notes": "Section 123C-16 requires every captive organized under Article VIIC and doing business in Illinois to pay the privilege tax imposed by Section 409, on a form the Director prescribes, on or before March 15. Section 409 imposes a tax of 0.5 percent of net taxable premium written, and 0.4 percent of net taxable premium from accident and health insurance. Article VIIC does not set a separate captive premium-tax rate. Section 123C-16 also says a domestic captive is an insurance company subject to the Illinois Income Tax Act. A rate under that Act was not extracted here. The $2,000 figure in Section 123C-17 is a filing fee, not a tax.",
+    "contact_name": "Illinois Department of Insurance",
+    "contact_email": "DOI.InfoDesk@illinois.gov",
+    "last_verified": "2026-11-30",
+    "source_urls": [
+      "https://www.ilga.gov/legislation/ILCS/details?ActID=1249&ChapAct=FullText&ChapterID=22",
+      "https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K123C-1.htm",
+      "https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K123C-2.htm",
+      "https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K123C-3.htm",
+      "https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K123C-9.htm",
+      "https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K123C-16.htm",
+      "https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K123C-17.htm",
+      "https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K409.htm",
+      "https://www.ilga.gov/Documents/legislation/ilcs/documents/000500800K4.37.htm",
+      "https://idoi.illinois.gov/aboutus/contactus.html",
+      "https://idoi.illinois.gov/companies/starting-or-expanding-an-insurance-company-in-illinois.html",
+      "https://idoi.illinois.gov/content/dam/soi/en/web/insurance/companies/documents/illinois-domestic-captive-insurance-company-formation-requirements.pdf",
+      "https://idoi.illinois.gov/content/dam/soi/en/web/insurance/reports/reports/2024-annual-report-to-the-governor-idoi.pdf"
+    ],
+    "stats": {
+      "reporting_year": 2024,
+      "total_captives": 2,
+      "pure_captives": 2
+    },
+    "types_allowed": [
+      "Pure captive insurance company, which must be incorporated as a stock insurer and may insure only risks of its parent or affiliated companies, or both",
+      "Industrial insured captive insurance company, which may be a stock insurer or a mutual, insuring risks of the industrial insureds in the group and their affiliated companies",
+      "Association captive insurance company, which may be a stock insurer or a mutual, insuring risks of the member organizations of the association and their affiliated companies",
+      "No life insurance, annuities, title insurance, mortgage guaranty insurance, financial guaranty insurance, homeowners insurance, or personal automobile insurance. Accident and health insurance is limited to employee benefits subject to ERISA, or a student plan of a parent that is a college or university. Workers compensation is limited to contractual reimbursement of an affiliated certified self-insurer or of a deductible workers compensation policy"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Section 123C-17(A)(1), source note Public Act 100-1118, charges $2,000 for filing all documents submitted for the incorporation, organization, or certification of a captive insurance company. A change in the elements of a plan of operation is $200. The Department formation checklist, published as the captive formation requirements, still instructs the applicant to mail a check for $7,000 under Section 408. Section 123C-17(B) says Section 408 applies except as subsection A and Section 123C-10 provide. The other Section 408 amounts were not extracted. Examination expenses are paid by the company examined.",
+      "annual_fees": "No separate annual captive license fee is stated in Section 123C-17. Section 408 applies except for the filing fees in Section 123C-17(A) and the examination expenses in Section 123C-10. The dollar amounts in Section 408 were not extracted. The annual privilege tax is the Section 409 tax described under premium tax.",
+      "premium_tax_rate": "0.5 percent of net taxable premium written under Section 409, and 0.4 percent of net taxable premium from accident and health insurance. Section 123C-16 applies that tax to a captive doing business in Illinois. The return is due on or before March 15. No separate captive rate is set in Article VIIC."
+    },
+    "annual_filing_requirements": "On or before March 1, each captive files a report of financial condition verified by oath of two executive officers. The report includes a balance sheet, a statement of gain or loss from operations, a statement of changes in financial position, a statement of changes in capital and surplus, and a statement of actuarial opinion on loss and loss-adjustment-expense reserves. An industrial insured captive also files a loss-reserve development analysis, reinsurance information, and a schedule of invested assets. An association captive files any additional data the Director requires, before March 1. On or before June 1, each captive files a report of financial condition at the prior year-end with an independent certified public accountant opinion. Reports are prepared on the NAIC Accounting Practices and Procedures Manual unless the Director permits otherwise. A captive may ask to report on a fiscal year. If that is granted, the annual report and actuarial opinion are due by the 60th day after the fiscal year-end, and a balance sheet, income statement, and statement of cash flows, verified by two executive officers, are still due before March 1 to support the premium-tax return. A captive maintains loss reserves and an unearned-premium reserve. A captive management company registers with the Director before it provides management services. Equity dividends or distributions require the Director approval. Policyholder dividends require written notice to the Director.",
+    "captive_administrator": {
+      "name": "Illinois Department of Insurance",
+      "email": "DOI.InfoDesk@illinois.gov",
+      "phone": "+1 217-782-4515",
+      "fax": null
+    },
+    "licensing_speed": "Article VIIC and the Department formation checklist do not state a number of days for issuing a certificate of authority. The checklist says the applicant uses the NAIC primary application and mails the signed original to the Deputy Director, Corporate Regulation. That checklist names the official and does not publish an email address for that official.",
+    "regulator": {
+      "name": "Illinois Department of Insurance",
+      "address": "4800 Wabash Avenue, Springfield, IL 62711; 115 S. LaSalle Street, 13th Floor, Chicago, IL 60603. The formation checklist directs the paper application to 320 West Washington Street, 4th Floor, Springfield, IL 62767-0001.",
+      "website": "https://idoi.illinois.gov/companies/starting-or-expanding-an-insurance-company-in-illinois.html"
+    }
   },
   {
     "name": "Ireland",
-    "summary": "Ireland is a global re/insurance center that provides a stable operating environment with direct access to all EEA countries through EU passporting. The Central Bank of Ireland (CBI) applies Solvency II proportionately through its PRISM system, which allows captives to have fewer directors and less frequent meetings. The state is also known for managing non-traditional risks like employee benefits.",
-    "jurisdiction": "Onshore (EU)",
-    "legislation": "Solvency II / PRISM Framework",
-    "min_capital": {
-      "Requirement": "Adheres to EU Solvency II framework"
-    },
-    "tax_notes": "Transparent tax regime; Freedom of Service (FoS) access",
     "slug": "ireland",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (EU)",
+    "summary": "Ireland authorises a captive insurance undertaking and a captive reinsurance undertaking under the European Union (Insurance and Reinsurance) Regulations 2015, and the Central Bank of Ireland supervises them. The absolute floor of the minimum capital requirement, as substituted in 2022, is EUR 2,700,000 for a non-life captive insurer, EUR 4,000,000 where any of classes 10 to 15 is covered, EUR 4,000,000 for a life captive insurer, and EUR 1,300,000 for a captive reinsurer. The Bank corporate governance requirements for captives require at least three directors and at least two board meetings a year. An insurer or reinsurer with its head office in Ireland pays the 2026 industry funding levy by PRISM impact category, from EUR 31,626 at Low to EUR 2,239,750 at High. Revenue charges corporation tax at 12.5 percent on trading income and 25 percent on non-trading income. A group whose revenue exceeds EUR 750 million in two of the previous four fiscal years is within the Pillar Two 15 percent minimum effective rate. The Bank does not publish a captive-only count on the pages reviewed. The amended Solvency II regime applies from January 30, 2027.",
+    "legislation": "European Union (Insurance and Reinsurance) Regulations 2015 (S.I. No. 485 of 2015), as amended by the European Union (Insurance and Reinsurance) (Amendment) Regulations 2022 (S.I. No. 509 of 2022)",
+    "legislation_year": 2015,
+    "applicable_legislation": "European Union (Insurance and Reinsurance) Regulations 2015 (S.I. No. 485 of 2015), which transpose Directive 2009/138/EC, including the definitions of captive insurance undertaking and captive reinsurance undertaking and Regulation 140 on the minimum capital requirement. European Union (Insurance and Reinsurance) (Amendment) Regulations 2022 (S.I. No. 509 of 2022), in operation on October 19, 2022, which substitute the absolute floors in Regulation 140(2). Central Bank Act 1942 (Section 32D) Regulations 2026 (S.I. No. 348 of 2026), the industry funding levy. Corporate Governance Requirements for Captive Insurance and Captive Reinsurance Undertakings 2015, published by the Central Bank. Taxes Consolidation Act 1997, as described by Revenue for the 12.5 percent and 25 percent corporation-tax rates and for Pillar Two in Part 4A. Stamp Duties Consolidation Act 1999, sections 124B, 125 and 125C, as described by Revenue.",
+    "min_capital": {
+      "Non-life captive insurance undertaking": "Absolute floor of the minimum capital requirement: EUR 2,700,000, or EUR 4,000,000 where all or some of the risks in one of classes 10 to 15 in Part 1 of Schedule 1 are covered (S.I. No. 509 of 2022, substituting Regulation 140(2)(a))",
+      "Life captive insurance undertaking": "Absolute floor of the minimum capital requirement: EUR 4,000,000 (Regulation 140(2)(b), as substituted in 2022)",
+      "Captive reinsurance undertaking": "Absolute floor of the minimum capital requirement: EUR 1,300,000. The floor for a reinsurance undertaking that is not a captive reinsurer is EUR 3,900,000 (Regulation 140(2)(c), as substituted in 2022)",
+      "Minimum capital requirement relative to the solvency capital requirement": "The minimum capital requirement may not fall below 25 percent, and may not exceed 45 percent, of the solvency capital requirement including any capital add-on (Regulation 140(4) of S.I. No. 485 of 2015). It is calculated at least quarterly. These floors are the amounts in force on the verification date. The Central Bank says the amended Solvency II regime applies from January 30, 2027."
+    },
+    "tax_notes": "Revenue states two corporation-tax rates: 12.5 percent for trading income, and 25 percent for non-trading income, including income chargeable under Cases III, IV and V of Schedule D, and for an excepted trade. Revenue states that Pillar Two, in Part 4A of the Taxes Consolidation Act 1997, applies a 15 percent minimum effective rate on a jurisdictional basis to an MNE group or a large-scale domestic group whose revenue exceeds EUR 750 million in two of the previous four fiscal years, and that the domestic top-up tax also extends to a standalone entity that meets the revenue threshold. Certain excluded entities are outside the rules. Revenue states a stamp duty of 3 percent on the gross amount received by an insurer for certain non-life premiums, with exceptions that include reinsurance, voluntary health insurance, marine, aviation and transit, export credit, and certain dental contracts. The Insurance Compensation Fund contribution is collected with that levy. Revenue states a 1 percent levy on life-assurance premiums and a stamp duty of EUR 1 on a non-life policy where the risk is located in the State and the premium over 12 months is EUR 20 or more, with permanent health and critical-illness policies excluded. No captive-specific exemption from corporation tax was stated on these Revenue pages.",
+    "contact_name": "Insurance Directorate, Central Bank of Ireland",
+    "contact_email": "Insurance@centralbank.ie",
+    "last_verified": "2026-11-30",
+    "source_urls": [
+      "https://www.irishstatutebook.ie/eli/2015/si/485/made/en/print",
+      "https://www.irishstatutebook.ie/eli/2022/si/509/made/en/print",
+      "https://www.irishstatutebook.ie/eli/2026/si/348/made/en/pdf",
+      "https://www.centralbank.ie/docs/default-source/regulation/how-we-regulate/codes/gns-4-1-7-corgovreqforcaptives2015.pdf",
+      "https://www.centralbank.ie/regulation/how-we-regulate/authorisation/contact-us",
+      "https://www.centralbank.ie/docs/default-source/regulation/industry-market-sectors/insurance-reinsurance/solvency-ii/authorisation-process/guidance-on-completing-and-submitting-reinsurance-authorisation-applications.pdf?sfvrsn=a62c611a_5",
+      "https://www.centralbank.ie/regulation/industry-market-sectors/insurance-reinsurance/communications/solvency-ii-review-frequently-asked-questions",
+      "https://www.centralbank.ie/docs/default-source/regulation/how-we-regulate/fees-levies/industry-funding-levy/guidance/funding-strategy-and-guide-to-the-2026-industry-funding-regulations-(002).pdf",
+      "https://www.revenue.ie/en/companies-and-charities/corporation-tax-for-companies/corporation-tax/basis-of-charge.aspx",
+      "https://www.revenue.ie/en/companies-and-charities/pillar-two/what-is/pillar-two-rules.aspx",
+      "https://www.revenue.ie/en/companies-and-charities/pillar-two/what-is/entities-within-the-scope-of-the-legislation.aspx",
+      "https://www.revenue.ie/en/property/stamp-duty/levies/index.aspx"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive insurance undertaking, owned by a financial undertaking other than an insurer or reinsurer, or by a group of insurers or reinsurers, or by a non-financial undertaking, and providing insurance exclusively for the risks of the undertaking or group to which it belongs",
+      "Captive reinsurance undertaking, owned on the same basis and providing reinsurance exclusively for the risks of the undertaking or group to which it belongs",
+      "A special purpose reinsurance vehicle is authorised separately under the 2015 Regulations and is not a captive reinsurance undertaking"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "No fixed captive application fee is stated in the Central Bank February 2025 authorisation guidance or on the authorisation contact page. The annual charge on an authorised undertaking is the industry funding levy.",
+      "annual_fees": "Central Bank Act 1942 (Section 32D) Regulations 2026, in operation on July 20, 2026. A life undertaking, non-life undertaking, or reinsurance undertaking with an Irish head office, and a branch in the State of a third-country insurance undertaking, pays the Category B levy for its PRISM impact category: High EUR 2,239,750; Medium High EUR 512,119; Medium Low EUR 101,807; Low EUR 31,626. The levy is due no later than 28 days from the date on the levy invoice. Captives are not a separate levy category. A special purpose reinsurance vehicle pays a minimum levy of EUR 15,813 for a single arrangement. The Central Bank guide of August 2026 repeats these amounts.",
+      "premium_tax_rate": "No premium-tax rate is set in the 2015 Regulations. Corporation tax is 12.5 percent on trading income and 25 percent on non-trading income. Pillar Two can impose a top-up to a 15 percent effective rate for a group, or a standalone entity, above the EUR 750 million revenue threshold. Revenue imposes the stamp-duty insurance levies described in the tax note, including a 3 percent non-life levy from which reinsurance is excepted."
+    },
+    "annual_filing_requirements": "Regulation 140 of the 2015 Regulations requires the minimum capital requirement to be calculated at least quarterly and reported to the Central Bank. The Corporate Governance Requirements for Captive Insurance and Captive Reinsurance Undertakings 2015 require an annual compliance statement, submitted with the captive annual return, stating whether the captive complied with those Requirements during the financial year. A material deviation is reported in that statement with the background and the remedial action. A material deviation from the risk appetite is also communicated to the Bank in writing no later than five business days after the board becomes aware of it. The day-counts for the solvency and financial condition report and the regular supervisory report were not extracted from the reporting regulations. The Central Bank says reporting under the amended Solvency II regime begins with the regime that applies on January 30, 2027, and that the first return under that regime will generally be the first-quarter 2027 quarterly return.",
+    "captive_administrator": {
+      "name": "Insurance Directorate, Central Bank of Ireland",
+      "email": "Insurance@centralbank.ie",
+      "phone": "+353 1 224 4000",
+      "fax": null
+    },
+    "licensing_speed": "The Central Bank guidance of February 2025 on completing a (re)insurance authorisation application says the process is iterative and is not a one-step process. The applicant contacts the Insurance Directorate before a formal submission, including to assess whether the proposal falls within the captive definition. That guidance does not state a standard number of days.",
+    "regulator": {
+      "name": "Central Bank of Ireland",
+      "address": "Insurance Authorisation, Insurance Directorate, Central Bank of Ireland, PO Box 559, Dublin 1, Ireland",
+      "website": "https://www.centralbank.ie/regulation/how-we-regulate/authorisation/contact-us"
+    }
   },
   {
     "name": "Isle of Man",
@@ -2046,18 +2136,62 @@
   },
   {
     "name": "Jersey",
-    "summary": "Jersey has a growing reputation as an alternative location that follows international IAIS standards rather than Solvency II. The market has grown by over 30% in recent years due to an 'open for business' approach and the capability to handle both long and short-term risks. The JFSC maintains the discretion to amend capital requirements based on business projections.",
-    "jurisdiction": "Offshore",
-    "legislation": "Insurance Business (Jersey) Law 1996",
-    "min_capital": {
-      "Minimum Requirement": "GBP 100,000 (JFSC discretionary)"
-    },
-    "tax_notes": "Solvency margin at 17.5% of net premium for general business",
     "slug": "jersey",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Offshore",
+    "summary": "Jersey does not license a statutory class named a captive. The Jersey Financial Services Commission grants a Category B permit under the Insurance Business (Jersey) Law 1996, and its application guidance says that permit is the one used for a captive, including a captive incorporated in Jersey that does not carry on insurance business in or from the Island. The guideline minimum share capital is £100,000, and the Commission may set a higher or lower amount. For general business the solvency margin is 17.5 percent of net premium income. For long-term business it is the greater of £50,000 and 2.5 percent of the long-term business fund. A company that holds a Category A or Category B permit and has a permanent establishment in Jersey is a financial services company and is charged to income tax at 10 percent. The standard rate, for a company that is not in that class, is 0 percent. For 2026 the annual fee for a Category B permit holder that is not a cell is £21,190 if the permit includes long-term business and £10,584 otherwise. The pages reviewed do not publish a captive count.",
+    "legislation": "Insurance Business (Jersey) Law 1996, the Insurance Business (Solvency Margin) (Jersey) Order 1996, and the JFSC Insurance Business Code of Practice",
+    "legislation_year": 1996,
+    "applicable_legislation": "Insurance Business (Jersey) Law 1996, official consolidated version, including Article 5 on Category A and Category B permits, Article 6 on applications, Articles 16 to 19 on accounts and the auditor report, and Article 24 on solvency margins. Insurance Business (Solvency Margin) (Jersey) Order 1996, Articles 2 to 4. Insurance Business Code of Practice, issued January 1, 2008, effective from January 17, 2022, and last revised January 17, 2022. JFSC Fees Notice for insurance business, in force from January 1 to December 31, 2026, and the published 2027 Fees Notice, in force from January 1, 2027. Income Tax (Jersey) Law 1961, Articles 123C and 123D.",
+    "min_capital": {
+      "Category B permit holder, share capital": "Guideline minimum share capital of £100,000. The Commission adjusts the figure up or down for the proposed business and the financial projections. Its broad policy is that the financing supports the proposed business for the first five years and into year six (application guidance, section 5.1, and Code section 5.2)",
+      "Category B, general business, solvency margin": "17.5 percent of net premium income. At least 75 percent of assets must be approved assets in order to maintain that margin (Solvency Margin Order, Articles 3(a) and 4(a)). A permit condition may apply a different margin, and while it does the Order does not apply to that permit holder (Insurance Business (Jersey) Law 1996, Article 24(12) and (13))",
+      "Category B, long-term business, solvency margin": "The greater of £50,000 and 2.5 percent of the value of the long-term business fund required by Article 26(2)(b) of the Law. At least 25 percent of assets must be approved assets (Solvency Margin Order, Articles 3(b) and 4(b)). The same power to apply a different margin by permit condition applies",
+      "Category A permit holder": "A Category A permit holder is subject to the solvency requirements of its home jurisdiction. The Code section on the Jersey margin applies to a Jersey-incorporated Category B permit holder"
+    },
+    "tax_notes": "The Government of Jersey states that the standard rate of company tax is 0 percent, that 10 percent applies to certain financial services companies, and that 20 percent applies to utility companies, to large Jersey retailers on the scale the Government describes, and to specified Jersey-source income from hydrocarbon oil, quarrying, property development, and property rental. Article 123C of the Income Tax (Jersey) Law 1961 charges a company to which that Article applies at 0 percent. Article 123D charges a financial services company that has a permanent establishment in Jersey at 10 percent. Article 123D(4)(d) includes in the definition of a financial services company a company that holds either a Category A or a Category B permit under the Insurance Business (Jersey) Law 1996. A Jersey captive is therefore at 10 percent when it holds that permit and has a permanent establishment in Jersey. The company tax return is due online by midnight on November 30 of the following year. No premium-tax rate is set in the Insurance Business Law or the 2026 insurance fee notice. The regulatory charge is the Commission fee.",
+    "contact_name": "Central Authorisations, Jersey Financial Services Commission",
+    "contact_email": "authorisations@jerseyfsc.org",
+    "last_verified": "2026-11-30",
+    "source_urls": [
+      "https://www.jerseyfsc.org/industry/guidance-and-policy/applications-under-insurance-business-jersey-law-1996/",
+      "https://www.jerseyfsc.org/industry/codes-of-practice/insurance-business-code-of-practice/",
+      "https://www.jerseylaw.je/laws/current/ro_8974",
+      "https://www.jerseylaw.je/laws/current/l_12_1996",
+      "https://www.jerseylaw.je/laws/current/l_29_1961",
+      "https://www.gov.je/Industry/BusinessAdviceHub/BusinessTaxesSocialSecurity/pages/companytax.aspx",
+      "https://www.jerseyfsc.org/media/kdpn4ow1/2026-fees-notices.pdf",
+      "https://www.jerseyfsc.org/media/31tpsgcn/2027-fees-notice.pdf",
+      "https://www.jerseyfsc.org/about-us/contact-us",
+      "https://www.jerseyfsc.org/central-authorisations/about-central-authorisations/",
+      "https://www.jerseyfsc.org/about-us/our-teams/supervision/"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Category B permit for an insurer that is not already authorised outside Jersey, which the Commission application guidance identifies as the permit for a captive and for a special purpose vehicle such as a transformer vehicle or a company securitising insurance risk",
+      "Category B permit granted to a cell company",
+      "Category B permit granted to a cell, for long-term business or for general business",
+      "Long-term business and general business, limited to the classes specified in the permit",
+      "Category A permit, for an insurer already authorised outside Jersey. This is not the incorporation route the guidance describes for a Jersey captive"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "2026 JFSC Fees Notice, in force from January 1 to December 31, 2026. The application fee accompanies the application. On grant, the annual fee is also payable, pro-rated at one twelfth for each month from the grant until the next January 1. Category B, where the applicant is not a cell company or a cell: £21,190 if the permit includes long-term business of any class, and £10,584 in any other case. Category B for a cell company: £10,584. Category B for a cell that includes long-term business: £6,064. Category B for a cell that includes general business: £3,024. A change of registration to or from a cell company or cell is £3,026 or £2,688, as the notice states for the direction of the change. A transfer of insurance business is £12,130, payable when the draft transfer documents are submitted.",
+      "annual_fees": "A person registered to carry on insurance business on January 1 pays the annual fee in the same 2026 table: £21,190 for a Category B permit holder that is not a cell and whose permit includes long-term business, and £10,584 otherwise; £10,584 for a cell company; £6,064 for a cell writing long-term business; and £3,024 for a cell writing general business. The 2027 Fees Notice, in force from January 1, 2027, sets the corresponding Category B amounts at £21,826 and £10,902 for a permit holder that is not a cell, £10,902 for a cell company, £6,246 for a long-term cell, and £3,115 for a general-business cell. Those 2027 amounts are not the fee in force on the verification date.",
+      "premium_tax_rate": "No premium tax. A Category A or Category B permit holder with a permanent establishment in Jersey is taxed at 10 percent under Article 123D. The standard company rate under Article 123C is 0 percent. The regulatory charge is the annual Commission fee."
+    },
+    "annual_filing_requirements": "Every permit holder keeps accounting records and prepares annual financial statements consisting of a balance sheet and a profit and loss account that give a true and fair view (Insurance Business (Jersey) Law 1996, Article 16). A permit holder has an auditor qualified under the Companies (Jersey) Law 1991. A Category B permit holder submits the financial statements and the auditor report to the Commission within three months after the end of the financial year. A Category A permit holder has six months. The auditor report is addressed to the Commission. With those audited statements, a Category B permit holder provides an annual declaration signed by a director, on the Code template, confirming compliance with the regulatory and anti-money laundering legislation, the AML/CFT/CPF Handbook, and the other regulations, guidelines, and the Code, or giving the details of any non-compliance. The company tax return is a separate filing and is due by November 30 of the following year.",
+    "captive_administrator": {
+      "name": "Central Authorisations, Jersey Financial Services Commission",
+      "email": "authorisations@jerseyfsc.org",
+      "phone": "+44 1534 822000",
+      "fax": null
+    },
+    "licensing_speed": "The insurance application guidance does not state a number of days. The Central Authorisations Unit says it works to defined service level agreements. The insurance pages reviewed do not state the day-count in those agreements. The Unit asks to be contacted at authorisations@jerseyfsc.org before an urgent or novel application.",
+    "regulator": {
+      "name": "Jersey Financial Services Commission",
+      "address": "PO Box 267, 11-15 Seaton Place, St Helier, Jersey JE4 8TP, Channel Islands",
+      "website": "https://www.jerseyfsc.org/industry/guidance-and-policy/applications-under-insurance-business-jersey-law-1996/"
+    }
   },
   {
     "name": "Kansas",
