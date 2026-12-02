@@ -2198,53 +2198,215 @@
   },
   {
     "name": "Kansas",
-    "summary": "Kansas law provides for pure, association, branch, and special purpose captives, with specific reporting requirements due by March 1 each year. Association captives can utilize letters of credit from state-chartered banks for capital requirements. The domicile leverages the NAIC Uniform Certificate of Authority for admission documents.",
-    "jurisdiction": "Onshore (USA)",
-    "legislation": "Kansas Captive Insurance Law",
-    "min_capital": {
-      "Pure": "$250,000",
-      "Association": "$500,000",
-      "Special Purpose": "$5,000,000"
-    },
-    "tax_notes": "Tax paid on all premiums received on risks in the state",
     "slug": "kansas",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (USA)",
+    "summary": "Kansas licenses captive insurance companies under the captive insurance act, K.S.A. 40-4301 through 40-4355, first enacted in 1988 and substantially rewritten in 2018, and under the Kansas protected cell captive insurance company act, K.S.A. 40-4361 and following, enacted in 2025. The Kansas Department of Insurance administers both. A pure captive must maintain at least $250,000 of unimpaired paid-in capital and surplus, an association captive incorporated as a stock insurer at least $500,000, a protected cell captive insurance company at least $100,000, and a special purpose insurance captive at least $5,000,000 together with risk-based capital of at least 200 percent. A dormant captive maintains at least $25,000. Direct premium tax under K.S.A. 40-4314 is 2/10 of 1 percent, with a stated maximum of $500,000, and assumed-reinsurance premium tax is 1/10 of 1 percent, with a stated maximum of $300,000. The published text of subsection (c) of that section ends in an unfinished clause. A special purpose insurance captive is taxed instead under K.S.A. 40-4349. The Kansas Register notice for 2026 sets the K.S.A. 40-4302 application fee at $2,500. The department's continuation page still tells a captive to pay $10,000 and cites K.S.A. 40-4302d. The department's annual reports do not publish a captive count.",
+    "legislation": "Kansas captive insurance act, K.S.A. 40-4301 through 40-4355, and the Kansas protected cell captive insurance company act, K.S.A. 40-4361 and following",
+    "legislation_year": 1988,
+    "applicable_legislation": "The captive insurance act is cited by K.S.A. 40-4353. Its original enactment is L. 1988, ch. 156. L. 2018, ch. 50 rewrote the captive provisions and added branch captives, dormant captives, and special purpose insurance captives. L. 2022, ch. 29 added the technology-enabled fiduciary financial institution insurance company. L. 2025, ch. 99, effective July 1, 2025, enacted the Kansas protected cell captive insurance company act, added protected-cell capital, provisional certificates, and redomestication, and amended K.S.A. 40-4302, 40-4304, and 40-4314. L. 2025, ch. 87, effective July 1, 2025, lets the commissioner set and publish certain fees, including the dormant renewal fee and the special purpose application and renewal fees. L. 2025, ch. 125 also amended K.S.A. 40-4302 and repealed the conflicting L. 2025, ch. 87 amendment of that section. The fee amounts in force for calendar year 2026 are the Kansas Register notice of November 20, 2025, Volume 44, Issue 47.",
+    "min_capital": {
+      "Pure captive insurance company": "At least $250,000 of unimpaired paid-in capital and surplus (K.S.A. 40-4304(a)(1)). A technology-enabled fiduciary financial institution insurance company is defined as a pure captive insurance company, so this floor applies unless the commissioner requires more under K.S.A. 40-4304(c).",
+      "Association captive insurance company incorporated as a stock insurer": "At least $500,000 of unimpaired paid-in capital and surplus (K.S.A. 40-4304(a)(2)). K.S.A. 40-4306 also allows an association captive to be a nonstock corporation, limited liability company, partnership, or limited partnership. The statute does not state a separate dollar floor for those forms.",
+      "Protected cell captive insurance company": "At least $100,000 of unimpaired paid-in capital and surplus (K.S.A. 40-4304(a)(3)). K.S.A. 40-4365(e) requires that, when a protected cell is established, the assets attributed to it be at least equal to the reserves and other insurance liabilities attributed to that cell. No separate fixed dollar floor for an individual cell is stated.",
+      "Branch captive insurance company": "Minimum capital and surplus equal to the pure-captive amount in K.S.A. 40-4304, plus reserves on policies issued or reinsurance assumed through the branch, including losses, allocated loss-adjustment expenses, incurred-but-not-reported losses, and unearned premiums (K.S.A. 40-4327). The commissioner may give credit against the reserve requirement under K.S.A. 40-221a, and may exempt a branch from any or all of K.S.A. 40-4327 on satisfactory evidence of financial stability.",
+      "Special purpose insurance captive": "Unimpaired paid-in capital and surplus of not less than $5,000,000, and risk-based capital of at least 200 percent (K.S.A. 40-4334(a)(5) and (6)). Securities in an amount not less than the minimum capital stock must be deposited with the commissioner, and the minimum surplus must be established and held in Kansas.",
+      "Dormant captive insurance company": "At least $25,000 of unimpaired paid-in capital and surplus while a certificate of dormancy is in force (K.S.A. 40-4323(c)(1)).",
+      "Additional capital and form": "The commissioner may prescribe additional minimum capital and surplus based on the type, volume, and nature of the business (K.S.A. 40-4304(c)). The capital in K.S.A. 40-4304 may be cash or, with the commissioner's approval, an irrevocable letter of credit issued by a bank chartered by Kansas or by the United States Comptroller of the Currency and domiciled in Kansas. Loans of minimum capital and surplus are prohibited. The minimum may be received by a surplus note the commissioner approves. A pure captive may not lend to or invest in its parent or affiliates without prior written approval."
+    },
+    "tax_notes": "K.S.A. 40-4314(a) requires each captive insurance company to pay, when it files the K.S.A. 40-4307 report, a tax on all premiums received on risks located in this state. Subsection (b) sets the direct-premium rate at 2/10 of 1 percent of direct premiums collected or contracted for in the preceding calendar year, after deducting return premiums, including dividends or distributions of unabsorbed premiums or premium deposits returned or credited to policyholders for that year only. The stated maximum tax for the year is $500,000. No tax is due on consideration received for annuity contracts. Subsection (c) sets an assumed-reinsurance rate of 1/10 of 1 percent, payable to the commissioner no later than March 1, with a stated maximum of $300,000. It then says the tax does not apply to premiums taxed on a direct basis, and does not apply to an assumption of loss reserves and other liabilities of another insurer under common ownership and control that is part of a plan to discontinue that insurer. The published sentence stops at the words \"and if the intent of the company by the state or any county, city or municipality within Kansas, except ad valorem taxes on real and personal property used in the production of income.\" That unfinished clause is the text of L. 2025, ch. 99, sec. 28, and of the 2026 statute compilation. This profile does not fill in the missing words. Subsection (d)(2) refers to one half of \"the minimum premium tax specified in subsections (b) and (c).\" Those subsections state maximums and do not state a minimum. A company redomesticating under K.S.A. 40-4355 is taxed only on premiums paid after redomestication, and a foreign or alien company may elect to forego the tax in either its first or its second year, but not both. If it surrenders its certificate or redomesticates away within five years, it pays the foregone tax plus 10 percent per annum. Subsection (f) says this tax constitutes all taxes collectible from a captive insurance company and that no other occupation tax or other tax shall be levied by the state or a political subdivision. A special purpose insurance captive is taxed under K.S.A. 40-4349 instead: 0.214 of 1 percent on the first $20,000,000 of assumed reinsurance premium, 0.143 of 1 percent on the next $20,000,000, 0.048 of 1 percent on the next $20,000,000, and 0.024 of 1 percent thereafter, payable on or before May 1. The same discontinuation assumption is excluded. That tax is in lieu of other occupation or other taxes, except ad valorem taxes on real and personal property used in the production of income. No minimum or maximum is stated in K.S.A. 40-4349. A dormant captive is not liable for the K.S.A. 40-4314 tax. Branch business is the only branch premium taxed under K.S.A. 40-4314 (K.S.A. 40-4331). No separate Kansas corporate income-tax rate for captives is stated in the act.",
+    "contact_name": "Kansas Department of Insurance",
+    "contact_email": "kdoi.rf@ks.gov",
+    "last_verified": "2026-12-02",
+    "source_urls": [
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0001_section/040_043_0001_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0002_section/040_043_0002_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0004_section/040_043_0004_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0006_section/040_043_0006_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0007_section/040_043_0007_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0008_section/040_043_0008_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0014_section/040_043_0014_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0023_section/040_043_0023_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0027_section/040_043_0027_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0031_section/040_043_0031_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0034_section/040_043_0034_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0049_section/040_043_0049_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0062_section/040_043_0062_k/",
+      "https://www.kslegislature.gov/b2025_26/laws/040_000_0000_chapter/040_043_0000_article/040_043_0065_section/040_043_0065_k/",
+      "https://www.sos.ks.gov/publications/sessionlaws/2025/Chapter-99-HB-2334.html",
+      "https://sos.ks.gov/publications/Register/Volume-44/Issues/Issue-47/11-20-25-53652.html",
+      "https://www.insurance.kansas.gov/companies/accident-health-life-insurance/continuation-application-for-a-captive-insurance-company"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Pure captive insurance companies, insuring the parent, affiliated companies, controlled unaffiliated business, or a combination of them, formed as a stock insurer, a nonstock corporation, a limited liability company, a partnership, or a limited partnership",
+      "Technology-enabled fiduciary financial institution insurance companies, which the statute defines as pure captive insurance companies",
+      "Association captive insurance companies, insuring risks of the association and its member organizations, with a 10 percent of paid-up capital and surplus limit on exposure to any one risk or hazard",
+      "Branch captive insurance companies, treated as pure captives for Kansas operations unless the commissioner permits otherwise",
+      "Protected cell captive insurance companies, with incorporated and unincorporated protected cells, including an incorporated cell formed as a series of a limited liability company",
+      "Special purpose insurance captives, which may reinsure only the risks of the ceding company, or of affiliated ceding companies",
+      "Risk retention groups, defined as captive insurance companies organized in Kansas under the Liability Risk Retention Act of 1986",
+      "Dormant captive insurance companies holding a certificate of dormancy",
+      "Personal lines, employers' liability, long-term care, critical care, surety, title, and credit insurance are prohibited, except that a technology-enabled fiduciary financial institution insurance company may provide contracts of suretyship and credit insurance under K.S.A. 40-4354. Workers compensation and excess or stop-loss accident and health may be provided unless prohibited by federal law or the law of the state with jurisdiction. K.S.A. 40-4302(a)(7) also says no captive shall provide accident and health, life insurance, or annuities on a direct basis"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "K.S.A. 40-4302(e) requires a nonrefundable fee of up to $2,500 to examine, investigate, and process an application for a certificate of authority, and a renewal fee of $2,500 for each year thereafter. The commissioner sets the fee in this subsection and publishes it in the Kansas Register by December 1. The notice effective January 1, 2026, through December 31, 2026, sets the K.S.A. 40-4302 captive insurance company application fee at $2,500. It does not publish a separate captive renewal amount. Reasonable outside legal, financial, actuarial, analysis, and examination costs are charged to the applicant. The department's continuation page still says the annual fee is $10,000 under K.S.A. 40-4302d. That subsection citation and that amount are not the current statute or the 2026 notice. A special purpose insurance captive pays a nonrefundable application fee not to exceed $10,000 and a renewal fee not to exceed $10,000 (K.S.A. 40-4334(h)). The 2026 notice sets the special purpose application fee at $10,000 and does not publish a separate special purpose renewal amount. The organization fee transmitted to the secretary of state with the articles is not given a dollar amount in K.S.A. 40-4306.",
+      "annual_fees": "The statute states a captive renewal fee of $2,500 (K.S.A. 40-4302(e)). The 2026 Kansas Register notice does not list a separate line for that renewal. A dormant captive pays a license renewal fee not to exceed $500, and the 2026 notice sets that fee at $500. The certificate of dormancy is renewed every five years. A special purpose renewal fee is capped at $10,000 and is not separately published in the 2026 notice. The certificate of authority runs until March 1 and may then be renewed, except that a technology-enabled fiduciary financial institution insurance company certificate runs until the later of the next March 1 or the maturity of the last payment-in-kind asset.",
+      "premium_tax_rate": "Direct premiums under K.S.A. 40-4314: 2/10 of 1 percent, stated maximum $500,000, with no tax on annuity considerations. Assumed reinsurance under the same section: 1/10 of 1 percent, stated maximum $300,000, due no later than March 1. The published text of subsection (c) is unfinished, and subsections (b) and (c) do not state the minimum to which subsection (d)(2) refers. Special purpose insurance captives pay the K.S.A. 40-4349 scale of 0.214, 0.143, 0.048, and 0.024 of 1 percent on successive $20,000,000 bands of assumed reinsurance premium, due on or before May 1. A dormant captive pays no K.S.A. 40-4314 tax."
+    },
+    "annual_filing_requirements": "Before March 1 each year, each captive submits a report of financial condition verified by oath of two executive officers (K.S.A. 40-4307). The report may use generally accepted accounting principles unless the commissioner approves statutory accounting principles, with the modifications the commissioner requires or accepts. A captive may apply to report on a fiscal year. If that is granted, the annual report is due 60 days after the fiscal year-end, and a calendar-year report sufficient to support the premium-tax return is still due before March 1. The captive also files a quarterly report of financial condition in the form and on the quarters the commissioner designates. The department's continuation page asks that the annual report be emailed to kdoi.rf@ks.gov and says the report is filed on generally accepted accounting principles. A protected cell captive's annual financial report includes accounting statements for each protected cell, and it notifies the commissioner in writing within 10 business days of a protected cell that is insolvent or unable to meet claim or expense obligations (K.S.A. 40-4365). A special purpose insurance captive files its premium-tax return by February 1. A dormant captive files a financial-condition report, verified by two executive officers, before March 15. The governing body holds at least one meeting each year in Kansas, and the principal place of business is in Kansas. At least one incorporator or organizer is a Kansas resident, and at least one director, manager, or general partner is a Kansas resident or has a principal place of business in Kansas. The commissioner examines a captive whenever the commissioner deems it necessary and at least once every five years. Examination costs are paid by the company. A dormant captive is not subject to the premium tax. The dollar amount of any separate annual-statement filing fee under K.S.A. 40-252 was not extracted as a captive fee.",
+    "captive_administrator": {
+      "name": "Kansas Department of Insurance",
+      "email": "kdoi.rf@ks.gov",
+      "phone": "(785) 296-3071",
+      "fax": null
+    },
+    "licensing_speed": "K.S.A. 40-4302 does not state a number of days for granting an ordinary certificate of authority. The commissioner may issue a provisional certificate if the public interest will be served, the application is complete, the fees are paid, and the commissioner makes a preliminary finding that the persons who will control and manage the captive are acceptable. No day-count is set for that provisional certificate. For a special purpose insurance captive, K.S.A. 40-4334(e) says the department shall act on a complete application within 30 days of filing, and the commissioner may extend that time by 30 days for good cause.",
+    "regulator": {
+      "name": "Kansas Department of Insurance",
+      "address": "1300 SW Arrowhead Road, Topeka, KS 66604",
+      "website": "https://www.insurance.kansas.gov/companies/accident-health-life-insurance/continuation-application-for-a-captive-insurance-company"
+    }
   },
   {
     "name": "Kazakhstan",
-    "summary": "The Astana International Financial Centre (AIFC) is a unique hub that offers incentives to attract Kazakhstani capital and assets back from foreign jurisdictions. It provides three captive classes and utilizes a specific formula to calculate the premium risk component of capital. The jurisdiction is noted for its relocation-friendly regime, exemplified by the move of the Kazakhstan Energy Reinsurance Company from Bermuda.",
-    "jurisdiction": "Onshore (AIFC)",
-    "legislation": "AIFC Insurance and Reinsurance Prudential Rules",
-    "min_capital": {
-      "Class 1": "$100,000",
-      "Class 2": "$200,000",
-      "Class 3": "$300,000"
-    },
-    "tax_notes": "Friendly tax regime and operational incentives",
     "slug": "kazakhstan",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (AIFC)",
+    "summary": "Captive insurance in Kazakhstan is an Astana International Financial Centre regime, not a category in the national Law on Insurance Activity. The Constitutional Statute of 7 December 2015 creates the AIFC, and the Astana Financial Services Authority licenses Class 1, Class 2, and Class 3 captive insurers under Chapter 14 of the AIFC Insurance and Reinsurance Prudential Rules. A captive must be incorporated under AIFC law. The minimum capital requirement is the highest of a base capital requirement of US$100,000, US$200,000, or US$300,000 by class, a premium-risk component, and a technical-provision component. The national law, administered by the Agency of the Republic of Kazakhstan for Regulation and Development of the Financial Market, does not use the word captive and does not create a captive licence or a captive capital floor. On the AFSA public register, Q Insurance Ltd. is an active Class 2 captive insurer. Kazakhstan Energy Reinsurance Company Ltd. holds an active insurance licence that AFSA's own announcement described as a captive licence. The register does not publish a captive census. Until 1 January 2066, income from the financial services on the joint exempt list, including effecting and carrying on contracts of insurance (reinsurance) and insurance management for a captive, can be exempt from corporate income tax and value-added tax if the actual-presence conditions are met.",
+    "legislation": "AIFC Insurance and Reinsurance Prudential Rules (PINS), Chapter 14, made under the Constitutional Statute of the Republic of Kazakhstan on the Astana International Financial Centre of 7 December 2015",
+    "legislation_year": 2015,
+    "applicable_legislation": "Constitutional Statute of the Republic of Kazakhstan on the Astana International Financial Centre, No. 438-V of 7 December 2015, including Article 6 on the AIFC tax regime. AIFC Insurance and Reinsurance Prudential Rules, Chapter 14, as published on the AFSA legislation site. AFSA guidance to the AIFC captive insurance regime, approved and commenced on 13 December 2020. AIFC Fees Rules, AIFC Rules No. FR0007 of 2017, with amendments as of 13 November 2025 that commenced on 1 December 2025. Joint order of the AIFC Governor of 26 May 2020 No. 126, the Minister of Finance of 29 May 2020 No. 547, and the Minister of National Economy of 12 June 2020 No. 118, listing the financial services whose income is exempt from corporate income tax and value-added tax. The Law of the Republic of Kazakhstan on Insurance Activity, 18 December 2000 No. 126, as published on the official Adilet legal system, is the national insurance law. A full-text search of that publication found no use of the word captive.",
+    "min_capital": {
+      "How the minimum is set": "For a captive insurer, PINS 14.4.1 says the capital floor used for the minimum capital requirement is the highest of the base capital requirement, the premium-risk component, and the technical-provision risk component. Class 1, Class 2, and Class 3 captive insurers are not required to calculate the prescribed capital requirement. An AFSA page on carrying on contracts of insurance refers to a notice that decreased the minimum capital requirement until 1 November 2023. That end date has passed. The floors below are the floors in the current PINS text.",
+      "Class 1 captive insurer": "Base capital requirement of US$100,000. A Class 1 captive may effect or carry out contracts of insurance only for risks related to or arising out of the business or operations of the group to which it belongs.",
+      "Class 2 captive insurer": "Base capital requirement of US$200,000. A Class 2 captive may obtain no more than 20 percent of its gross written premium from third-party risks arising from business or operations closely linked to the group.",
+      "Class 3 captive insurer": "Base capital requirement of US$300,000. A Class 3 captive may insure only risks of persons who engage in similar, related, or common businesses, activities, trade, services, or operations, and it is owned by those persons or by a body corporate of which all such persons are members.",
+      "Premium-risk component": "For Class 1, Class 2, or Class 3 captives conducting general or life insurance business: 18 percent of the firm's net written premium up to US$5 million, plus 16 percent of net written premium above US$5 million (PINS 14.4.1(3)).",
+      "Technical-provision component": "For general insurance business: 5 percent of the firm's net claims reserve under general contracts of insurance, plus 15 percent of the reinsurance and other recoveries expected on those claims. For long-term insurance business: 2.5 percent of policyholder liabilities calculated using actuarial methods (PINS 14.4.1(4)).",
+      "Protected cell company": "The capital floor applies only to the protected cell company as a whole. PINS 14.4.2 says there is no capital floor for each cell or for the core. Each cell calculates its minimum capital requirement as if it were a stand-alone insurer. PINS 14.4.3(2) also says each cell of a protected cell company must calculate a prescribed capital requirement as if it were a stand-alone insurer."
+    },
+    "tax_notes": "The national insurance law does not set a captive premium tax, and Chapter 14 of the PINS rules does not set one. The tax regime inside the AIFC is the Tax Code except for the exemptions in Article 6 of the Constitutional Statute. Until 1 January 2066, an AIFC participant other than a digital-asset exchange is exempt from corporate income tax on income from specified financial services provided in the AIFC. Article 6 names reinsurance and insurance brokerage among those services and authorizes a joint act to add others. The joint list approved in May and June 2020 includes effecting contracts of insurance (reinsurance), carrying on contracts of insurance (reinsurance), and insurance management. The insurance-management item expressly covers underwriting or administration for an insurer or a captive, and arranging reinsurance for that insurer or captive. The same list exempts those services from value-added tax. The participant must carry on its main activities in the AIFC for the whole tax period and meet the actual-presence requirements. The exemption is therefore limited to income from the listed services and is not a statement that every captive receipt is untaxed. Article 6 also exempts, until 1 January 2066, dividends on shares in an AIFC participant that is a legal person registered under AIFC law. A consultation paper of 15 July 2026 proposes higher AFSA fees from 1 January 2027. Those amounts are not in force.",
+    "contact_name": "Authorisation, Astana Financial Services Authority",
+    "contact_email": "authorisation@afsa.kz",
+    "last_verified": "2026-12-02",
+    "source_urls": [
+      "https://orderly.myafsa.com/entiresection/a000100020002000K/14.-captive-insurers",
+      "https://orderly.myafsa.com/articles/insurancereinsurprudrules",
+      "https://orderly.myafsa.com/entiresection/a000100020002000V000B/schedule-1:-application-fees-payable-to-the-afsa-for-regulated-activities",
+      "https://orderly.myafsa.com/api/pdf?articleId=a000100020002000V",
+      "https://afsa.aifc.kz/wp-content/uploads/2024/11/guidance-to-the-aifc-captive-insurance-regime_13.12.2020.pdf",
+      "https://afsa.aifc.kz/authorisation/",
+      "https://afsa.aifc.kz/regulated-activities/carrying-on-contracts-of-insurance/",
+      "https://afsa.aifc.kz/authorisation/authorisation-faqs/",
+      "https://afsa.aifc.kz/the-astana-financial-services-authority-licensed-captive-insurer-firm-setting-a-precedence-for-kazakhstani-companies-to-transfer-operations-and-capital-to-kazakhstan/",
+      "https://publicreg.myafsa.com/authorised/?activities=22&sort=license_number",
+      "https://publicreg.myafsa.com/licence_details/AFSA-A-LA-2022-0016/",
+      "https://publicreg.myafsa.com/licence_details/AFSA-A-LA-2019-0062/",
+      "https://aifc.kz/legal-framework/constitutional-statute-of-the-republic-of-kazakhstan/constitutional-statute-of-the-republic-of-kazakhstan-full-text/",
+      "https://aifc.kz/legal-framework/the-list-of-financial-services-provided-by-the-aifc-participants-income-from-which-is-exempt-from-cit-and-vat/the-list-of-financial-services-provided-by-the-aifc-participants-income-from-which-is-exempt-from-cit-and-vat-full-text/",
+      "https://old.adilet.zan.kz/rus/docs/Z000000126_",
+      "https://www.gov.kz/memleket/entities/ardfm?lang=en"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Class 1 captive insurer, insuring only risks of the group to which it belongs",
+      "Class 2 captive insurer, which may take no more than 20 percent of gross written premium from closely linked third-party risks",
+      "Class 3 captive insurer, insuring persons engaged in similar, related, or common businesses, activities, trade, services, or operations, and owned by those persons or by a body corporate of which they are all members",
+      "General captive insurance business and long-term captive insurance business. A protected cell company may not conduct both through the same cell",
+      "Captive insurers that are protected cell companies incorporated under the AIFC Companies Regulations. A cell may be created only with AFSA's written consent",
+      "Captive takaful business, which the Fees Rules price separately from captive insurance business",
+      "A captive may be self-managed or managed by an insurance manager authorised by AFSA. Only a firm incorporated under AIFC law may apply for a captive licence"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "AIFC Fees Rules, as amended on 13 November 2025 and in force from 1 December 2025. The application fee for captive insurance business other than through a protected cell company is US$7,000. Through a protected cell company it is US$7,000 plus US$1,000 for each cell. Captive takaful business uses the same two amounts. If the applicant seeks more than one regulated activity, it pays the highest fee plus 50 percent of the fee for each additional activity. Each approved-individual application is US$500. Registration with the Registrar of Companies is a separate fee: US$500 online or US$1,500 on paper for a private company, and US$100 online or US$1,500 on paper for a protected cell company. A transfer of incorporation into or out of the AIFC is US$5,000. The AFSA page on carrying on contracts of insurance still displays the general insurance-business application fee of US$14,000. That is the Fees Rules amount for insurance business, not the captive amount.",
+      "annual_fees": "Annual supervision fee for captive insurance business other than through a protected cell company: US$4,200. Through a protected cell company: US$4,900 plus US$700 for each cell. Captive takaful business uses the same structure. The first annual fee is paid in full within 21 days of the licence and is pro-rated over the whole months left in the year. Later annual fees are due on or before 1 January. Where more than one activity is licensed, the fixed component is the highest fixed fee plus 50 percent of the fixed fee for each additional activity. The general insurance-business supervision fee of US$9,800 is a different row in the same schedule.",
+      "premium_tax_rate": "No premium-tax rate is set in PINS Chapter 14 or in Article 6 of the Constitutional Statute. Corporate income tax and value-added tax on the listed insurance, reinsurance, and insurance-management services can be exempt until 1 January 2066, subject to the actual-presence conditions. The regulatory charge that is fixed in the rules is the annual supervision fee."
+    },
+    "annual_filing_requirements": "A captive insurer complies with the PINS prudential-return rules. Unless AFSA requires otherwise in writing, a Class 1 captive insurer may submit prudential returns semi-annually instead of quarterly. When an insurer submits its annual prudential returns, it must also provide an external audit opinion. Captive insurers also comply with the PINS systems-and-controls, risk-management, own-risk-and-solvency-assessment, investment, valuation, and actuarial-reporting rules. A captive carrying on long-term business complies with the segregation rules. A standard number of days after the year-end for the annual return was not extracted from Chapter 14. A protected cell company may not create a cell without AFSA's written consent, and each contract of insurance must be attributable to a particular cell.",
+    "captive_administrator": {
+      "name": "Authorisation, Astana Financial Services Authority",
+      "email": "authorisation@afsa.kz",
+      "phone": "+7 7172 959 000",
+      "fax": null
+    },
+    "licensing_speed": "The AFSA authorisation page states commitments for regulated-activity applications. AFSA says it will acknowledge an application within 2 working days, send an initial review letter within 4 weeks, and send second-review comments within 2 weeks after an updated package. The applicant has up to 2 months to answer the first comments. AFSA says the average time to process a materially complete application for regulated activities or market activities is around two to three months, not counting time spent waiting for the applicant. The page does not set a different timetable for a captive.",
+    "regulator": {
+      "name": "Astana Financial Services Authority",
+      "address": "Mangilik El, bldg 55/17 C3.2, Astana, Republic of Kazakhstan",
+      "website": "https://afsa.aifc.kz/authorisation/"
+    }
   },
   {
     "name": "Kentucky",
-    "summary": "Kentucky is an established midwestern domicile that has grown to over 80 licensed captives across diverse industries like healthcare, banking, and manufacturing. It features a dedicated staff and graduated premium tax rates that become lower as premium volumes rise. A minimum annual tax of $5,000 is required if regular premium taxes fall below that threshold.",
-    "jurisdiction": "Onshore (USA)",
-    "legislation": "Kentucky Department of Insurance framework",
-    "min_capital": {
-      "Pure / Special Purpose": "$250,000",
-      "Most Others": "$500,000"
-    },
-    "tax_notes": "$5,000 minimum annual premium tax",
     "slug": "kentucky",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (USA)",
+    "summary": "Kentucky licenses captive insurers under Subtitle 49 of KRS Chapter 304, enacted in 2000 and administered by the Division of Financial Standards and Examination in the Kentucky Department of Insurance. The subtitle covers pure, consortium, sponsored, special purpose, agency, and industrial insured captives, and it treats a branch captive as a pure captive for Kentucky operations unless the commissioner permits otherwise. A sponsored captive may use protected cells. Unimpaired paid-in capital and surplus is at least $250,000 for a pure captive and for a special purpose captive, and at least $500,000 for a consortium, sponsored, agency, or industrial insured captive. A reciprocal captive maintains at least $500,000 of free surplus. Direct premium tax runs from 0.4 percent to 0.075 percent across $20 million bands, assumed-reinsurance tax runs from 0.225 percent to 0.025 percent, and the minimum annual tax is $5,000. The tax is in lieu of other Kentucky taxes. The department's captive pages do not publish a current count of licensed captives or a captive-unit headcount.",
+    "legislation": "Kentucky Revised Statutes Chapter 304, Subtitle 49, KRS 304.49-010 to 304.49-230, and 806 KAR Chapter 49",
+    "legislation_year": 2000,
+    "applicable_legislation": "KRS 304.49-010 to 304.49-230, created by 2000 Ky. Acts ch. 434, effective July 14, 2000, and amended by 2006 Ky. Acts ch. 252 and by 2010 Ky. Acts chs. 24 and 91, effective July 15, 2010. Capital and surplus are KRS 304.49-040. Reports are KRS 304.49-070, amended again by 2012 Ky. Acts ch. 74, effective July 12, 2012. Examinations are KRS 304.49-080. Premium tax is KRS 304.49-220. Sponsored captives and protected cells are KRS 304.49-190 and 304.49-228. Fees prescribed under KRS 304.4-010 are set by 806 KAR 4:010. Application contents are 806 KAR 49:020. The captive premium-tax return is Kentucky Department of Revenue Form 74A106.",
+    "min_capital": {
+      "Pure captive insurer": "At least $250,000 of unimpaired paid-in capital and surplus (KRS 304.49-040(1)(a)).",
+      "Consortium, sponsored, agency, or industrial insured captive insurer": "At least $500,000 of unimpaired paid-in capital and surplus (KRS 304.49-040(1)(b)).",
+      "Special purpose captive insurer": "At least $250,000 of unimpaired paid-in capital and surplus, or another amount determined by the commissioner (KRS 304.49-040(1)(c)).",
+      "Captive organized as a reciprocal insurer": "At least $500,000 of free surplus, notwithstanding the amounts above (KRS 304.49-040(2)).",
+      "Additional capital and form": "The commissioner may prescribe additional capital and surplus based on the type, volume, and nature of the business. Capital and surplus may be cash, an irrevocable letter of credit issued by a bank the commissioner approves and chartered by Kentucky or a member bank of the Federal Reserve System, a surplus note the commissioner approves, or other assets the commissioner approves. A surplus note may not be used for the initial minimum capital and surplus of a non-mutual captive.",
+      "Branch captive insurer": "A trust fund in the United States, funded by an irrevocable letter of credit or other acceptable asset, secures liabilities of the branch. The security may be no less than the capital and surplus required by KRS 304.49-040 plus reserves on the branch policies or reinsurance contracts, including losses, allocated loss-adjustment expenses, incurred-but-not-reported losses, and unearned premiums. If a reinsurer already holds security for the branch loss reserves, the commissioner may permit the trust to be reduced by that amount while the security remains posted. A letter of credit must be established, issued, or confirmed by a bank chartered in Kentucky or a Federal Reserve member bank."
+    },
+    "tax_notes": "KRS 304.49-220 requires every captive holding a subtitle 49 certificate to file a statement under oath with the Department of Revenue and to pay, on or before March 1, a tax on direct premiums collected or contracted for in the preceding calendar year. Return premiums, including dividends on unabsorbed premiums or premium deposits returned or credited to policyholders, are deducted. The direct rates are 0.4 percent on the first $20,000,000, 0.3 percent on the next $20,000,000, 0.2 percent on the next $20,000,000, and 0.075 percent thereafter. Assumed reinsurance premiums are taxed at 0.225 percent on the first $20,000,000, 0.150 percent on the next $20,000,000, 0.050 percent on the next $20,000,000, and 0.025 percent thereafter. Reinsurance premium that was taxed on a direct basis is not taxed again. No reinsurance tax is payable on assets received for the assumption of loss reserves and other liabilities of another insurer or self-insurer under common ownership and control, if the transaction discontinues that insurer or self-insurer and the parties intend to renew or maintain the business with the captive. If the direct and reinsurance taxes together are less than $5,000, the tax is $5,000. No annual maximum is stated. Two or more captives under common ownership and control are taxed as one. Common ownership and control means direct or indirect ownership of 80 percent or more of the voting stock, or, for mutuals, of the surplus and the voting power. A branch captive is taxed only on branch business. The tax is all the tax collectible under Kentucky law from a captive insurer and is in lieu of all excise, license, occupational, or other taxes imposed by the state or a local taxing district. By June 30 the Department of Revenue distributes 10 percent of the premium-tax revenue collected under this section to the Department of Insurance for captive regulation. Department of Revenue Form 74A106 states the same rates and the $5,000 minimum. No separate Kentucky corporate income-tax rate is imposed by Subtitle 49.",
+    "contact_name": "Division of Financial Standards and Examination, Kentucky Department of Insurance",
+    "contact_email": "DOI.FinancialStandardsMail@ky.gov",
+    "last_verified": "2026-12-02",
+    "source_urls": [
+      "https://captive.insurance.ky.gov/",
+      "https://captive.insurance.ky.gov/staff.aspx",
+      "https://captive.insurance.ky.gov/newstatic_info.aspx?static_id=580",
+      "https://insurance.ky.gov/ppc/new_default.aspx?divid=6",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30218",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30219",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30221",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40309",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30225",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30236",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30243",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=30239",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=16748",
+      "https://apps.legislature.ky.gov/law/kar/titles/806/004/010/",
+      "https://apps.legislature.ky.gov/law/kar/titles/806/049/020/",
+      "https://revenue.ky.gov/Forms/74A106(1-24).pdf"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Pure captive insurers, insuring the parent, affiliated companies, or a controlled unaffiliated business",
+      "Consortium captive insurers, insuring member organizations, their affiliated companies, and the consortium itself",
+      "Industrial insured captive insurers, insuring the industrial insureds in the group and their affiliated companies. An industrial insured is the insured defined in KRS 304.11-020(2). The dollar tests in that section were not restated here",
+      "Agency captive insurers, owned by one or more licensed insurance producers and insuring only risks on policies placed through their owners",
+      "Sponsored captive insurers, insuring participants through participant contracts and segregating each participant's liability in one or more protected cells",
+      "Special purpose captive insurers, designated by the commissioner for one specific purpose or transaction",
+      "Branch captive insurers. For Kentucky operations a branch is a pure captive unless the commissioner permits otherwise",
+      "Captives organized as reciprocal insurers",
+      "A captive formed as a risk retention group, which files the reports required of a risk retention group rather than only the ordinary captive report"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "KRS 304.49-020(8) requires a nonrefundable fee, as stated in KRS 304.4-010, for examining, investigating, and processing the application, plus a certificate-of-authority fee for the year of registration and a renewal fee each later year. KRS 304.4-010 tells the commissioner to prescribe the fees by regulation. 806 KAR 4:010, section 3, says a statutory reference to a fee under KRS 304.4-010 means a fee in that regulation. The regulation charges $500 to issue an original certificate of authority, $50 to amend a certificate to add a line, and $100 to renew a certificate each year. It also charges $100 to file an original charter, bylaws, and records of organization, and $50 to file amended charter documents. It does not publish a separate dollar amount titled as a captive application-processing fee. The commissioner may charge the applicant the reasonable cost of outside legal, financial, and examination services. Secretary of State organization fees are not set in Subtitle 49.",
+      "annual_fees": "Certificate renewal is $100 each year under 806 KAR 4:010. The premium tax is the separate charge under KRS 304.49-220. Subtitle 49 says a captive is not required to make any annual report except as that subtitle provides, so the general $100 annual-statement filing fee in 806 KAR 4:010 is not restated here as a captive fee.",
+      "premium_tax_rate": "Direct premiums: 0.4 percent, 0.3 percent, 0.2 percent, and 0.075 percent on successive $20,000,000 bands. Assumed reinsurance: 0.225 percent, 0.150 percent, 0.050 percent, and 0.025 percent on successive $20,000,000 bands. Minimum $5,000. No maximum is stated. Due March 1. The tax is in lieu of other Kentucky state and local taxes on the captive."
+    },
+    "annual_filing_requirements": "On or before March 1, each captive submits a report of its financial condition verified by oath of two executive officers (KRS 304.49-070). The report uses generally accepted accounting principles unless the commissioner approves statutory accounting principles or international accounting standards, with the modifications the commissioner requires or accepts. A captive may apply to report on a fiscal year, in which case the report is due 60 days after the fiscal year-end. A risk retention group captive files the reports required by KRS 304.2-205 and an actuarial opinion summary under KRS 304.3-242. A certification of loss and loss-expense reserves and an opinion of reserve adequacy may be filed instead of an actuarial opinion summary, unless the commissioner requests the summary. A sponsored captive files the financial reports the commissioner requires, including accounting statements for each protected cell, and gives written notice within 10 business days of a protected cell that is insolvent or unable to meet its claim or expense obligations. Sixty days after the fiscal year-end, a branch captive files a copy of the reports required in the jurisdiction where the foreign captive is formed. The commissioner may waive the captive annual statement for business written in that foreign jurisdiction if the domiciliary report is adequate. The premium-tax return goes to the Department of Revenue by March 1, with a copy of the captive annual statement filed with the commissioner. The board, or the subscribers' advisory committee of a reciprocal, holds at least one meeting each year in Kentucky, and the principal place of business, or the branch's principal place of business, is in Kentucky. KRS 304.49-080 makes a captive subject to the examination provisions of KRS 304.2-210 to 304.2-300. The commissioner may extend the period between examinations if the captive has a comprehensive annual audit, of a scope satisfactory to the commissioner, by independent auditors the commissioner approves. The department's captive page states that captives are examined every 3 to 5 years. The day-count inside KRS 304.2-210 to 304.2-300 was not extracted. The same page says a captive retains a captive manager doing business in Kentucky and retains deposit accounts with an approved bank. A separate statutory section stating that manager requirement was not extracted.",
+    "captive_administrator": {
+      "name": "Division of Financial Standards and Examination, Kentucky Department of Insurance",
+      "email": "DOI.FinancialStandardsMail@ky.gov",
+      "phone": "(502) 564-6082",
+      "fax": "(502) 564-4604"
+    },
+    "licensing_speed": "KRS 304.49-020 and 806 KAR 49:020 do not state a number of days for issuing a certificate of authority. Before the certificate is issued, the department may conduct an organizational investigation or examination of the charter, bylaws, minute books, capital and surplus, principal place of business, assets and liabilities, and investment practices. 806 KAR 49:020 says the commissioner may revoke a certificate if the company has not commenced business according to its plan of operation within two years of being licensed.",
+    "regulator": {
+      "name": "Kentucky Department of Insurance",
+      "address": "500 Mero Street, Frankfort, Kentucky 40601. The captive staff page also prints 500 Mero St, SE 2 11, Frankfort, Kentucky 40601.",
+      "website": "https://captive.insurance.ky.gov/"
+    }
   },
   {
     "name": "Labuan",
