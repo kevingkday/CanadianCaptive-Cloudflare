@@ -2410,35 +2410,125 @@
   },
   {
     "name": "Labuan",
-    "summary": "Labuan IBFC is Asia's premier international financial hub, uniquely offering shariah-compliant Islamic captives, known as takaful captives. It is a substance-enabling jurisdiction with access to Malaysia's network of over 70 double taxation treaties. Every captive must have an operational office in Labuan or appoint a licensed underwriting manager.",
-    "jurisdiction": "Offshore (Malaysia)",
-    "legislation": "Labuan Islamic Financial Services and Securities Act 2010",
-    "min_capital": {
-      "Requirement": "Risk-commensurate working funds in a Labuan bank"
-    },
-    "tax_notes": "Fiscal neutrality and certainty",
     "slug": "labuan",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Offshore (Malaysia)",
+    "summary": "Labuan Financial Services Authority licenses Labuan captive insurance business under the Labuan Financial Services and Securities Act 2010 and Labuan captive takaful business under the Labuan Islamic Financial Services and Securities Act 2010. Section 103 requires working funds of at least RM300,000 for a business that is solely captive insurance, kept in a bank in Labuan, and the Authority may set another amount. The captive guidelines in force from 1 January 2024 set RM300,000 for a captive insuring a related or associate corporation and RM500,000 where the Authority authorises cover for any other person. A clarification of 14 November 2025 applies the RM500,000 working-fund figure to a multi-owner captive and sets the external rent-a-captive solvency test. Insurance is a Labuan trading activity. The Labuan Business Activity Tax Act 1990, in the text as at 1 January 2026, charges that activity at 3 percent of audited net profits where the substance rules are met, and at 24 percent where they are not. Circular No. 338/2026/ALL states that the revised fee regulations were gazetted and came into effect on 1 July 2026. The pages reviewed do not publish a captive count.",
+    "legislation": "Labuan Financial Services and Securities Act 2010 (Act 704), Part VII, and the Guidelines on Captive Insurance Business in Labuan IBFC",
+    "legislation_year": 2010,
+    "applicable_legislation": "Labuan Financial Services and Securities Act 2010 (Act 704), reprint as at 15 October 2022, including the definition of Labuan captive insurance business and sections 102 and 103 on licensing and working funds, and section 109 on the margin of solvency. Labuan Islamic Financial Services and Securities Act 2010 (Act 705), under which the captive guidelines require a captive takaful licence. Guidelines on Captive Insurance Business in Labuan International Business and Financial Centre, issued 21 August 2023 and in force from 1 January 2024. Guidelines on Capital Adequacy Requirements for Labuan Captive Insurance and Takaful Business, in force from 1 January 2021, and the Clarification Note of 14 November 2025. Labuan Business Activity Tax Act 1990 (Act 445), text as at 1 January 2026, and the Labuan Business Activity Tax (Requirements for Labuan Business Activity) Regulations 2021, P.U. (A) 423. Labuan Companies Act 1990 is the companies statute named in the Authority's insurance FAQ. The revised fee regulations came into effect on 1 July 2026 under Circular No. 338/2026/ALL.",
+    "min_capital": {
+      "Statutory working funds for captive business only": "At least RM300,000, or the equivalent in any foreign currency, or another amount or denomination the Authority specifies. The sum is maintained in an account with a bank in Labuan and is evidenced by a certificate of that bank when the application is made. The Authority may specify a lesser amount, having regard to the business proposed, if the applicant provides a guarantee for the difference on terms the Authority accepts (Labuan Financial Services and Securities Act 2010, section 103).",
+      "Related or associate corporation": "Paid-up capital unimpaired by losses of RM300,000, or the equivalent in any foreign currency, for a subsidiary. A branch maintains a surplus of assets over liabilities of at least RM300,000 in the books of its Labuan office. This is the figure in paragraph 7.1 of the captive guidelines for a captive under paragraphs 5.1(i) and 5.1(ii), covering a related corporation or an associate corporation. The Authority may require more.",
+      "Any other person the Authority authorises": "Paid-up capital unimpaired by losses of RM500,000, or the equivalent, for a subsidiary, and a surplus of assets over liabilities of at least RM500,000 for a branch (paragraph 7.1, for paragraph 5.1(iii)). The 14 November 2025 clarification states that, in line with paragraph 7.1, the minimum working fund for a multi-owner captive is RM500,000 or its equivalent. Appendix II describes a master rent-a-captive, a protected cell company, a multi-owner captive, and an agency or intermediary-owned captive in this group.",
+      "Ongoing solvency, pure, single-owner, group, and association": "The surplus of assets over liabilities is at least the higher of the RM300,000 working fund, 10 percent of net premium or contribution income of the preceding year, and 10 percent of the net provision for outstanding claims of the preceding year, for general insurance or general takaful. For life insurance or family takaful it is the higher of the RM300,000 working fund and 2.5 percent of the actuarial valuation of liabilities at the last valuation date (capital-adequacy guidelines, paragraph 5.3).",
+      "Ongoing solvency, master rent-a-captive and protected cell company": "The same percentage tests, but the working-fund limb is RM500,000. For a protected cell company the test uses the aggregate of the core and the cells. A cell, and a subsidiary rent-a-captive, has no separate working-fund limb in that table: general business is the higher of 10 percent of that cell's or subsidiary's net premium and 10 percent of its net outstanding claims, and life or family business is 2.5 percent of its actuarial liabilities.",
+      "External rent-a-captive": "The clarification of 14 November 2025 sets the external rent-a-captive solvency test without a working-fund limb. General business is the higher of 10 percent of its net premium or contribution income for the preceding year and 10 percent of its net outstanding claims. Life or family business is 2.5 percent of the actuarial valuation of its liabilities. Appendix II says an external rent-a-captive uses the working capital of the master rent-a-captive. Paragraph 7.1 still states RM500,000 for a captive under paragraph 5.1(iii)."
+    },
+    "tax_notes": "The Labuan Business Activity Tax Act 1990, in the Attorney General's Chambers text as at 1 January 2026, defines a Labuan trading activity to include insurance. Section 4 charges tax at 3 percent on the chargeable profits of a Labuan trading activity. Chargeable profits are the net profits in the audited accounts for that activity, excluding royalty and other income from the commercial exploitation of an intellectual property right, which is taxed under the Income Tax Act 1967. Section 2B(1A) charges 24 percent on chargeable profits for a year of assessment if the entity fails to comply with the substance regulations for the basis period. Those chargeable profits are likewise the audited net profits, with the same intellectual-property exclusion. Section 9 does not charge a Labuan non-trading activity. Insurance is not in that class. An entity that carries on both is deemed to carry on a trading activity. P.U. (A) 423, the Labuan Business Activity Tax (Requirements for Labuan Business Activity) Regulations 2021, requires a first-party Labuan captive insurer or first-party captive takaful operator to have at least 2 full-time employees in Labuan and annual operating expenditure in Labuan of at least RM100,000. A third-party captive insurer or third-party captive takaful operator must have at least 3 full-time employees and the same RM100,000. The Inland Revenue Board guideline on Labuan trading and non-trading activity repeats those figures and the 3 percent and 24 percent rates. Section 3A allows an irrevocable election, made within three months after the beginning of the basis period unless the Director General extends the time, to be charged under the Income Tax Act 1967 instead. Section 3(2) applies Part XI of the Income Tax Act 1967, on domestic top-up tax and multinational top-up tax under the GloBE rules, to a Labuan entity that is a constituent entity of a multinational group with annual revenue of EUR 750 million or more in at least two of the four preceding financial years. The Authority's insurance FAQ states that a Labuan protected cell company is taxed at 3 percent of audited net profits, that cell income is taxed on a consolidated basis in the name of the company, and that dividends received from the company by the cells are tax-exempt. No premium-tax rate is set in the Labuan Financial Services and Securities Act 2010 provisions reviewed. The return of profits is due within seven months after the accounting period.",
+    "contact_name": "Authorisation and Licensing Unit, Labuan Financial Services Authority",
+    "contact_email": "licensing@labuanfsa.gov.my",
+    "last_verified": "2026-12-04",
+    "source_urls": [
+      "https://www.labuanfsa.gov.my/clients/asset_120A5FB8-61B6-45E8-93F0-3F79F86455C8/contentms/img/documents/Legislation_and_Guidelines/Guidelines/Insurance/2023/Guidelines%20on%20Captive%20Insurance%20Business%20in%20Labuan%20IBFC.pdf",
+      "https://www.labuanfsa.gov.my/clients/asset_120A5FB8-61B6-45E8-93F0-3F79F86455C8/contentms/img/documents/Legislation_and_Guidelines/Guidelines/Insurance/Guidelines%20on%20Capital%20Adequacy%20Requirements%20for%20Labuan_01112019.pdf",
+      "https://www.labuanfsa.gov.my/regulations/guidelines/insurance/guidelines-on-capital-adequacy-requirements-for-labuan-captive-insurance-and-takaful-business/clarification-note-for-guidelines-on-capital-adequacy-requirements-for-labuan-captive-insurance-and-takaful-business",
+      "https://www.labuanfsa.gov.my/clients/asset_717D5286-17F8-4620-B852-83CA4FFCC30C/contentms/img/documents/regulations/legislation/2026/LFSSA-updated-2022_19102026.pdf",
+      "https://www.labuanfsa.gov.my/clients/asset_717D5286-17F8-4620-B852-83CA4FFCC30C/contentms/img/documents/regulations/legislation/2026/LBATA-updated-2026_19102026.pdf",
+      "https://www.labuanfsa.gov.my/clients/asset_120A5FB8-61B6-45E8-93F0-3F79F86455C8/contentms/img/documents/Legislation_and_Guidelines/Guidelines/tax-related/2021/Labuan%20Business%20Activity%20Tax%20(Requirements)%20Regulations%202021%20%5BP.U%20(A)%20423-2021%5D%20_25112021.pdf",
+      "https://www.hasil.gov.my/wp-content/uploads/guidlines-labuan-trading-activity-and-labuan-non-trading-activity.pdf",
+      "https://www.labuanfsa.gov.my/clients/asset_717D5286-17F8-4620-B852-83CA4FFCC30C/contentms/img/documents/aob/fee-schedule/2026/Revised-Fee-Structure-Effective-1-January-2026-Table_FINALISED_06012025.pdf",
+      "https://www.labuanfsa.gov.my/regulations/guidelines/general/the-gazettement-of-revised-fee-regulations-2026-for-labuan-ibfc/the-gazettement-of-revised-fee-regulations-2026-for-labuan-ibfc",
+      "https://www.labuanfsa.gov.my/areas-of-business/financial-services/insurance/faq",
+      "https://www.labuanfsa.gov.my/contact-us"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Pure or single-owner captives writing the risks of the owner and affiliates",
+      "Group and association captives writing the risks of their owners and affiliates, including a captive owned by members of a common industry or trade association",
+      "Multi-owner captives owned by two or more unrelated persons and writing the risks of those owners and affiliates",
+      "Master rent-a-captives, subsidiary rent-a-captives, and external rent-a-captives. A subsidiary rent-a-captive is at least 50 percent owned by the master and uses the master's working capital. An external rent-a-captive is less than 50 percent owned by the master and also uses that working capital",
+      "Protected cell companies and cells. A cell may conduct either general or life business. The guidelines require conditions so that life and general funds are not co-mingled",
+      "Agency or intermediary-owned captives owned by insurance managers, underwriting managers, or insurance brokers",
+      "Direct insurance and reinsurance, general or life, including indirect insurable-interest risks. Direct Malaysian risks require approval from the domestic authority",
+      "Labuan captive takaful, which also requires an internal Shariah advisory board and compliance with the Directive on Islamic Financial Business in Labuan IBFC"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "The captive guidelines of 21 August 2023 still state a processing fee of USD 350 with the application, and say a fast-track application is available, subject to the Authority's acceptance, for an additional fee that the guidelines do not quantify. The Authority's revised fee schedule states a licence application fee of USD 500 and a fast-track processing fee under the Labuan Financial Services and Securities Act 2010 and the Labuan Islamic Financial Services and Securities Act 2010 of USD 1,500, both marked as effective from 1 January 2026. Circular No. 338/2026/ALL of 15 July 2026 states that the revised fee regulations have been gazetted and came into effect on 1 July 2026. The schedule is the Authority's published table of that revised structure. A separate row charges USD 1,000 a year for a Labuan company and USD 2,500 for a foreign Labuan company.",
+      "annual_fees": "The same revised schedule states annual licence fees, and the captive guidelines require the annual licence fee to be paid by 15 January. Pure captives, excluding a protected cell company, USD 4,000. Master rent-a-captive USD 4,000. Subsidiary rent-a-captive USD 1,000. External rent-a-captive USD 1,000. Protected cell company captive core USD 9,500. Protected cell company captive cell USD 3,000. The schedule's transitional table, which phases some increases through 2028, lists general and life insurers and several other licensees. It does not list these captive rows. A protected cell company notifies a new cell at least seven days before commencement and pays the cell's annual fee with that notice.",
+      "premium_tax_rate": "No premium-tax rate is set in the licensing provisions reviewed. The tax on a captive that meets the substance rules is the 3 percent Labuan business activity tax on audited net profits of the trading activity. Failure to meet the substance rules charges 24 percent. An irrevocable election can move the activity into the Income Tax Act 1967. A group within the EUR 750 million GloBE threshold is also within Part XI of that Act."
+    },
+    "annual_filing_requirements": "Audited financial statements are submitted within six months after the financial year-end. The statement of solvency is submitted on the year-end position within six months after the year-end, or on another date the Authority requests. The capital-adequacy guidelines direct that statement to the Industry Reporting Unit at irrc@labuanfsa.gov.my until the form is incorporated into the Statistical Management System. A protected cell captive also submits the statement half-yearly, by the 15th after the end of the reporting period. The Labuan business activity tax return of profits is furnished within seven months after the accounting period. Prior approval is required for a change of business plan, a change of 10 percent or more of the shareholding, appointment of directors and the principal officer, a change of place of business or an office outside Labuan, a reduction of capital below the prescribed minimum, an outsourcing arrangement, and a change of name. A branch notifies, rather than seeks approval for, a change of shareholding and the appointment of directors. Resignation of a director or principal officer, a change of Labuan office particulars, and a change of constituent documents are notified within seven days. Every captive is a member of the Labuan International Insurance Association, except that a subsidiary rent-a-captive may be represented by its master. The captive maintains an operational management office in Labuan or appoints a licensed Labuan underwriting manager.",
+    "captive_administrator": {
+      "name": "Authorisation and Licensing Unit, Labuan Financial Services Authority",
+      "email": "licensing@labuanfsa.gov.my",
+      "phone": "+603-8873 2000",
+      "fax": null
+    },
+    "licensing_speed": "The captive guidelines do not state a number of days. They allow a fast-track application, subject to the Authority's acceptance. The revised fee schedule states the fast-track processing fee under the two financial-services Acts at USD 1,500. The guidelines do not publish the number of days that fast track takes.",
+    "regulator": {
+      "name": "Labuan Financial Services Authority",
+      "address": "Level 17, Main Office Tower, Financial Park Complex, Jalan Merdeka, 87000 Labuan, Malaysia. Licence applications are addressed to the Head of the Authorisation and Licensing Unit at the 17th Floor of that building.",
+      "website": "https://www.labuanfsa.gov.my/regulations/guidelines/insurance"
+    }
   },
   {
     "name": "Liechtenstein",
-    "summary": "Liechtenstein offers an adept workforce and unique central European access to both the EU and Switzerland markets. Captives are subject to Solvency II and can insure subsidiaries across the European Economic Area and third countries. While it does not tax capital, it applies a flat 12.5% tax rate on taxable income.",
-    "jurisdiction": "Onshore (EEA)",
-    "legislation": "Insurance Supervision Act / Solvency II",
-    "min_capital": {
-      "Reinsurance": "EUR 1.2 million",
-      "Direct Writing (Non-life)": "EUR 2.5 million",
-      "Direct Writing (incl. Liability)": "EUR 3.7 million"
-    },
-    "tax_notes": "12.5% flat tax on income; CHF 30,000 license fee",
     "slug": "liechtenstein",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (EEA)",
+    "summary": "Liechtenstein supervises a captive, which the Insurance Supervision Act calls Eigenversicherung, under the Act of 12 June 2015. The Act implements Directive 2009/138/EC and applies to direct insurance and reinsurance carried on in or from Liechtenstein, including a captive. The Financial Market Authority is the supervisor. The absolute floor of the minimum capital requirement, amended by LGBl. 2023 No. 137, is EUR 2,700,000 for non-life business including a captive direct insurer, EUR 4,000,000 where any of classes 10 to 15 is covered, EUR 4,000,000 for life business including a captive direct insurer, and EUR 1,300,000 for a captive reinsurer. Profit tax under the Tax Act of 23 September 2010 is 12.5 percent of taxable net profit, with a minimum of CHF 1,800. The authorisation fee for a captive is CHF 40,000 and the annual base supervision levy is CHF 25,000. At the end of 2025 the Authority reported 30 insurance undertakings and said the reinsurance undertakings are exclusively captives. It did not publish a captive-only count. The Authority's 2026 market publication states direct market access to the European Economic Area and to Switzerland.",
+    "legislation": "Insurance Supervision Act of 12 June 2015 (Versicherungsaufsichtsgesetz, VersAG), LGBl. 2015 No. 231",
+    "legislation_year": 2015,
+    "applicable_legislation": "Insurance Supervision Act of 12 June 2015, consolidated text, including Article 2 on captives and Article 51 on the minimum-capital floors, as amended by LGBl. 2023 No. 137. The Act implements Directive 2009/138/EC. Financial Market Authority Act of 18 June 2004, consolidated text, Annex 1 and Annex 2, for the authorisation fee and the annual supervision levy. Tax Act of 23 September 2010 (Steuergesetz), consolidated text, Articles 61, 62, and 66 to 71. FMA Instruction 2017/26 on formation of an insurance undertaking is still published. Its capital floors predate LGBl. 2023 No. 137. FMA Guidance 2020/5 on the equalisation reserve for captives, published April 2020 and last amended 5 February 2021.",
+    "min_capital": {
+      "Non-life, including a captive direct insurer": "The minimum capital requirement may not fall below EUR 2,700,000, or the equivalent in Swiss francs (Insurance Supervision Act, Article 51(2)(a), as amended by LGBl. 2023 No. 137).",
+      "Non-life including classes 10 to 15, including a captive insurer": "EUR 4,000,000, or the equivalent in Swiss francs, where all or some of the risks in one of classes 10 to 15 in Annex 1(A) are to be covered (Article 51(2)(b)).",
+      "Life, including a captive direct insurer": "EUR 4,000,000, or the equivalent in Swiss francs (Article 51(2)(c)).",
+      "Captive reinsurer": "EUR 1,300,000, or the equivalent in Swiss francs. The floor for a reinsurer that is not a captive reinsurer is EUR 3,900,000 (Article 51(2)(d)).",
+      "Minimum capital requirement relative to the solvency capital requirement": "The minimum capital requirement may not be less than 25 percent, and may not be more than 45 percent, of the solvency capital requirement under Article 42, including any capital add-on (Article 51(1)). It is calculated at least quarterly. Eligible basic own funds must cover it (Article 49). FMA Instruction 2017/26 still prints the earlier floors of EUR 2,500,000, EUR 3,700,000, EUR 3,600,000, and EUR 1,200,000. Those are not the amounts in the consolidated Act.",
+      "Where life and non-life are carried on together": "Articles 25 and 52 require a notional life minimum capital requirement and a notional non-life minimum capital requirement. The government regulates the detail by ordinance."
+    },
+    "tax_notes": "Article 61 of the Tax Act of 23 September 2010 sets the profit tax at 12.5 percent of taxable net profit. Article 62 sets a minimum profit tax of CHF 1,800, which is creditable in full against the profit tax and is due regardless of how long the liability lasts in the tax year. The minimum is not charged where the purpose is exclusively a commercial business conducted in a commercial manner and the average balance-sheet total of the last three financial years does not exceed CHF 500,000. The consolidated Act does not set a separate capital tax on a captive. Article 66 charges a formation duty of 1 percent of capital, with a general allowance of CHF 1 million, reduced to 0.5 percent on capital above CHF 5 million and to 0.3 percent on capital above CHF 10 million, where the Swiss stamp legislation does not apply. Articles 67 to 71 charge a levy on insurance premiums where the insured risk is located in Liechtenstein, unless the Swiss stamp legislation applies. The levy is 5 percent of the cash premium, and 2.5 percent for life insurance. Reinsurance premiums are excepted, as are the other classes listed in Article 69. There is no captive-specific exemption from the profit tax in the articles reviewed. The 1998 captive capital-tax amendment was made to the former tax law and is not the text of the 2010 Act.",
+    "contact_name": "Financial Market Authority Liechtenstein",
+    "contact_email": "info@fma-li.li",
+    "last_verified": "2026-12-04",
+    "source_urls": [
+      "https://www.gesetze.li/konso/html/2015.231",
+      "https://www.gesetze.li/konso/pdf/2004.175",
+      "https://www.gesetze.li/konso/html/2010340000",
+      "https://www.fma-li.li/de/finanzdienstleister/bereich-versicherungen-vorsorgeeinrichtungen/versicherungsunternehmen/bewilligung-zulassung",
+      "https://www.fma-li.li/de/finanzdienstleister/bereich-versicherungen-vorsorgeeinrichtungen/versicherungsunternehmen/regulierung-rechtsgrundlagen",
+      "https://www.fma-li.li/fma-li/documents/rechtsgrundlagen/wegleitungen/fma-wegleitung-grundung-eines-vu-en-final.pdf",
+      "https://www.fma-li.li/fma-li/documents/rechtsgrundlagen/wegleitungen/fma-wl-2020-5-berechnung-schwankungsrueckstellung-captives.pdf",
+      "https://www.fma-li.li/fma-li/documents/publikationen/finanzplatz-liechtenstein/fma_finanzplatz_liechtenstein_2026.pdf"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive direct insurance, which the Act calls a firmeneigenes Versicherungsunternehmen and defines as an insurer owned by a financial undertaking other than an insurer or a group of insurers, or by a non-financial undertaking, and insuring exclusively the risks of the undertaking or undertakings that own it or of the group to which it belongs",
+      "Captive reinsurance on the same ownership and exclusive-risk basis. The Authority's 2026 market publication says the reinsurance undertakings are exclusively captives",
+      "Non-life and life captive business. Classes 10 to 15 raise the non-life absolute floor",
+      "Special purpose vehicles, which Article 2(1)(b) subjects to the reinsurance provisions by analogy. A special purpose vehicle is not the captive class",
+      "Small insurance undertakings, which the Financial Market Authority Act prices separately from captives"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Financial Market Authority Act, Annex 1, heading D. The fee for granting or refusing an authorisation under the Insurance Supervision Act is CHF 40,000 for a captive. It is CHF 80,000 for an insurance undertaking, CHF 30,000 for a small insurance undertaking, and CHF 30,000 for a special purpose vehicle. Adding a class of business is CHF 10,000 for each class. The formation duty under the Tax Act is separate.",
+      "annual_fees": "Annex 2 of the same Act. The annual base levy is CHF 25,000 for a captive. An additional levy of 0.0025 percent of the balance-sheet total is charged on the total at the end of the last completed financial year. For an undertaking authorised during the levy year, the following year's additional levy uses the balance-sheet total at the end of the current financial year. The total annual supervision levy for a captive is capped at CHF 100,000. A group-supervision supplement of CHF 15,000 to CHF 200,000 can be added, depending on whether the Authority leads the group supervision, supervises a subgroup, or sits on the college. The base levy for an insurance undertaking that is not a captive is CHF 75,000, and its cap is CHF 200,000, or CHF 500,000 if it is part of an insurance group.",
+      "premium_tax_rate": "No premium-tax rate is set in the Insurance Supervision Act. Where the insured risk is located in Liechtenstein, the Tax Act charges 5 percent of the cash premium, or 2.5 percent for life insurance, and excepts reinsurance. Profit tax is 12.5 percent of taxable net profit, with the CHF 1,800 minimum in Article 62."
+    },
+    "annual_filing_requirements": "The solvency capital requirement is calculated at least annually and the result is reported to the Authority. The minimum capital requirement is calculated at least quarterly, apart from the Article 51(1) comparison with the solvency capital requirement, and the result is reported to the Authority immediately after each calculation (Article 71). If the minimum capital requirement is no longer covered, or may not be covered within three months, the undertaking notifies the Authority at once and, within one month, submits a short-term financing plan to restore cover within three months of the finding (Article 84). FMA Guidance 2020/5, last amended on 5 February 2021, sets the equalisation reserve for direct and reinsurance captives. The maximum is 17.5 times the average premium earned on the undertaking's own account over the last five years, and the minimum is 30 percent of that maximum. The guidance requires an observation period of 15 to 30 years, and at least ten years. No equalisation reserve is set while a loss carry-forward remains, and a technical loss is set against the reserve. The day-count for filing the annual accounts was not extracted from the Act.",
+    "captive_administrator": {
+      "name": "Financial Market Authority Liechtenstein",
+      "email": "info@fma-li.li",
+      "phone": "+423 236 73 73",
+      "fax": "+423 236 73 74"
+    },
+    "licensing_speed": "FMA Instruction 2017/26 does not state a number of days for granting an authorisation. The application must show eligible basic own funds covering the absolute floor, and forecasts for at least three full financial years showing that the solvency capital requirement and the minimum capital requirement will be covered. The Authority's authorisation page says the financial structure is set in each case from the business plan.",
+    "regulator": {
+      "name": "Financial Market Authority Liechtenstein (Finanzmarktaufsicht Liechtenstein)",
+      "address": "Landstrasse 109, Postfach 279, 9490 Vaduz, Liechtenstein",
+      "website": "https://www.fma-li.li/de/finanzdienstleister/bereich-versicherungen-vorsorgeeinrichtungen/versicherungsunternehmen/regulierung-rechtsgrundlagen"
+    }
   },
   {
     "name": "Luxembourg",
@@ -2499,20 +2589,64 @@
   },
   {
     "name": "Malta",
-    "summary": "Malta is the only EU member state with protected cell company (PCC) legislation that extends to brokers and insurance managers beyond traditional insurers. Its PCCs offer unique shared economies of scale and direct access to the EU market, effectively reducing fronting costs. The domicile is Fitch A+ rated and focuses on facilitating blockchain technology and legal certainty for smart contracts.",
-    "jurisdiction": "Onshore (EU)",
-    "legislation": "PCC Legislation (MFSA regulated)",
-    "min_capital": {
-      "Captive Reinsurance": "EUR 1.2 million",
-      "Direct Insurer": "EUR 2.5 - 3.7 million",
-      "Individual Protected Cells": "No minimum"
-    },
-    "tax_notes": "Direct access to UK and EU markets",
     "slug": "malta",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (EU)",
+    "summary": "Malta authorises a captive insurance undertaking and a captive reinsurance undertaking under the Insurance Business Act, Chapter 403, and the Insurance Business (Captive Insurance Undertakings and Captive Reinsurance Undertakings) Regulations, S.L. 403.11. The Malta Financial Services Authority is the competent authority. The Act and the Insurance Rules apply to a captive as they apply to an insurer or reinsurer whose head office is in Malta, with the modifications in regulation 4, including a three-month period for determining a complete application. Chapter 5 of the Insurance Rules sets the absolute floor of the minimum capital requirement at EUR 2,700,000 for direct general business, including a captive insurer, EUR 4,000,000 where any of classes 10 to 15 is covered, EUR 4,000,000 for direct long-term business, including a captive insurer, and EUR 1,300,000 for a captive reinsurer. A captive may be a protected cell company under the Companies Act (Cell Companies Carrying on Business of Insurance) Regulations. A cell is not a separate company. Non-recourse to the core is available only where a cell writes affiliated insurance and holds own funds as if it were itself authorised. An authorisation of an undertaking whose head office is in Malta carries the European right to insure in another Member State or EEA state. The Authority's regulatory brochure, updated in October 2025, states that the tax rate on corporate income in Malta is 35 percent. A circular of 2 December 2026 says Solvency II 2020 Review forms may be submitted from 11 January 2027, and that the statutory processing period starts only when the transposing provisions enter into force. The pages reviewed do not publish a captive count.",
+    "legislation": "Insurance Business Act, Chapter 403, and the Insurance Business (Captive Insurance Undertakings and Captive Reinsurance Undertakings) Regulations, S.L. 403.11",
+    "legislation_year": 2003,
+    "applicable_legislation": "Insurance Business Act, Chapter 403, including the captive definitions, Article 7 on authorisation and the European right, Article 17 on the minimum capital requirement, and Articles 15 to 18 on solvency. Insurance Business (Captive Insurance Undertakings and Captive Reinsurance Undertakings) Regulations, S.L. 403.11, Legal Notice 334 of 2003, as amended by Legal Notices 288 of 2007 and 395 of 2015. Insurance Rules, Chapter 5, paragraph 5.6.4, on the absolute floor. Companies Act (Cell Companies Carrying on Business of Insurance) Regulations, S.L. 386.10, Legal Notice 243 of 2010, as amended by Legal Notices 391 of 2015 and 201 of 2024, including regulation 15A. Companies Act (Incorporated Cell Companies Carrying on Business of Insurance) Regulations, S.L. 386.13. Insurance Business Act (Fees) Regulations, 2024, Legal Notice 368 of 2024, in force from 1 January 2025, which repealed the Insurance Business (Fees) Regulations, S.L. 403.04. The Act transposes Directive 2009/138/EC. The Authority's circular of 2 December 2026 addresses the Solvency II 2020 Review, whose transposing provisions were not yet in force on that date.",
+    "min_capital": {
+      "Direct general business, including a captive insurer": "Absolute floor of the minimum capital requirement: EUR 2,700,000, or EUR 4,000,000 where all or some of the risks in one of classes 10 to 15 in Part I of the Third Schedule to the Act are covered (Insurance Rules, Chapter 5, paragraph 5.6.4(a)).",
+      "Direct long-term business, including a captive insurer": "Absolute floor of EUR 4,000,000 (paragraph 5.6.4(b)).",
+      "Captive reinsurance undertaking": "Absolute floor of EUR 1,300,000. The floor for reinsurance that is not captive reinsurance is EUR 3,900,000 (paragraph 5.6.4(c)).",
+      "Both long-term and general business": "The sum of the paragraph 5.6.4(a) and 5.6.4(b) amounts, for an undertaking authorised under Article 9 of the Act to carry on both (paragraph 5.6.4(d)).",
+      "Minimum capital requirement relative to the solvency capital requirement": "Eligible basic own funds must cover the minimum capital requirement. Subject to the absolute floor, it may not fall below 25 percent, and may not exceed 45 percent, of the solvency capital requirement, including any capital add-on (Chapter 5, paragraphs 5.6.1 and 5.6.6). It is calculated at least quarterly. These are the floors in the Chapter 5 text published by the Authority. The 2 December 2026 circular says the statutory processing period under the Solvency II 2020 Review starts only when the transposing provisions enter into force.",
+      "Protected cell writing affiliated insurance": "Regulation 15A of S.L. 386.10, added by Legal Notice 201 of 2024, allows a non-recourse agreement only where the cell writes exclusively affiliated insurance, the memorandum and articles permit it, and the cell holds eligible basic own funds to cover the solvency capital requirement at not less than the minimum capital requirement it would have if it were an authorised insurance or reinsurance undertaking. Compulsory insurance also requires guarantees satisfactory to the Authority. The regulations do not state a separate fixed floor of zero for a cell."
+    },
+    "tax_notes": "The Authority's regulatory brochure, updated in October 2025, states that companies which have their management in Malta, or are incorporated in Malta, are tax resident, and that the tax rate on corporate income is 35 percent of chargeable income, including the chargeable income of a branch of a foreign company. Chargeable income is the accounting profit of the fiscal year, adjusted for income and expenditure. The same brochure describes Malta's full imputation system. It says that, once corporate tax is applied, a shareholder may claim a refund of tax paid at company level, generally six-sevenths of the tax paid by the company on the distributed dividend, and five-sevenths where the distributed income is passive interest or royalties, subject to the anti-abuse rules the brochure describes. That refund is a shareholder claim. It is not a captive-specific exemption from the 35 percent charge, and these pages do not state an effective rate for a captive. No premium-tax rate was found in the Insurance Business Act materials or the 2024 fees regulations reviewed. The regulatory charge is the supervisory fee.",
+    "contact_name": "Insurance and Pensions Supervision, Malta Financial Services Authority",
+    "contact_email": "auinsurancepensions@mfsa.mt",
+    "last_verified": "2026-12-04",
+    "source_urls": [
+      "https://legislation.mt/eli/cap/403/eng/pdf",
+      "https://legislation.mt/eli/sl/403.11/eng/pdf",
+      "https://legislation.mt/eli/sl/386.10/eng/pdf",
+      "https://legislation.mt/eli/sl/386.13/eng/pdf",
+      "https://legislation.mt/eli/ln/2024/368/eng/pdf",
+      "https://www.mfsa.mt/wp-content/uploads/2019/03/Chapter_5.pdf",
+      "https://www.mfsa.mt/wp-content/uploads/2021/06/MFSA-Authorisation-Process-Service-Charter.pdf",
+      "https://www.mfsa.mt/wp-content/uploads/2026/12/Publication-of-Forms-Relating-to-Proportionality-Measures-Small-and-Non-Complex-Undertakings-SNCUs-and-Small-and-Non-Complex-Groups-SNCGs-under-the-Solvency-II-Framework.pdf",
+      "https://www.mfsa.mt/wp-content/uploads/2024/11/MFSA-Regulatory-Brochure-Financial-Services-in-Malta.pdf"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive insurance undertakings, owned by a financial undertaking other than an insurer or reinsurer or a group of insurers or reinsurers, or by a non-financial undertaking, and providing insurance exclusively for the risks of the undertaking or group to which the captive belongs",
+      "Captive reinsurance undertakings, owned on the same basis and providing reinsurance exclusively for those risks",
+      "Direct general business and direct long-term business. Classes 10 to 15 raise the general-business absolute floor",
+      "Captive insurers and captive reinsurers formed or converted as protected cell companies under S.L. 386.10. The name includes Protected Cell Company or PCC. A cell company's cells are not separate companies. Cellular assets are primarily used for a cell's liability, and non-cellular assets are used only after those cellular assets are exhausted, unless regulation 15A permits non-recourse",
+      "Incorporated cell companies and incorporated cells under S.L. 386.13. An incorporated cell is a limited liability company with separate legal personality and the same registered office as its incorporated cell company. It is not a subsidiary merely because it is an incorporated cell",
+      "A captive may appoint an insurance manager with the Authority's written approval. Regulation 4(3) limits the application of Article 10(2) of the Act to that appointment",
+      "Business in another Member State or EEA state under the European right in Article 7(3), for an undertaking whose head office is in Malta, subject to the notification the Act requires"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Insurance Business Act (Fees) Regulations, 2024, in force from 1 January 2025. Fees are not refundable. For a captive insurance or reinsurance undertaking, fees falling due in 2026 are EUR 900 per class of long-term business, with a minimum of EUR 9,000, and EUR 600 per class of general business, with a minimum of EUR 8,000. Fees falling due in 2027 and after are EUR 1,000 per long-term class, minimum EUR 10,000, and EUR 750 per general class, minimum EUR 9,000. Those 2027 amounts are not the fee falling due on the verification date. Formation of, or conversion into, a cell company is charged on the ordinary Maltese-head-office scale, not the captive scale: for 2026, EUR 1,800 per long-term class, minimum EUR 17,000, and EUR 1,200 per general class, minimum EUR 12,000. Creation of a cell in 2026 is EUR 900 per long-term class, minimum EUR 7,500, and EUR 700 per general class, minimum EUR 6,500. An incorporated cell company uses the same formation and cell-creation figures.",
+      "annual_fees": "The first annual supervisory fee is paid when authorisation is granted and is the minimum fee prorated to the end of that calendar year plus the minimum fee prorated from the start of the next year to the next due date. Each later fee is paid one month after submission of the annual quantitative template. The Second Schedule applies one gross-premium scale, for fees falling due in 2026, to a Maltese-head-office insurer, a third-country insurer or reinsurer, a captive, a cell company and a cell, and an incorporated cell company and an incorporated cell. The minimum is EUR 6,000. The 2026 bands are EUR 6,000 up to and including EUR 1 million of gross premium; EUR 10,500 above EUR 1 million up to EUR 2.5 million; EUR 12,500 up to EUR 3.5 million; EUR 14,500 up to EUR 5 million; EUR 20,000 up to EUR 7.5 million; EUR 26,000 up to EUR 12 million; EUR 30,000 up to EUR 25 million; EUR 38,000 up to EUR 35 million; EUR 41,000 up to EUR 50 million; EUR 50,000 up to EUR 70 million; EUR 51,500 up to EUR 100 million; EUR 61,000 up to EUR 150 million; and EUR 71,000 above EUR 150 million. Gross premium is premium after discounts, refunds, and rebates, and before ceded reinsurance premium and commissions, as stated in the annual quantitative template for the preceding year. The 2027 column of the same scale starts at a minimum of EUR 7,500 and is not the fee falling due on the verification date. A European insurance undertaking exercising passport rights is on a separate scale.",
+      "premium_tax_rate": "No premium-tax rate is set in the Insurance Business Act materials or the 2024 fees regulations reviewed. Company income tax is 35 percent of net chargeable income. The shareholder refund described by the Authority is not a reduction of that company charge."
+    },
+    "annual_filing_requirements": "An authorised undertaking calculates the minimum capital requirement at least quarterly and reports the result to the Authority (Insurance Rules, Chapter 5, paragraph 5.6.8). It need not calculate the solvency capital requirement quarterly merely to apply the 25 percent and 45 percent limits. If the minimum capital requirement is no longer met, or may not be met within three months, the undertaking informs the Authority at once and, within one month, submits a short-term finance scheme to restore cover within three months (Article 18 of the Act). The solvency capital requirement has a two-month recovery plan and a six-month restoration period under Article 16. The annual supervisory fee after the first fee is paid one month after the annual quantitative template is submitted. Regulation 4 disapplies specified provisions for a captive, including Article 20(1)(b), Articles 44 and 47, Article 48(2), Article 48A, and Part XI. The day-count for the solvency and financial condition report was not extracted from the reporting rules. A protected cell company needs the Authority's written approval before it is formed or converted, and the Authority may restrict the classes of insurance and the persons for whom a cell may be created.",
+    "captive_administrator": {
+      "name": "Insurance and Pensions Supervision, Malta Financial Services Authority",
+      "email": "auinsurancepensions@mfsa.mt",
+      "phone": "+356 2144 1155",
+      "fax": null
+    },
+    "licensing_speed": "Article 7(9) of the Act requires the Authority to determine an application within six months of receiving a properly completed application and the required documents. Article 7(10) shortens that period to three months where the authorisation is restricted to reinsurance. Regulation 4(2) of S.L. 403.11 applies Article 7(9) to a captive insurance undertaking and a captive reinsurance undertaking as if the six months were three months. The Authorisation Process Service Charter, updated on 19 September 2024, states a six-week initial application review for a (re)insurance undertaking under the Act. It does not publish a separate captive line. The charter also states five working days to confirm a complete submission, and later exchanges of 15 working days for the applicant and 20 working days for the Authority.",
+    "regulator": {
+      "name": "Malta Financial Services Authority",
+      "address": "Triq l-Imdina, Zone 1, Central Business District, Birkirkara, CBD 1010, Malta",
+      "website": "https://www.mfsa.mt/wp-content/uploads/2021/06/MFSA-Authorisation-Process-Service-Charter.pdf"
+    }
   },
   {
     "name": "Mauritius",
