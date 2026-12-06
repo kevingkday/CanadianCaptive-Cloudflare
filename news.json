@@ -1,12 +1,28 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-06",
   "articles": [
+    {
+      "title": "Bill 41 receives royal assent, amending Alberta's Captive Insurance Companies Act",
+      "date": "2026-12-03",
+      "source": "Legislative Assembly of Alberta",
+      "category": "Canadian Domiciles",
+      "summary": "Bill 41 received royal assent on December 3 as SA 2026, c. 19; Alberta's captive changes, including a more-than-50% parent ownership test and contractor coverage, still take effect only on proclamation.",
+      "url": "https://www.assembly.ab.ca/LAO/Bills/bsr31-2.pdf"
+    },
+    {
+      "title": "Market softening opens new opportunities for Cayman captives",
+      "date": "2026-12-03",
+      "source": "Captive Review",
+      "category": "Market Trends",
+      "summary": "Cayman premiums written rose from $51 billion to $62 billion in nine months of 2026 as owners used softer pricing to buy limits and expand lines, not abandon their captives.",
+      "url": "https://captivereview.com/news/market-softening-opens-new-opportunities-for-cayman-captives/"
+    },
     {
       "title": "Alberta passes captive ownership and contractor reforms in Bill 41",
       "date": "2026-11-27",
       "source": "Captive Insurance Times",
       "category": "Canadian Domiciles",
-      "summary": "Alberta's Bill 41 passed third reading on November 25, letting parents own just over 50% of a pure captive and opening coverage to contractors; it awaits royal assent and proclamation.",
+      "summary": "Alberta's Bill 41 passed third reading on November 25, letting parents own just over 50% of a pure captive and opening coverage to contractors; royal assent followed December 3, with proclamation pending.",
       "url": "https://www.captiveinsurancetimes.com/captiveinsurancenews/industryarticle.php?article_id=10784"
     },
     {
@@ -26,28 +42,12 @@
       "url": "https://www.captiveinternational.com/transfer-pricing-can-your-captive-show-its-working"
     },
     {
-      "title": "Bill 41 introduces major updates for Alberta captives",
-      "date": "2026-11-19",
-      "source": "BLG",
-      "category": "Canadian Domiciles",
-      "summary": "Alberta's Bill 41, tabled November 17, would let captives insure contractors and subcontractors, codify common-risk tests for association captives and tighten licence renewals; it is not yet in force.",
-      "url": "https://www.blg.com/en/insights/2026/11/bill-41-introduces-major-updates-for-alberta-captives"
-    },
-    {
       "title": "Captives: The evolution of risk financing",
       "date": "2026-11-18",
       "source": "Canadian Underwriter",
       "category": "Offshore Domiciles",
       "summary": "IMAC's Kevin Poole explains why Cayman still attracts Canadian captive owners, urging capital set to actual exposures and specialist Canadian tax advice, since Cayman's zero tax doesn't settle Canadian taxation.",
       "url": "https://canadianunderwriter.ca/news/risk/captives-the-evolution-of-risk-financing/"
-    },
-    {
-      "title": "AM Best Report Outlines Rating Considerations for Captive Insurers",
-      "date": "2026-11-13",
-      "source": "Captive.com",
-      "category": "Market Trends",
-      "summary": "AM Best's new FAQ explains how it rates captives and cell companies, applying a weakest-link test to unincorporated cells and generally capping captive business profile assessments at Neutral.",
-      "url": "https://www.captive.com/news/am-best-report-outlines-rating-considerations-for-captive-insurers"
     }
   ]
 }
