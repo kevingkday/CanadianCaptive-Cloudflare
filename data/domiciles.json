@@ -3056,52 +3056,176 @@
   },
   {
     "name": "Nevis",
-    "summary": "Nevis has provided a well-regulated international jurisdiction since 2004, geared toward the long-term viability of captives. It offers a low-cost environment with no tax on premiums, assets, or net income. Captives are formed as corporations but have a 'menu' of legal ownership options including trusts and LLCs to align with parent structures.",
-    "jurisdiction": "Offshore",
-    "legislation": "Nevis FSRC Framework",
-    "min_capital": {
-      "Single Owner": "$10,000",
-      "Multiple Owners (2-4)": "$20,000",
-      "Multiple Owners (5+)": "$50,000"
-    },
-    "tax_notes": "No tax paid on premiums, income, or assets",
     "slug": "nevis",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Offshore",
+    "summary": "Nevis licenses captive insurers under the Nevis International Insurance Ordinance, Chapter 7.07 (N). Ordinance No. 1 of 2004 came into force on 1 November 2004. The revised edition published by the Law Revision Commissioner shows the law as at 31 December 2009 and incorporates Ordinance No. 10 of 2006 and Ordinance No. 2 of 2009. The Nevis Branch of the Financial Services Regulatory Commission administers international insurance through the Registrar of International Insurance. A captive must be a company registered under the Nevis Business Corporation Ordinance. Captive insurance business means insurance where the insured is a parent or affiliated company of the registered insurer, or a person the Registrar authorizes the insurer to cover. Paid-up share capital, in United States dollars, is US$10,000 for a single-owner captive, US$20,000 where there are fewer than five owners, and US$50,000 where there are five or more owners, and that minimum must be maintained in approved securities. For business other than long-term business, the minimum margin of solvency is at least that paid-up capital or, if greater, 20 percent of net retained premium up to US$5,000,000, and US$1,000,000 plus 10 percent of the excess above US$5,000,000. Section 45 of the revised edition provides that no income tax, or other direct or indirect tax or impost, is levied in Nevis on a registered insurer's offshore insurance transactions, profits, gains, or premiums, or on dividends and earnings attributable to its shares. A later official consolidation was not located on the Law Commission or Commission sites reviewed. The Commission's insurance page lists a captive application amount of 450, registration of 2,000, and annual renewal of 1,500. The Nevis International Insurance (Amendment) Regulations, 2014, in force on 1 January 2015 and still linked by the Commission, state US$450, US$1,750, and US$1,200 for those three captive fees. The international-insurance FAQ states that a licensing decision takes approximately four weeks. The regulated-entities page lists 60 names under Captive Insurance Companies and does not date that list or publish formations, surrenders, or a staff count. The department inbox published in the first-quarter 2026 newsletter is nfsd@nevisfsrc.com.",
+    "legislation": "Nevis International Insurance Ordinance, Chapter 7.07 (N), and the Nevis International Insurance Regulations",
+    "legislation_year": 2004,
+    "applicable_legislation": "Nevis International Insurance Ordinance, Chapter 7.07 (N), Ordinance No. 1 of 2004, in force on 1 November 2004. The revised edition showing the law as at 31 December 2009 incorporates Ordinance No. 10 of 2006 and Ordinance No. 2 of 2009. In that edition the paid-up capital test is section 9(1)(b), captive annual reporting is the section inserted as section 15A and printed as section 20, directors are section 34, management or a registered agent is section 35, and the tax, stamp-duty, and exchange-control exemptions are sections 45 to 47. The Commission's insurance page cites section 7(1)(b) for the paid-up capital floor used in the solvency test. A later official consolidation reconciling that citation with the 2009 edition was not located. The solvency margin is regulation 6 of the regulations included in the revised edition. Fees in that edition were replaced, with effect from 1 January 2015, by the Nevis International Insurance (Amendment) Regulations, 2014, S.R.O. No. 9 of 2014. The Commission's current insurance page publishes a different captive registration and renewal amount.",
+    "min_capital": {
+      "Single-owner captive": "US$10,000 paid-up share capital (revised edition, section 9(1)(b)(iv)(a), and the Commission's insurance page).",
+      "Captive with fewer than five owners": "US$20,000 paid-up share capital (section 9(1)(b)(iv)(b)). The single-owner amount is a separate tier. This tier is a captive that is not a single-owner captive and has fewer than five owners.",
+      "Captive with five or more owners": "US$50,000 paid-up share capital (section 9(1)(b)(iv)(c)). One FAQ answer says \"more than 5.\" The Ordinance and the insurance page both say five or more, and those sources are used here.",
+      "Approved securities": "The Registrar must be satisfied that the minimum paid-up share capital is maintained in approved securities (section 9(1)(b)). The Ordinance defines currency as the United States dollar.",
+      "Minimum margin of solvency": "For an insurer other than one carrying on long-term business, at least the prescribed minimum paid-up capital or, if greater, 20 percent of net retained premium where that premium does not exceed US$5,000,000, and US$1,000,000 plus 10 percent of the amount by which net retained premium exceeds US$5,000,000 (regulation 6 of the regulations in the revised edition, and the Commission's insurance page). The Registrar counts only assets the Registrar considers allowable."
+    },
+    "tax_notes": "Section 45 of the revised edition, as amended by Ordinance No. 10 of 2006, says that notwithstanding any other enactment, no income tax, or any other direct or indirect tax or impost, shall be levied in Nevis on the transactions, contracts, securities, or other dealings, or on the profits or gains, of a registered insurer, or on premiums earned by a registered insurer, or on money paid to an insured, in respect of offshore insurance business written in or from within Nevis. The same section says no such tax shall be levied in Nevis on dividends or earnings attributable to the shares or securities of a registered insurer, or on premiums paid to a registered insurer or money paid to an insured. Section 46 exempts contracts of insurance for that offshore business from stamp duty. Section 47 exempts that business from currency and exchange-control restrictions and from any foreign-exchange levy. The text is the revised edition as at 31 December 2009, which is the Ordinance the Commission links. A later official consolidation was not located. No separate premium-tax rate is set in the Ordinance provisions reviewed.",
+    "contact_name": "Nevis Financial Services (Regulation and Supervision) Department",
+    "contact_email": "nfsd@nevisfsrc.com",
+    "last_verified": "2026-12-09",
+    "source_urls": [
+      "https://www.nevisfsrc.com/services/insurance/",
+      "https://www.nevisfsrc.com/faqs/",
+      "https://lawcommission.gov.kn/wp-content/documents/Ord02and09TOC/Ch-07_07N-Nevis-Intl-Insurance-Ord.pdf",
+      "https://www.nevisfsrc.com/wp-content/uploads/2018/12/nevis-international-insurance-amendment-regulations-2014.pdf",
+      "https://www.nevisfsrc.com/regulated-entities/",
+      "https://www.nevisfsrc.com/wp-content/uploads/2026/03/FSRC-Nevis-Branch-Newsletter-First-Quarter-2026.pdf",
+      "https://www.nevisfsrc.com/contact/"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive insurance business, where the insured is a parent or affiliated company of the registered insurer, or a person in respect of whom the Registrar authorizes the insurer to provide insurance. Paid-up capital depends on whether there is one owner, fewer than five owners, or five or more owners",
+      "The Ordinance also registers long-term, general, reinsurance, allied reinsurance, and allied annuity insurers. Those are separate classes. An allied reinsurer may not issue contracts to the public, and an allied annuity insurer may accept premiums only from a parent or another person of substantial relationship and may not have more than ten annuitants"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "The Commission's insurance page lists a captive insurer application of 450 and registration of 2,000. The other-fees table on that page is labeled USD. The Nevis International Insurance (Amendment) Regulations, 2014, S.R.O. No. 9 of 2014, published in the Official Gazette on 27 November 2014 and in force on 1 January 2015, state a captive application fee of US$450 and a captive registration fee of US$1,750. The Commission still links that 2014 instrument, and a later fee regulation was not located on the Commission or Law Commission sites reviewed. The registration amounts therefore differ. The insurance page says the registration fee is paid before the licence is issued. An application fee is not refunded if the application is rejected. External due diligence of US$5,000 a person is stated for an insurance manager, registered agent, broker, or adjuster, and may be required for a control person of a general or long-term insurer. The page does not state that charge as a captive application fee.",
+      "annual_fees": "The insurance page lists a captive annual renewal of 1,500, due by 31 January for a licence in effect on 1 January. The 2014 regulations state a captive renewal fee of US$1,200, with the same 31 January date. Both the page and the 2014 regulations add a penalty of one-half of the applicable renewal fee after 31 January, and a further penalty equal to the applicable renewal fee after 30 June. Where more than one class is written, the prescribed fee is the aggregate of the fees for each class. The current insurance page does not restate the older run-off reduction.",
+      "premium_tax_rate": "No premium-tax rate is set in the Ordinance. Section 45 of the revised edition exempts offshore insurance premiums, profits, and gains of a registered insurer, and dividends and earnings on its shares, from income tax and any other direct or indirect tax or impost levied in Nevis. Stamp duty and exchange-control exemptions are in sections 46 and 47. The consolidation reviewed is as at 31 December 2009."
+    },
+    "annual_filing_requirements": "A captive, an allied reinsurer, or an allied annuity company does not file the audited annual accounts required of other registered insurers. It submits, annually, the financial statements and tax returns filed and accepted by the relevant authority in the country of origin, or where filed, within 21 days of that filing and no later than six months after the year to which they relate, completed by an approved accounting firm. If those documents are not available, it submits audited financial statements. It also submits an undertaking by the insurance manager as to financial viability and solvency, and any other information the Registrar requires. The insurance page states the same filing rule and says the Registrar may still request audited financial statements. The page states a late-accounts penalty of 1,500 plus 150 for each additional day for general and long-term accounts, and 200 plus 50 for each additional day for other accounts. Captive accounts are not in the general and long-term category on that page. A registered insurer has at least two directors, who must be natural persons (section 34). It has management in Nevis, or appoints a registered agent in Nevis. Section 9 also allows registration where there is management in Nevis with adequate knowledge and at least one director resident in Nevis, or a registered insurance manager or registered agent in Nevis. The insurance page says an insurance manager may be non-resident with the Registrar's approval if a registered agent is also appointed. Annual renewal is due by 31 January. The Commission's FAQ states that a decision on an application to license insurance business takes approximately four weeks.",
+    "captive_administrator": {
+      "name": "Nevis Financial Services (Regulation and Supervision) Department, Financial Services Regulatory Commission, Nevis Branch",
+      "email": "nfsd@nevisfsrc.com",
+      "phone": "(869) 469-1469",
+      "fax": "(869) 469-7739"
+    },
+    "licensing_speed": "The Commission's international-insurance FAQ states that it takes approximately four weeks to receive a decision on an application to license insurance business. The FAQ does not state a separate captive-only timetable. The insurance page says prospective applicants should contact the Department early to discuss an outline proposal, and that an application is made through a licensed insurance manager.",
+    "regulator": {
+      "name": "Nevis Financial Services (Regulation and Supervision) Department, Financial Services Regulatory Commission, Nevis Branch",
+      "address": "P.O. Box 689, Main Street, Charlestown, Nevis",
+      "website": "https://www.nevisfsrc.com/services/insurance/"
+    }
   },
   {
     "name": "New Jersey",
-    "summary": "New Jersey is an accessible domicile for Fortune 500 companies, regulated by the DOBI commissioner who actively seeks to modernize the market. The state enacted its legislation in 2011 and requires captives to hold at least one board meeting in the state per year. The commissioner holds discretionary authority to increase capital requirements based on the volume and nature of insurance.",
-    "jurisdiction": "Onshore (USA)",
-    "legislation": "New Jersey Captive Legislation (2011)",
-    "min_capital": {
-      "Pure": "$250,000",
-      "Industrial / Sponsored": "$500,000",
-      "Association": "$750,000"
-    },
-    "tax_notes": "$200,000 maximum annual tax",
     "slug": "new-jersey",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (USA)",
+    "summary": "New Jersey licenses captive insurers under the Captive Insurers Act, N.J.S.A. 17:47B-1 through 17:47B-19, enacted as P.L. 2011, c. 25 and approved on 21 February 2011. The Office of Captive Insurance in the Department of Banking and Insurance administers the Act. N.J.A.C. 11:28 was readopted effective 18 February 2026, with technical website corrections effective 16 March 2026, and now expires on 18 February 2033. A pure captive holds at least $250,000 of unimpaired paid-in capital and surplus, an association captive at least $750,000, and an industrial insured captive or a sponsored captive at least $500,000. The commissioner may require more. Capital may be cash or an irrevocable letter of credit from a New Jersey-chartered bank, or a Federal Reserve member bank located in New Jersey, that the commissioner approves. Direct premium tax under N.J.S.A. 17:47B-12 is 0.38 percent, 0.285 percent, 0.19 percent, and 0.072 percent on successive $20 million bands. Assumed-reinsurance tax is 0.214 percent, 0.143 percent, 0.048 percent, and 0.024 percent. The annual minimum is $7,500 and the annual maximum is $200,000, and for a sponsored captive that maximum applies to each protected cell. A captive that is not a combinable captive insurance company under N.J.S.A. 54:10A-4(y) pays that premium tax and is exempt from corporation business tax. A combinable captive is subject to corporation business tax and, under N.J.A.C. 18:7-1.24, is exempt from the N.J.S.A. 17:47B-12 tax. The 2025 CBT-100 instructions state corporation business tax rates of 6.5 percent, 7.5 percent, and 9 percent by entire-net-income band. N.J.A.C. 11:28-1.5 caps the initial review charge at $4,000 and sets the renewal review at $300. The Office's reference guide tells applicants to submit a $4,000 application fee. The board, managers, or a reciprocal's subscribers' advisory committee meets at least once a year in New Jersey. No captive census, staff count, or licensing timetable is published on the Department pages reviewed. The published office inbox is dobi.captives@dobi.nj.gov.",
+    "legislation": "New Jersey Captive Insurers Act, N.J.S.A. 17:47B-1 et seq., and N.J.A.C. 11:28",
+    "legislation_year": 2011,
+    "applicable_legislation": "P.L. 2011, c. 25, approved 21 February 2011, effective on the 90th day after enactment, codified as N.J.S.A. 17:47B-1 through 17:47B-19. Capital and surplus are N.J.S.A. 17:47B-3. The licence, in-state meeting, and principal place of business are N.J.S.A. 17:47B-2. Organization is N.J.S.A. 17:47B-5. Reports are N.J.S.A. 17:47B-6. Examinations are N.J.S.A. 17:47B-7. Premium tax is N.J.S.A. 17:47B-12. Sponsored captives and protected cells are N.J.S.A. 17:47B-17 and 17:47B-18. Admission, the application and renewal charges, the annual report, and the audit are in N.J.A.C. 11:28, adopted in 2012 and readopted effective 18 February 2026, with technical changes effective 16 March 2026, expiring 18 February 2033. Corporation business tax treatment of a combinable captive is N.J.A.C. 18:7-1.24, adopted effective 19 September 2022 as R.2022 d.116. N.J.A.C. 18:7 was readopted effective 20 February 2024 and expires 20 February 2031. The June 2025 amendments to chapter 18:7 do not list N.J.A.C. 18:7-1.24 among the amended sections.",
+    "min_capital": {
+      "Pure captive": "Not less than $250,000 of unimpaired paid-in capital and surplus (N.J.S.A. 17:47B-3(a)(1)).",
+      "Association captive": "Not less than $750,000 (N.J.S.A. 17:47B-3(a)(2)).",
+      "Industrial insured captive": "Not less than $500,000 (N.J.S.A. 17:47B-3(a)(3)).",
+      "Sponsored captive": "Not less than $500,000 (N.J.S.A. 17:47B-3(a)(4)). The Office's reference guide describes this as the sponsored protected-cell captive minimum. N.J.S.A. 17:47B-3 does not state a separate dollar floor for an individual protected cell.",
+      "Branch captive": "A branch captive is a pure captive insurance company for its New Jersey operations unless the commissioner permits otherwise (N.J.S.A. 17:47B-1). The Act does not state a separate branch trust amount in the sections reviewed. The pure-captive minimum applies unless the commissioner provides otherwise.",
+      "Form of capital": "Cash, or an irrevocable letter of credit issued by a bank chartered by New Jersey, or a member bank of the Federal Reserve System located in New Jersey, and approved by the commissioner (N.J.S.A. 17:47B-3(c)). The commissioner may prescribe additional capital and surplus based on the type, volume, and nature of the business. A pure captive may not lend the minimum capital and surplus required by section 3."
+    },
+    "tax_notes": "N.J.S.A. 17:47B-12 taxes direct premiums, after return premiums, including dividends or premium deposits returned or credited to policyholders, at 0.38 percent on the first $20 million, 0.285 percent on the next $20 million, 0.19 percent on the next $20 million, and 0.072 percent thereafter. Annuity considerations are not taxed. Assumed-reinsurance premiums are taxed at 0.214 percent, 0.143 percent, 0.048 percent, and 0.024 percent on those same bands. Reinsurance tax does not apply to risks taxed on a direct basis, or to a qualifying assumption of loss reserves and other liabilities of another insurer under common ownership and control that is part of a plan to discontinue that insurer. The annual minimum aggregate tax is $7,500 and the annual maximum is $200,000. For a sponsored captive the maximum applies to each protected cell and not to the sponsored captive as a whole. Two or more captives under common ownership and control, defined as 80 percent, are taxed as one captive. Only the branch business of a branch captive is taxed. The return is filed with the commissioner by 1 March. The captive pays the balance of tax on the preceding year and an installment equal to one-half of the tax on that preceding year. Multiyear premium is prorated. Section 12(g) says this tax constitutes all taxes collectible under New Jersey law from a captive and that a captive does not pay the insurance premiums tax in N.J.S.A. 54:18A-1 et seq. N.J.A.C. 18:7-1.24, adopted effective 19 September 2022 and continued by the 20 February 2024 readoption of N.J.A.C. 18:7, says a combinable captive insurance company as defined in N.J.S.A. 54:10A-4(y) is subject to corporation business tax and is exempt from the tax in N.J.S.A. 17:47B-12 and from any other New Jersey insurance premiums tax. A captive that does not meet that definition is exempt from corporation business tax and pays the N.J.S.A. 17:47B-12 tax. The Division of Taxation's 2025 CBT-100 instructions state the same corporation-business-tax split and state rates of 9 percent where entire net income is greater than $100,000, 7.5 percent where it is greater than $50,000 and not greater than $100,000, and 6.5 percent where it is $50,000 or less. The four-part statutory definition in N.J.S.A. 54:10A-4(y) was not extracted from the statute text.",
+    "contact_name": "Office of Captive Insurance, New Jersey Department of Banking and Insurance",
+    "contact_email": "dobi.captives@dobi.nj.gov",
+    "last_verified": "2026-12-09",
+    "source_urls": [
+      "https://pub.njleg.gov/bills/2010/AL11/25_.HTM",
+      "https://www.nj.gov/dobi/division_insurance/captive/laws.htm",
+      "https://www.nj.gov/dobi/division_insurance/captive/njac_1128.pdf",
+      "https://www.nj.gov/dobi/proposed/re260316njac11_28.pdf",
+      "https://www.nj.gov/dobi/division_insurance/captive/captivereferenceguide.pdf",
+      "https://www.nj.gov/dobi/division_insurance/captive/filing.htm",
+      "https://www.nj.gov/dobi/division_insurance/captive/forms/annualpremiumtax_instructions.pdf",
+      "https://www.nj.gov/dobi/division_insurance/captive/forms/annualreportinstructions.pdf",
+      "https://www.nj.gov/dobi/division_insurance/captive/serviceproviders.html",
+      "https://www.nj.gov/dobi/division_insurance/captive/forms/renewalremittance.pdf",
+      "https://www.nj.gov/treasury/taxation/pdf/current/cbt/cbt100ins.pdf",
+      "https://www.nj.gov/treasury/proposed_rules/R.2022%20d.116%20(54%20N.J.R.%201819(a)).pdf",
+      "https://www.nj.gov/treasury/proposed_rules/18_7NoticeofReadoption56NJR431a.pdf"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Pure captive insurance companies, insuring the parent, affiliated companies, or controlled unaffiliated business. A pure captive may be a stock insurer, a nonprofit corporation, or a manager-managed limited liability company",
+      "Association captive insurance companies, insuring the member organizations of the association and their affiliated companies",
+      "Industrial insured captive insurance companies, insuring the industrial insureds in the group and their affiliated companies",
+      "An association captive or an industrial insured captive may be a stock insurer, a mutual corporation, a reciprocal insurer, or a manager-managed limited liability company",
+      "Sponsored captive insurance companies and protected cells. A participant insures only its own risks. A risk retention group may not be a sponsor or a participant",
+      "Branch captive insurance companies. A branch captive is a pure captive for its New Jersey operations unless the commissioner permits otherwise",
+      "Lines may include life, health, annuities, indemnity, property and casualty, fidelity, guaranty, and title, as N.J.S.A. 17:47B-2 provides. A captive may not provide private passenger automobile insurance or homeowners insurance, or any component of those coverages. The enacted Act does not license a captive risk retention group. A captive may not join or receive benefits from a New Jersey guaranty or insolvency fund for claims arising out of its operations"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "N.J.A.C. 11:28-1.5 says an outside-expert review is billed at actual cost up to $4,000, and a review by Department staff is charged on the hours devoted, at salary levels the rule describes as approximately $35 an hour for administrative support to approximately $100 an hour for senior professionals in the Captives Unit, and in no event more than $4,000. Those payments are non-refundable. The Office of Captive Insurance reference guide tells an applicant to submit the admissions package with an application fee of $4,000 and the Division of Revenue formation fee: $125 to file, $25 for a certified copy, and $15 for expedited handling, which the guide totals at $165. For a limited liability company the guide states $125, $25, and $25, and totals that fee at $175. The guide states a redomestication application fee of $3,500, and a redomestication filing fee of $265 made up of $125, $100 for articles of redomestication, $25, and $15. Its limited-liability-company note for that filing states $175. An organizational examination is included in the application cost unless the cost becomes extraordinary. The commissioner may also charge the reasonable cost of outside legal, financial, and examination services under N.J.S.A. 17:47B-2.",
+      "annual_fees": "N.J.A.C. 11:28-1.5 sets the licence-renewal review cost at $300. The renewal remittance form states a certificate-of-authority renewal of $300, due 1 April, and says to disregard that form if the renewal cost was paid with the premium tax. The reference guide says the premium-tax filing, due no later than 1 March, includes the annual licence renewal, and that a captive with no direct or reinsurance premium files the renewal separately no later than 1 April. Examination expenses are paid by the captive examined.",
+      "premium_tax_rate": "Direct premiums: 0.38 percent, 0.285 percent, 0.19 percent, and 0.072 percent on successive $20 million bands. Assumed reinsurance: 0.214 percent, 0.143 percent, 0.048 percent, and 0.024 percent. Annual minimum $7,500. Annual maximum $200,000, applied to each protected cell of a sponsored captive. Due 1 March, with an installment equal to one-half of the preceding year's tax. A captive that is not a combinable captive insurance company pays this tax. A combinable captive insurance company is exempt from it under N.J.A.C. 18:7-1.24 and is subject to corporation business tax. The 2025 CBT-100 instructions state corporation business tax rates of 6.5 percent, 7.5 percent, and 9 percent on the entire-net-income bands described in those instructions."
+    },
+    "annual_filing_requirements": "Before 1 March, a captive submits a report of its financial condition, verified by oath of two executive officers (N.J.S.A. 17:47B-6). Reporting uses generally accepted accounting principles unless the commissioner approves regulatory accounting principles. An association captive files in the form required by N.J.S.A. 17:23-1. The Department's annual-report instructions say pure, group, and sponsored cell captives use the New Jersey Captive Annual Report Form unless told to use an NAIC blank, and that the form is due no later than 1 March or 60 days after an approved fiscal year-end. A pure or industrial insured captive may be allowed to report on a fiscal year-end, in which case the report is due 60 days after that year-end. The audited financial report is due 30 June for a calendar year, or no later than 120 days after the annual report if a fiscal year is approved. The audit includes an actuarial opinion on loss and loss-expense reserves. The premium-tax return is due 1 March. The $300 renewal is due with that return, or by 1 April if there was no premium. A sponsored captive files, with the annual report, an accounting of each protected cell and notifies the commissioner in writing within 10 days of learning that a protected cell is insolvent or unable to meet its claim or expense obligations. The board of directors, committee of managers, or a reciprocal's subscribers' advisory committee meets at least once each year in New Jersey. The principal place of business is in New Jersey, with in-state professional service providers sufficient to carry out the business. At least one director of a corporation, one member of a reciprocal's subscribers' advisory committee, or one manager of a limited liability company, is a New Jersey resident. At least one of at least three incorporators or organizers is a New Jersey resident. A captive manager does business in New Jersey and keeps the books and records there. N.J.S.A. 17:47B-7 requires an examination at least once every three years, which the commissioner may extend to five years if the captive has a comprehensive annual audit whose scope the commissioner accepts, by independent auditors the commissioner approves. The examination is at the captive's cost. Dividends require prior approval. No captive census is published on the Department pages reviewed.",
+    "captive_administrator": {
+      "name": "Office of Captive Insurance, New Jersey Department of Banking and Insurance",
+      "email": "dobi.captives@dobi.nj.gov",
+      "phone": "(609) 292-7272",
+      "fax": "(609) 292-6765"
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "New Jersey Department of Banking and Insurance, Office of Captive Insurance",
+      "address": "20 West State Street, 8th Floor, P.O. Box 325, Trenton, NJ 08625-0325",
+      "website": "https://www.nj.gov/dobi/division_insurance/captive/laws.htm"
+    }
   },
   {
     "name": "New Zealand",
-    "summary": "New Zealand does not have specific captive-only legislation, instead governing all insurance through the IPSA 2010 act. Captives are explicitly exempt from the financial strength rating requirements that apply to traditional insurers. To obtain a license, a captive must demonstrate 'fitness for business' and the capacity to manage its specific risks.",
-    "jurisdiction": "Onshore",
-    "legislation": "Insurance (Prudential Supervision) Act 2010",
-    "min_capital": {
-      "Requirement": "Must demonstrate sufficient financial strength"
-    },
-    "tax_notes": "Captives with no NZ business may fall outside IPSA scope",
     "slug": "new-zealand",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore",
+    "summary": "New Zealand does not issue a separate captive licence. The Reserve Bank of New Zealand licenses an insurer that carries on insurance business in New Zealand under the Insurance (Prudential Supervision) Act 2010. The official consolidation is the latest version as at 1 July 2025. Section 6 defines a captive insurer as a subsidiary of an entity that is not an insurer, and that insures only risks of that parent or of the parent's other subsidiaries, or both. Section 8 requires a licence where the insurer is a New Zealand body corporate, a registrable overseas company, an overseas association carrying on business in New Zealand, or ordinarily resident in New Zealand, acts as an insurer in New Zealand or elsewhere, and is liable to a New Zealand policyholder. A captive insurer does not need a financial strength rating, and sections 63 to 71 do not apply to it. The Solvency Standard for Captive Insurers Transacting Non-life Insurance Business 2014 ended on 5 December 2024. The standard now in force is the Interim Solvency Standard 2023 as amended by the amendment standard issued on 5 December 2024, effective 1 March 2025. For a captive licensed insurer that is only at risk under short-term contracts and does not meet the small-insurer exemption, the fixed capital amount is NZ$1 million. If the insurer is at risk under long-term contracts, the fixed capital amount is NZ$5 million. Inland Revenue states that most companies pay income tax at 28 percent. The Act does not set a premium tax. The licensing page, updated 1 July 2026, says the insurer licensing process generally takes six to eighteen months and does not state an application fee or a captive count. The public register does not classify captives. The Capital and Solvency team inbox published on the solvency-review page is insurancesolvency@rbnz.govt.nz.",
+    "legislation": "Insurance (Prudential Supervision) Act 2010 and the Interim Solvency Standard 2023",
+    "legislation_year": 2010,
+    "applicable_legislation": "Insurance (Prudential Supervision) Act 2010, 2010 No 111, administered by the Reserve Bank of New Zealand. The consolidation used is the official latest version as at 1 July 2025. The captive definition is section 6. Carrying on insurance business in New Zealand is section 8. Entitlement to a licence is section 19. Solvency standards are section 55. The financial-strength-rating exemption for a captive insurer is section 60(2)(c), and sections 63 to 71 do not apply to a captive insurer. Financial statements and half-year information are section 81. The Interim Solvency Standard 2023 was issued on 20 September 2022 and came into force on 1 January 2023. The Interim Solvency Standard Amendment Standard 2024 was issued on 5 December 2024 and took effect on 1 March 2025. The Reserve Bank's standards table shows the Solvency Standard for Captive Insurers Transacting Non-life Insurance Business 2014 ending on 5 December 2024. The consolidated text used is the Bank's consolidation of the 2023 standard with the 2023 and 2024 amendments.",
+    "min_capital": {
+      "Prescribed capital requirement": "The prescribed capital requirement is the sum of the insurance, market, credit, operational, and other capital charges, subject to a minimum of the fixed capital amount (Interim Solvency Standard 2023, as amended, paragraph 49). The standard applies to a licensed insurer, and to a statutory fund, that is required by a condition of licence to maintain a solvency margin in accordance with the standard. An overseas insurer is not required to comply to the extent of an exemption under section 59(1).",
+      "Captive, short-term business only": "If the licensed insurer does not meet the small-insurer exemptions in regulations 9 to 13 of the Insurance (Prudential Supervision) Regulations 2010, is only at risk under short-term insurance contracts, and is a captive licensed insurer, the fixed capital amount is NZ$1 million (paragraph 52(ii)(b)).",
+      "Long-term business": "If the licensed insurer is at risk under long-term insurance contracts and does not meet the small-insurer exemptions, the fixed capital amount is NZ$5 million (paragraph 52(ii)(a)). The standard does not state a lower long-term floor for a captive.",
+      "Small-insurer exemption": "If the licensed insurer meets the exemptions for small insurers in regulations 9 to 13 of the Insurance (Prudential Supervision) Regulations 2010, the fixed capital amount is NZ$0 (paragraph 52(i)). Whether a particular captive meets those regulations was not determined.",
+      "Captive insurance-risk charge": "For a captive insurer that is a licensed insurer, the insurance risk capital charge is 20 percent of the largest per-event retention plus the cost, if any, of one reinstatement of the relevant reinsurance programme (paragraph 54). The largest per-event retention is the cost of the largest individual claim, or series of claims relating to an event, to which the insurer could reasonably be exposed, net of reinsurance recoveries. If policies have no maximum sum insured, or are not protected by excess-of-loss reinsurance, the insurer must ask its appointed actuary for a reasonable approximation."
+    },
+    "tax_notes": "Inland Revenue's business tax-rates page states that most companies pay income tax at 28 percent. That page does not state a captive-specific rate or exemption. No premium-tax rate is set in the Insurance (Prudential Supervision) Act provisions reviewed or in the Interim Solvency Standard. The regulatory charge, if any, is separate from tax. The Reserve Bank's insurer licensing page does not state a fee.",
+    "contact_name": "Capital and Solvency team, Reserve Bank of New Zealand",
+    "contact_email": "insurancesolvency@rbnz.govt.nz",
+    "last_verified": "2026-12-09",
+    "source_urls": [
+      "https://www.legislation.govt.nz/act/public/2010/111/en/latest/",
+      "https://www.rbnz.govt.nz/-/media/project/sites/rbnz/files/regulation-and-supervision/insurers/iss-review/iss-2a---consolidated-standard.pdf",
+      "https://www.rbnz.govt.nz/regulation-and-supervision/oversight-of-insurers/standards-and-requirements-for-insurers",
+      "https://www.rbnz.govt.nz/regulation-and-supervision/oversight-of-insurers/resources-for-insurers/licensing-and-guidelines-for-insurers",
+      "https://www.rbnz.govt.nz/regulation-and-supervision/oversight-of-insurers/how-we-regulate-and-supervise-insurers/review-of-insurance-solvency-standards",
+      "https://www.rbnz.govt.nz/regulation-and-supervision/oversight-of-insurers/resources-for-insurers/financial-strength-rating-agencies-for-insurers",
+      "https://www.ird.govt.nz/income-tax/income-tax-for-businesses-and-organisations/tax-rates-for-businesses",
+      "https://www.rbnz.govt.nz/regulation-and-supervision/cross-sector-oversight/registers-of-entities-we-regulate/register-of-licensed-insurers"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive insurer, as defined in section 6 of the Insurance (Prudential Supervision) Act 2010: an insurer that is a subsidiary of an entity that is not an insurer, and that only insures risks of the parent or of other subsidiaries of the parent, or both",
+      "A life insurer or a non-life insurer licensed by the Reserve Bank under section 19 where section 8 is met. The Act does not create a separate captive licence, a protected-cell captive, or a sponsored captive",
+      "An insurer that does not meet section 8 is not carrying on insurance business in New Zealand for the purposes of the Act. Section 8 requires a New Zealand incorporation or formation, overseas-company registration, carrying on business in New Zealand, or ordinary residence, together with acting as an insurer and liability to a New Zealand policyholder. A New Zealand policyholder is a policyholder ordinarily resident in New Zealand, or incorporated or formed in New Zealand"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "The Reserve Bank's insurer licensing page, updated 1 July 2026, does not state an application fee or a captive-specific fee. It directs an applicant to a form and says at least two meetings are held before a formal application is submitted. No fee amount was stated in the Insurance (Prudential Supervision) Act provisions reviewed.",
+      "annual_fees": "No annual captive fee or insurer licensing levy in force was stated on the licensing page, the standards page, or in the Act provisions reviewed.",
+      "premium_tax_rate": "No premium-tax rate is set in the Act or the Interim Solvency Standard. Inland Revenue states that most companies pay income tax at 28 percent. No captive-specific income-tax exemption was stated on that page."
+    },
+    "annual_filing_requirements": "Section 81 requires a licensed insurer to give the Reserve Bank copies of its financial statements or group financial statements, the auditor's report, and the appointed actuary's report under section 78, on or before the date those statements must be registered or lodged under any Act. Within four months after the end of the first half of each accounting period, the insurer prepares interim financial information and gives it to the Bank. Paragraphs 135 and 136 of the Interim Solvency Standard require an annual solvency return as at financial year-end, supplied within the section 81(1) timeframe, with a two-director certification, or the New Zealand chief executive officer's certification for an overseas insurer, the audited financial statements, an auditor's report on the solvency return, a financial condition report by the appointed actuary, and the section 78 report. Interim solvency returns are supplied on the timetable in the conditions of licence. Paragraph 146 requires the solvency measures in paragraph 147 to be disclosed on the insurer's website, if it has one, within 10 working days after each interim solvency return is due. A licensed insurer must have an appointed actuary (section 76). Section 19 requires the applicant to be able to carry on business prudently and to hold the minimum capital specified in an applicable solvency standard. The public register required by section 54A does not label captives as a class, so no captive count is taken from it.",
+    "captive_administrator": {
+      "name": "Capital and Solvency team, Reserve Bank of New Zealand",
+      "email": "insurancesolvency@rbnz.govt.nz",
+      "phone": null,
+      "fax": null
+    },
+    "licensing_speed": "The Reserve Bank's insurer licensing page, updated 1 July 2026, states that the time from the first enquiry to submission of the application depends on the applicant. Once the application is received, the Bank says it will process it as soon as possible, and that the length of the assessment depends on completeness and the complexity of the proposed business. The page states that the process generally takes between six and eighteen months. That statement covers insurer licensing generally. The page does not state a captive-only timetable.",
+    "regulator": {
+      "name": "Reserve Bank of New Zealand",
+      "address": null,
+      "website": "https://www.rbnz.govt.nz/regulation-and-supervision/oversight-of-insurers/resources-for-insurers/licensing-and-guidelines-for-insurers"
+    }
   },
   {
     "name": "North Carolina",
