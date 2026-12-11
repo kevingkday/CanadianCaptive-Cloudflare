@@ -3391,52 +3391,182 @@
   },
   {
     "name": "Oregon",
-    "summary": "Oregon describes itself as a business-friendly domicile that collaboratively forms captives for financial success and legal compliance. A notable attribute is that Oregon does not collect any premium tax, charging only a flat initial and annual renewal fee. All captives are examined at least once every three years by the Division of Financial Regulation.",
+    "summary": "Oregon has licensed captive insurers since July 2012 under ORS 735.150 to 735.190, administered by the Division of Financial Regulation in the Department of Consumer and Business Services. A pure captive must maintain at least $250,000 of capital or surplus, an association captive at least $750,000, and a captive reinsurer at least $300 million. Oregon does not impose a premium tax. The Division charges $5,000 for the certificate of authority in the year it is issued and $5,000 to renew it, and those fees are in lieu of a premium assessment. The Division does not publish a captive census or a standard number of days to issue a certificate. It describes admissions as timely and examines every captive at least once every three years.",
     "jurisdiction": "Onshore (USA)",
-    "legislation": "Oregon Captive Law (passed 2012)",
+    "legislation": "Oregon Revised Statutes 735.150 to 735.190 (Captive insurers), 2012 Oregon Laws chapter 84",
+    "legislation_year": 2012,
+    "applicable_legislation": "ORS 735.150 to 735.190, added by 2012 Oregon Laws chapter 84 (Senate Bill 1547) and operative 1 July 2012. Capital and surplus are ORS 735.162. The certificate, the minimum fees, and the annual expiration are ORS 735.158. Reports are ORS 735.172. Examinations are ORS 735.174. Corporation excise tax treatment of a captive that makes a valid Internal Revenue Code section 831(b) election is ORS 317.667. The Division's Captive Insurance Company Application, Form 440-4937 (10/24), states that the $5,000 application fee is required under ORS 735.164 and Oregon Administrative Rule 836-009-0007(1)(c). The $5,000 amount is the fee the Division states on that form and on its taxes-and-fees page.",
     "min_capital": {
-      "Pure": "$250,000",
-      "Association": "$750,000",
-      "Reinsurer": "$300,000,000"
+      "Pure": "Not less than $250,000 of capital or surplus, or any combination (ORS 735.162(1)(a)). A pure captive must be incorporated as a stock insurer.",
+      "Association": "Not less than $750,000 of capital or surplus, or any combination, for an association captive incorporated as a stock insurer or as a mutual insurer (ORS 735.162(1)(b)).",
+      "Captive reinsurer": "Not less than $300,000,000 of capital or surplus, or any combination (ORS 735.162(1)(c)). A captive reinsurer must be a stock corporation wholly owned by a qualifying reinsurer parent company. At least 35 percent of its assets must be managed by an asset manager domiciled in Oregon (ORS 735.186).",
+      "Branch": "A branch captive must be a pure captive for its Oregon operations unless the director permits otherwise by rule (ORS 735.180). As security for branch liabilities it must maintain a trust funded by an irrevocable letter of credit or another asset the director approves, in an amount at least equal to the capital and surplus required for its line of business plus the net reserves on the branch policies and reinsurance contracts (ORS 735.162(4)).",
+      "Form and additional capital": "Required capital and surplus may be cash, a cash equivalent, or an irrevocable letter of credit issued by an insured institution and approved by the director. The director may require more than the statutory minimum. At least one-quarter of the directors of a captive formed as a corporation must be Oregon residents. A captive reinsurer incorporated in Oregon must have at least one Oregon-resident director."
     },
-    "tax_notes": "No premium tax; $5,000 annual renewal fee",
+    "tax_notes": "Oregon does not impose a premium tax on captive insurers. ORS 735.158(5)(b) says the fees paid to obtain or renew a certificate of authority are in lieu of any premium assessment on premium the captive receives. Captives are subject to property tax on property they own. They are also subject to the Oregon corporation excise tax. A captive that files in a federal consolidated return must be included in the Oregon consolidated return, and transactions with the parent or other group members are eliminated. The Division says the excise return is due one month after the federal return, which is 15 April for a calendar-year filer, and is filed with the Department of Revenue. Under ORS 317.667, a captive as defined in ORS 735.150 that makes a valid election under Internal Revenue Code section 831(b) receives the same Oregon income-tax treatment of premium receipts and investment earnings as it receives federally, except that the rates applied to taxable income are Oregon's rates. The Division does not publish an excise-tax rate on its captive pages.",
     "slug": "oregon",
-    "contact_name": null,
+    "contact_name": "Laurence Verga, Insurance Financial Analyst, Division of Financial Regulation",
     "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "last_verified": "2026-12-11",
+    "source_urls": [
+      "https://dfr.oregon.gov/business/resources/captive/pages/index.aspx",
+      "https://dfr.oregon.gov/business/resources/captive/pages/faqs.aspx",
+      "https://dfr.oregon.gov/business/resources/captive/pages/taxes-fees.aspx",
+      "https://dfr.oregon.gov/business/resources/captive/pages/annual-filing-requirement.aspx",
+      "https://dfr.oregon.gov/business/resources/captive/pages/key-contacts.aspx",
+      "https://dfr.oregon.gov/business/resources/captive/pages/how-to-apply.aspx",
+      "https://www.oregonlegislature.gov/bills_laws/ors/ors735.html",
+      "https://www.oregonlegislature.gov/bills_laws/ors/ors317.html",
+      "https://dfr.oregon.gov/business/Documents/4937-Cptv-ins-cmpny-app.pdf",
+      "https://olis.oregonlegislature.gov/liz/2012R1/Downloads/MeasureDocument/SB1547/Enrolled"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Pure captive insurers",
+      "Association captive insurers, as stock or mutual insurers",
+      "Branch captive insurers",
+      "Captive reinsurers"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "The Division states that the certificate-of-authority fee is $5,000 for the year the director first issues the certificate. It is paid with the application for a permit to organize, or with the captive application if that is how the filing is made. ORS 735.158(5) sets nonrefundable fees, adopted by rule, for examining and processing the application, for obtaining the certificate in an amount not less than $5,000, and for renewal in an amount not less than $5,000. Form 440-4937 states that a $5,000 application fee is required under ORS 735.164 and OAR 836-009-0007(1)(c). The director may charge the reasonable cost of outside legal, financial, and examination services. Organization fees payable to the Oregon Secretary of State are not set in ORS 735.150 to 735.190.",
+      "annual_fees": "Annual renewal fee of $5,000. The Division's taxes-and-fees page says that fee is due by 31 December, which matches ORS 735.158(7): the certificate expires annually and must be renewed by 31 December of each year beginning with the year after the year the original certificate was issued. The Division's annual-filing page, and Form 440-5000 (10/24), instead say the certificate must be renewed by 31 March. The statute and the taxes-and-fees page are the sources for the 31 December date. A captive pays the expenses and charges of an examination.",
+      "premium_tax_rate": "No premium tax and no premium assessment. The certificate fees are in lieu of any premium assessment (ORS 735.158(5)(b)). Corporation excise tax and property tax still apply, as described in the tax notes."
+    },
+    "annual_filing_requirements": "Before 1 March each year, a captive submits a report of its financial condition, verified by oath of two executive officers (ORS 735.172). Reporting uses generally accepted accounting principles unless the director requires, approves, or accepts statutory accounting principles. A pure captive may ask to report on its parent's fiscal year; if the director agrees, the report is due 60 days after fiscal year-end. An association captive also files the financial statement required by ORS 731.574. A branch captive files, within 60 days after fiscal year-end, copies of the reports required in the jurisdiction where it is formed. The Division's annual-filing page also lists, by 1 March, a management discussion and analysis filed with the annual statement and an actuarial opinion. ORS 735.168 requires a captive reinsurer to file an annual actuarial opinion on loss and loss-adjustment reserves from an independent qualified actuary. Every captive transacting insurance in Oregon must engage a qualified actuary with knowledge of Oregon for setting premiums. The same Division page lists an audited financial statement by 30 June, biographical affidavits within 30 days of an officer or director change, and an annual conflict-of-interest statement for officers, directors, and key employees filed with the captive's board. The corporation excise return is due 15 April for a calendar-year filer. The director examines each captive once in each three-year period of full annual accounting periods, and may extend that to five years if the captive has a comprehensive annual audit of satisfactory scope by approved independent auditors. The captive pays the examination costs. To keep its certificate, a captive must appoint an Oregon resident registered agent, hold a board meeting in Oregon at least once a year, and maintain its principal place of business in Oregon, or the branch's principal place of business in the case of a branch captive. Captives are not covered by a guaranty fund and may not provide workers' compensation, life, health, or personal lines.",
+    "captive_administrator": {
+      "name": "Laurence Verga, Insurance Financial Analyst, Division of Financial Regulation",
+      "email": null,
+      "phone": "971-600-4291",
+      "fax": "503-378-4351"
+    },
+    "licensing_speed": "The Division's captive homepage describes admissions as timely. Its how-to-apply page asks an applicant to meet with captive staff for guidance before filing. Neither the statute nor the Division publishes a standard number of days in which a certificate will be issued.",
+    "regulator": {
+      "name": "Oregon Division of Financial Regulation, Department of Consumer and Business Services",
+      "address": "350 Winter St. NE, Salem, OR 97301. Captive mailing address: Division of Financial Regulation, P.O. Box 14480, Salem, OR 97309-0405. The Division's office listing also gives Room 410 at 350 Winter St. NE.",
+      "website": "https://dfr.oregon.gov/business/resources/captive/pages/index.aspx"
+    }
   },
   {
     "name": "Panama",
-    "summary": "Captive insurance in Panama is subject to Law 60 of 1996, which distinguishes between long-term life risks and general risks. In Panama, local risks are generally not insurable; the law focuses on foreign risks managed from a physically identified office in Panama. Obtaining a license is a two-stage process involving legal vehicle registration followed by a superintendent license request.",
+    "summary": "Panama regulates captive insurers under Law 60 of 29 July 1996, which the Superintendence of Insurance and Reinsurance still publishes as the captive statute. A captive may insure or reinsure only foreign risks that the Superintendence has authorized in advance, and it must do so from an identified physical office in Panama. Paid-in capital must be at least 150,000 balboas for general risks and at least 250,000 balboas for long-term risks or for both, held as unencumbered assets in Panama. Premiums from that foreign-risk business, and profits from it, do not cause Panamanian tax under Article 14. The captive pays an annual service fee of 2,000 balboas, and the formation filing includes a certified check of 1,000 balboas for the investigation. The Superintendence does not publish a count of licensed captive insurers. After the license documents are filed, Article 6 requires a reasoned approval or denial within 30 days.",
     "jurisdiction": "Offshore",
-    "legislation": "Law 60 of 1996",
+    "legislation": "Law 60 of 29 July 1996, regulating captive insurer operations (Gaceta Oficial 23092, 1 August 1996)",
+    "legislation_year": 1996,
+    "applicable_legislation": "Law 60 of 29 July 1996, published in Gaceta Oficial 23092 of 1 August 1996. The Superintendence posts the text and lists Ley 60-1996 on its legal page as the law regulating captive insurers. The Procuraduría de la Administración legal database records the same law and shows no later amending statute, only Resolution 528 of 11 October 1996 extending the 1997 collection deadline for the annual fees in Articles 13 and 25. Law 12 of 3 April 2012, the general insurance law, does not repeal Law 60. Article 297 of Law 12 transfers to the Superintendence's board the second-instance function that Law 60 had given the Minister of Commerce and Industry, and Article 304 assigns the board the appeals in Article 40(6) of Law 60. Capital is Article 8. The annual captive fee and the tax rule are Articles 13 and 14. Annual accounts are Article 21.",
     "min_capital": {
-      "General Risks": "$150,000",
-      "Long-term Risks": "$250,000"
+      "General risks": "Paid-in capital of not less than 150,000 balboas (B/.150,000), free of liens and consisting of assets kept in Panama at all times (Law 60, Article 8(1)). The Superintendence's captive-authorization requirements sheet states the same figure.",
+      "Long-term risks, or both long-term and general risks": "Paid-in capital of not less than 250,000 balboas (B/.250,000), on the same unencumbered, in-Panama basis (Article 8(2)). Long-term risks are individual, collective, or group life, including hospitalization, pensions, and annuities.",
+      "Solvency": "A captive writing long-term risks must also keep a solvency margin equal to 6 percent of its mathematical reserves. A captive writing any other line must keep a ratio of not more than five to one between net retained premiums and net equity at fiscal year-end (Article 9). At least 35 percent of the reserves referred to in Article 9 must be invested in Panama in the assets Article 10 lists."
     },
-    "tax_notes": "$2,000 annual service fee",
+    "tax_notes": "Article 14 of Law 60 states that, because a captive may insure or reinsure only foreign risks, premiums from its activities do not cause tax in Panama, and profits from that activity do not cause income tax. Article 15 defines the local risks a captive may not insure, including risks to the life or physical integrity of natural persons resident in Panama, property situated in Panama, vehicles registered in Panama other than ships in international service registered in Panama, civil liability for damage occurring in Panama, and carriage of goods destined for Panama. Risks not listed are presumed foreign unless the contrary is proved. The annual 2,000-balboa Superintendence fee is in addition to the annual corporation tax on anonymous companies. Law 60 does not set the amount of that corporation tax.",
     "slug": "panama",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "contact_name": "Superintendencia de Seguros y Reaseguros de Panamá",
+    "contact_email": "info@superseguros.gob.pa",
+    "last_verified": "2026-12-11",
+    "source_urls": [
+      "https://superseguros.gob.pa/",
+      "https://superseguros.gob.pa/marco-legal/",
+      "https://superseguros.gob.pa/wp-content/uploads/2019/09/Leyes-ley-1996-060.pdf",
+      "https://superseguros.gob.pa/wp-content/uploads/REQ-ASCAUT.pdf",
+      "https://infojuridica.procuraduria-admon.gob.pa/norma_screen.php?numsec=25945",
+      "https://superseguros.gob.pa/sujetos-regulados/",
+      "https://www.css.gob.pa/wp-content/uploads/2026/05/LEY-12-DE-2012-G.O.-27007-A-SEGUROS.pdf"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive license for general risks",
+      "Captive license for long-term risks",
+      "Captive license for both general and long-term risks"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Article 4 of Law 60 requires a certified check payable to the Superintendence for 1,000 balboas (B/.1,000) to cover the cost of investigating the applicant, filed with the request for authority to form a Panamanian company or to register a foreign company. The Superintendence's requirements sheet repeats that item. Notarial and Public Registry fees for forming or registering the company are not set in Law 60.",
+      "annual_fees": "Article 13 requires every company operating under Law 60 to pay the Superintendence a single annual fee of 2,000 balboas (B/.2,000) for financial analysis, certifications, evaluation of insurance and reinsurance programs, and related services. That fee is in addition to the annual corporation tax on anonymous companies. A licensed captive administrator, which is a separate license, pays an annual fee of 500 balboas under Article 25 and must maintain a 100,000-balboa bond under Article 27. Those administrator charges are not the captive's own license fee.",
+      "premium_tax_rate": "No premium tax. Article 14 states that premiums from the captive's foreign-risk activities do not cause tax in Panama, and profits from that activity do not cause income tax."
+    },
+    "annual_filing_requirements": "Within four months after the end of its fiscal year, a captive files an account of the risks insured or reinsured, on the form the Superintendence authorizes, and financial statements audited by independent certified public accountants authorized to practice in Panama (Article 21). A captive administrator files its own annual documents on the same four-month timetable (Article 30). The captive must keep an identified physical office in Panama with suitable staff, or have its business administered by a person who holds a captive-administrator license (Article 17). It may insure or reinsure only foreign risks the Superintendence has approved in advance. A change in the conditions of an approved risk, or a material change in the information given for the license, must be reported within 30 days (Articles 18 and 19). Any additional risk needs prior approval. The Superintendence may inspect books, records, capital, investments, and reserves (Article 22). Law 60 does not require an in-country board meeting or a resident director.",
+    "captive_administrator": null,
+    "licensing_speed": "Licensing has two stages. The Superintendence first authorizes formation of a Panamanian company or registration of a foreign company. The company then has no more than 90 calendar days to protocolize and record the documents and to file the license papers, including a license petition, evidence that the capital is paid, a Public Registry certificate, and audited financial statements or an opening balance not more than three months old (Article 6). Once those documents are filed, the Superintendence must approve or deny the captive license by reasoned resolution within 30 days and must notify the company's lawyer. If the documents are not filed within the 90 days, the Superintendence asks the Public Registry to cancel the registration. The Superintendence does not publish a shorter processing target.",
+    "regulator": {
+      "name": "Superintendencia de Seguros y Reaseguros de Panamá",
+      "address": "Punta Pacífica, Calle Isaac Hannono Missri, Torre P.H. Metro Bank, Planta Baja, Panamá",
+      "website": "https://superseguros.gob.pa/"
+    }
   },
   {
     "name": "Puerto Rico",
-    "summary": "Puerto Rico offers a unique 'dual sovereignty' environment, governed by standard US federal oversight while Puerto Rican law takes precedence in corporate and insurance matters. It maintains an International Insurance Center as a one-stop regulatory shop for over 450 active captives. Pure captives utilize a 5:1 premium to surplus ratio, while association captives cap third-party risks at 20%.",
+    "summary": "Puerto Rico authorizes international insurers and reinsurers, including pure and association captives, through the International Insurance Center under Chapter 61 of the Insurance Code. Chapter 61 was added by Act 399-2004. The captive amendments that apply are Act 98-2011, which rewrote the tax article later moved into the Incentives Code, Act 39-2014, which added Class 6 and a limited Class 1 unaffiliated-risk authority, and Act 130-2025, which added multistate subclasses 3-M, 4-M, and 5-M. Class 1 requires $500,000 of capital and surplus, all of it capital. Class 2 requires $750,000 of capital and surplus, with at least $500,000 of capital. The Office of the Commissioner of Insurance reported 37 authorized international insurers and reinsurers at the end of 2025, of which 4 were Class 1 and 1 was Class 2, and 351 segregated asset plans. Five new international insurers were authorized in 2025. An international insurer that holds an Incentives Code decree pays 4 percent on net income above $1,200,000. Chapter 61 does not impose a premium tax. The statute requires a denial within 60 days of a complete application and does not set a deadline for approval.",
     "jurisdiction": "Onshore (USA Territory)",
-    "legislation": "Puerto Rico Insurance Code",
+    "legislation": "Insurance Code of Puerto Rico, Chapter 61 (International Insurers and Reinsurers Act), Act No. 399 of 22 September 2004, as amended",
+    "legislation_year": 2004,
+    "applicable_legislation": "Chapter 61 of Act No. 77 of 19 June 1957, the Insurance Code, added by Act No. 399-2004 and amended by Act No. 98-2011, Act No. 39-2014, and Act No. 130-2025. Act 399 sets the class structure, capital, the 60-day denial period, and the annual-report duty. Act 98-2011 rewrote section 61.240. Act 60 of 1 July 2019, the Puerto Rico Incentives Code, repealed section 61.240 and restated the tax in section 2042.02. The Office of the Commissioner of Insurance posts that code, revised 1 August 2025. Act 39-2014 added Class 6, allowed a Class 1 insurer to cover a limited amount of unaffiliated risk, and set the Class 4 and Class 6 application fee at $25,000. Act 130-2025 added Article 61.051 and subclasses 3-M, 4-M, and 5-M for multistate international insurers that want to write direct insurance and reinsurance in the United States under standards the Office describes as aligned with NAIC accreditation. Rule 80, the rules governing international insurers, sets the premium and liquidity tests and the annual-report standards. The Office's laws page also posts Act 49, Act 400-2004, Rules 81, 82, and 100, and other rules. Those texts were not restated in this profile.",
     "min_capital": {
-      "Pure": "$500,000 (combined capital/surplus)",
-      "Association": "$750,000 (surplus only)"
+      "Class 1, pure captive": "Capital and surplus of not less than $500,000, and minimum capital of not less than $500,000 (Act 399, section 61.080; the Office's authorization page states the same). With the Commissioner's approval, a Class 1 insurer may assume risk that is not related to its sole owner or affiliated owners, up to 51 percent of net written premium, in order to meet the law of the jurisdiction where the direct insurance or reinsurance is provided (Act 39-2014, section 61.020).",
+      "Class 2, association captive": "Capital and surplus of not less than $750,000, and minimum capital of not less than $500,000. Third-party risk may not exceed 20 percent of net written premium.",
+      "Class 3, property and casualty": "Capital and surplus of not less than $1,500,000, and minimum capital of not less than $500,000. The Office describes this class as property and casualty for foreign risk, excluding high-limit casualty and property.",
+      "Class 4, unrestricted property and casualty": "Capital and surplus of not less than $100,000,000, and minimum capital of not less than $2,000,000.",
+      "Class 5, life and disability": "Capital and surplus of not less than $750,000 in addition to the capital and surplus required for any other class, and minimum capital of not less than $750,000 in addition to capital required for another class. The Office's page states $750,000 of capital and surplus with minimum capital of $750,000 for a Class 5 authority.",
+      "Class 6, risk securitization": "The Office's authorization page states that Class 6 has no capital requirement. Act 39-2014 excepts a Class 6 insurer from the rule that other international insurers must keep in Puerto Rico the lesser of required capital and surplus or $5,000,000, and Rule 80 excludes Class 6 from the premium-ratio and liquidity section.",
+      "Assets kept in Puerto Rico": "Other than Class 6, an international insurer must at all times keep in Puerto Rico the lesser of the capital and surplus required by section 61.080(1) or $5,000,000 (Act 399, section 61.080(6)). Capital is held in assets defined in the chapter, or, with approval, in an irrevocable letter of credit. Surplus may be held in those assets or in an irrevocable letter of credit from a Puerto Rico bank or a Federal Reserve member bank, approved by the Commissioner. The Commissioner may require additional capital and surplus.",
+      "Premium and liquidity tests": "Rule 80 requires assets, on the statutory reconciliation, to exceed liabilities by the larger of the class capital floor or a percentage of current-year net written premium: 20 percent for Class 1, which is a 5-to-1 premium-to-surplus test; for Class 2, the largest of $750,000, 20 percent of net written premium, or that 20 percent plus 33 percent of net premium from non-affiliated insureds; 33 percent for Class 3; and 50 percent for Class 4. Class 5 uses the ratio in the operational plan the Commissioner approved. The Office's authorization page summarizes these as 5-to-1 for Class 1, 5-to-1 and 3-to-1 on third-party risk for Class 2, 3-to-1 for Class 3, 2-to-1 for Class 4, and 4-to-1 for Class 5. Rule 80 itself ties Class 5 to the approved plan rather than to a fixed 4-to-1 ratio. Liquid assets must be at least 80 percent of liabilities. Class 6 is not subject to that section."
     },
-    "tax_notes": "Preferred tax environment; Class-based application fees",
+    "tax_notes": "Chapter 61 does not impose a premium tax. The current income-tax rule is section 2042.02 of the Puerto Rico Incentives Code, Act 60-2019, as the Office posts it. An international insurer that receives a decree pays 4 percent on net income above $1,200,000, computed without the exemption in that section and without income of its segregated asset plans. A segregated asset plan of an insurer that is not Class 5 pays the same 4 percent on its own net income above $1,200,000, and only from that plan's funds. Other income of the international insurer, of a qualifying segregated asset plan, and of a holding company that meets section 61.040 is excluded from gross income and exempt from income tax under the Puerto Rico Internal Revenue Code. Qualifying dividends and similar distributions are exempt from that income tax and from the municipal license tax. Except for the 4 percent tax, the insurer and a qualifying holding company do not file the corporate, partnership, or insurance-company returns named in the Code. Municipal license taxes and other municipal taxes are 50 percent exempt. Real and personal property is 75 percent exempt. Act 98-2011 had placed a similar 4 percent tax in section 61.240 and had granted full municipal and property exemptions. Act 60-2019 repealed section 61.240 and replaced that treatment with the rates above. The Code's statement of motives says tax-exemption decrees are standardized at 15 years, with a possible further 15-year renegotiation. The decree is a condition of the 4 percent computation.",
     "slug": "puerto-rico",
-    "contact_name": null,
+    "contact_name": "International Insurers and Reinsurers Division, Office of the Commissioner of Insurance",
     "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "last_verified": "2026-12-11",
+    "source_urls": [
+      "https://www.ocs.pr.gov/aseguradores-internacionales/requisitos-de-autorizacion",
+      "https://www.ocs.pr.gov/aseguradores-internacionales/leyes-y-regulaciones",
+      "https://docs.pr.gov/files/OCS/English/International%20Insurers/Laws%20and%20Regulations/Act%20399%20International%20Insurers%20and%20Reinsurers%20Act.pdf",
+      "https://docs.pr.gov/files/OCS/English/International%20Insurers/Laws%20and%20Regulations/Law%2039.pdf",
+      "https://docs.pr.gov/files/OCS/Aseguradores_Intrnacionales/Ley%20de%20Regulaciones/LEY%2098%20Enmienda%20al%20arti%CC%81culo%2061.140,%2061.240%2061.241%20y%2061.pdf",
+      "https://docs.pr.gov/files/OCS/Aseguradores_Intrnacionales/Ley%20de%20Regulaciones/Ley%2060%20-%20C%C3%B3digo%20de%20Incentivos.pdf",
+      "https://docs.pr.gov/files/OCS/English/Legal%20Affairs/Regulations/Insurance%20Code%20Regulations/Reglas-Rule_2080_208708.pdf",
+      "https://docs.pr.gov/files/OCS/informe-anual/2025/Informe%20Anual%202025%20.pdf",
+      "https://docs.pr.gov/files/OCS/Aseguradores_Intrnacionales/Ley%20de%20Regulaciones/Ley%20130%20-%20Subclases%203M%204M%20y%205M-Aseguradores%20Internacionales%20Multiestatales.pdf"
+    ],
+    "stats": {
+      "reporting_year": 2025,
+      "total_captives": 37,
+      "new_captives": 5,
+      "pure_captives": 4,
+      "group_captives": 1,
+      "sponsored_cell_captives": 19,
+      "individual_cells_count": 351,
+      "individual_cells_year": 2025,
+      "other_captives": 32
+    },
+    "types_allowed": [
+      "Class 1 authority, described by the Office as a pure captive",
+      "Class 2 authority, described by the Office as an association captive",
+      "Class 3 authority, property and casualty excluding high-limit casualty and property",
+      "Class 4 authority, unrestricted property and casualty, including high limits",
+      "Class 5 authority, life and disability",
+      "Class 6 authority, risk securitization programs",
+      "Segregated asset plans of a Class 2, 3, 4, 5, or 6 insurer",
+      "Multistate subclasses 3-M, 4-M, and 5-M under Act 130-2025"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Act 399, section 61.230, sets a $350 filing fee for a certificate application, plus a class application fee of $750 for Class 1, $1,000 for Class 2, $2,500 for Class 3, $25,000 for Class 4, and $750 for Class 5. Act 39-2014 amended section 61.230 so the Class 4 and Class 6 application fee is $25,000. It did not change the Class 1 amount in the text of that amendment. The Office's current authorization page lists the same $350 general fee and the same class fees, except that it lists the Class 1 fee as $700 rather than $750. The statute is the source for $750. The page is the source for the $700 figure the Office now displays. The Commissioner may charge the applicant the cost of outside legal, financial, and investigative review. Incorporation fees of the Department of State are not set in Chapter 61.",
+      "annual_fees": "Section 61.230(2) requires an annual charge on the original authorization date and on each renewal, in the amount the Commissioner sets by rule. The Office's authorization page publishes this schedule by annual premium, using the top of each band: $5,000 up to $25 million; $10,000 up to $50 million; $20,000 up to $75 million; $35,000 up to $100 million; $50,000 up to $150 million; $65,000 up to $250 million; and $75,000 above $250 million. The certificate expires at midnight on 30 June following issue or renewal and may be renewed for no more than one year if the insurer meets the renewal requirements and pays the fees (section 61.050(10)).",
+      "premium_tax_rate": "No premium tax is imposed by Chapter 61 or by section 2042.02 of the Incentives Code. The charge above is a flat annual contribution by premium band. Income of an insurer that holds a decree is taxed at 4 percent on net income above $1,200,000, and a non-Class-5 segregated asset plan is taxed the same way on its own net income above that amount."
+    },
+    "annual_filing_requirements": "Section 61.100 requires an annual report of the insurer's financial condition and business as of the prior fiscal year-end, filed before the last day of the fourth month after that year-end. The report is audited by an independent certified public accountant approved by the Commissioner and is sworn by at least two principal officers, or by the attorney-in-fact of a reciprocal. Act 399 calls for generally accepted accounting principles with a reconciliation to statutory accounting in the notes. Rule 80 also allows, with prior approval, NAIC statutory accounting, U.S. GAAP, or IFRS, each with the reconciliation the rule describes, and it lists non-admitted assets. The insurer must designate a principal representative who resides in Puerto Rico and is authorized by the Commissioner. It keeps its books under section 3.300 of the Code. A Class 3, 4, or 5 insurer may be authorized to assume Puerto Rico risks as reinsurance only under the Commissioner's regulation, and it must keep at least 51 percent of premium before reinsurance on risks outside Puerto Rico. International insurers are not required to join a guaranty fund. The 2025 annual report is the Commissioner's report to the Legislative Assembly under section 61.260. It does not state a surrender count.",
+    "captive_administrator": {
+      "name": "Glory M. Montalvo Pagán, Assistant Director, International Insurers and Reinsurers Division",
+      "email": null,
+      "phone": "(787) 304-8686 ext. 8000",
+      "fax": "(787) 273-6082"
+    },
+    "licensing_speed": "Section 61.050 of Act 399 says that if the Commissioner determines the insurer does not meet the chapter, the Commissioner shall deny the authorization within not more than 60 days after a complete application is submitted. The statute does not set a number of days in which an approval must be issued. A segregated-asset operational plan is filed at least 60 days before it is to take effect, under section 61.160 as enacted in Act 399.",
+    "regulator": {
+      "name": "Oficina del Comisionado de Seguros de Puerto Rico, Centro Internacional de Seguros",
+      "address": "Edificio World Plaza, 268 Ave. Muñoz Rivera, Piso 9, San Juan, PR 00918. Mailing: P.O. Box 195415, San Juan, PR 00919-5415",
+      "website": "https://www.ocs.pr.gov/"
+    }
   },
   {
     "name": "Singapore",

@@ -258,6 +258,20 @@ function statDisplay(domicile) {
             otherWide: true,
         };
     }
+    if (domicile.slug === 'puerto-rico') {
+        return {
+            total: 'Authorized international insurers and reinsurers, year-end 2025',
+            totalWide: true,
+            newLabel: 'New international insurers authorized in 2025',
+            pureLabel: 'Class 1',
+            groupLabel: 'Class 2',
+            sponsoredLabel: 'Insurers authorized to form segregated asset plans',
+            sponsoredWide: true,
+            cellLabel: 'Segregated asset plans',
+            otherLabel: 'Classes 3, 3 and 5, and 5',
+            otherWide: true,
+        };
+    }
     return {};
 }
 
