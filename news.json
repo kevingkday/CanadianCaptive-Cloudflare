@@ -1,6 +1,22 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-13",
   "articles": [
+    {
+      "title": "Captive insurance going strong, but challenges remain",
+      "date": "2026-12-09",
+      "source": "Cayman Compass",
+      "category": "Offshore Domiciles",
+      "summary": "IMAC's chair reports strong Cayman captive growth from Canada, while delegates flagged Maryland's push to tax offshore captive users and Cayman's reinsurance qualified-jurisdiction bid as risks for owners.",
+      "url": "https://www.caymancompass.com/2026/12/09/captive-insurance-going-strong-but-challenges-remain/"
+    },
+    {
+      "title": "Captive Insurance Outlook 2027: Growth, Opportunities, and Challenges",
+      "date": "2026-12-07",
+      "source": "Captive.com",
+      "category": "Market Trends",
+      "summary": "Milliman's Mike Meehan expects captive growth to continue in 2027 as auto, general and excess liability stay difficult, while tight fronting capacity remains a hurdle for new captive programs.",
+      "url": "https://www.captive.com/news/captive-insurance-outlook-2027-growth-opportunities-and-challenges"
+    },
     {
       "title": "Bill 41 receives royal assent, amending Alberta's Captive Insurance Companies Act",
       "date": "2026-12-03",
@@ -10,20 +26,12 @@
       "url": "https://www.assembly.ab.ca/LAO/Bills/bsr31-2.pdf"
     },
     {
-      "title": "Market softening opens new opportunities for Cayman captives",
+      "title": "Cayman captive insurance industry celebrates record growth",
       "date": "2026-12-03",
-      "source": "Captive Review",
-      "category": "Market Trends",
-      "summary": "Cayman premiums written rose from $51 billion to $62 billion in nine months of 2026 as owners used softer pricing to buy limits and expand lines, not abandon their captives.",
-      "url": "https://captivereview.com/news/market-softening-opens-new-opportunities-for-cayman-captives/"
-    },
-    {
-      "title": "Alberta passes captive ownership and contractor reforms in Bill 41",
-      "date": "2026-11-27",
-      "source": "Captive Insurance Times",
-      "category": "Canadian Domiciles",
-      "summary": "Alberta's Bill 41 passed third reading on November 25, letting parents own just over 50% of a pure captive and opening coverage to contractors; royal assent followed December 3, with proclamation pending.",
-      "url": "https://www.captiveinsurancetimes.com/captiveinsurancenews/industryarticle.php?article_id=10784"
+      "source": "Captive International",
+      "category": "Offshore Domiciles",
+      "summary": "Cayman had 720 licensed insurers, 149 group captives and 634 segregated cells at September 2026, with 31 new insurers licensed in 11 months, on pace for a record year.",
+      "url": "https://www.captiveinternational.com/cayman-captive-insurance-industry-celebrates-record-growth"
     },
     {
       "title": "Barbados At 60: From Captive Pioneer To Global Insurance Jurisdiction",
@@ -40,14 +48,6 @@
       "category": "Tax & Compliance",
       "summary": "From UPS and DSG Retail to a September 2026 US Tax Court ruling with 40% penalties, captive tax disputes turn on arm's-length premium evidence, a documentation lesson for Canadian captive parents.",
       "url": "https://www.captiveinternational.com/transfer-pricing-can-your-captive-show-its-working"
-    },
-    {
-      "title": "Captives: The evolution of risk financing",
-      "date": "2026-11-18",
-      "source": "Canadian Underwriter",
-      "category": "Offshore Domiciles",
-      "summary": "IMAC's Kevin Poole explains why Cayman still attracts Canadian captive owners, urging capital set to actual exposures and specialist Canadian tax advice, since Cayman's zero tax doesn't settle Canadian taxation.",
-      "url": "https://canadianunderwriter.ca/news/risk/captives-the-evolution-of-risk-financing/"
     }
   ]
 }
