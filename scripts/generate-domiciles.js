@@ -306,6 +306,17 @@ function statDisplay(domicile) {
             otherLabel: 'Class A2 (7) and Class C2 (1)',
         };
     }
+    if (domicile.slug === 'kazakhstan') {
+        return {
+            total: 'Authorised captive insurers as of 14 December 2026 (2 active)',
+            totalWide: true,
+            pureFallback: 'Not published',
+            groupFallback: 'Not published',
+            sponsoredFallback: 'Not published',
+            cellFallback: 'Not published',
+            otherFallback: 'Not published',
+        };
+    }
     return {};
 }
 
