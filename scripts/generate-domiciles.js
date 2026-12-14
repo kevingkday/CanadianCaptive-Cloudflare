@@ -272,6 +272,40 @@ function statDisplay(domicile) {
             otherWide: true,
         };
     }
+    if (domicile.slug === 'singapore') {
+        return {
+            total: 'Captive insurer licences on the MAS Financial Institutions Directory, 14 December 2026',
+            totalWide: true,
+            pureFallback: 'Not published as pure or group. The directory listed 1 life, 78 general and 7 composite captive licences.',
+            groupFallback: 'Not published as pure or group. The directory listed 1 life, 78 general and 7 composite captive licences.',
+            sponsoredFallback: 'No protected-cell captive is provided for in the Insurance Act materials reviewed.',
+            cellFallback: 'Not applicable on the materials reviewed.',
+            otherFallback: 'The 86 licences are the life, general and composite captive licences.',
+        };
+    }
+    if (domicile.slug === 'south-dakota') {
+        return {
+            total: 'No captive census on the Division of Insurance site',
+            pureFallback: 'Pure captives are authorized. No count is published.',
+            groupFallback: 'Group captives are authorized. No count is published.',
+            sponsoredFallback: 'Sponsored captives are authorized. No count is published.',
+            cellFallback: 'Protected cells are authorized. No count is published.',
+            otherFallback: 'Agency, special purpose and trust captives are authorized. No count is published.',
+        };
+    }
+    if (domicile.slug === 'st-lucia') {
+        return {
+            total: 'International insurance entities at the end of 2025',
+            totalWide: true,
+            newLabel: 'New licences in 2025',
+            exitLabel: 'Incorporated cells approved to surrender',
+            pureLabel: 'Class A1 international insurance companies',
+            groupFallback: 'No separate group count. Subclass 2 is the broad licence.',
+            sponsoredLabel: 'Incorporated cell companies',
+            cellLabel: 'Incorporated cells',
+            otherLabel: 'Class A2 (7) and Class C2 (1)',
+        };
+    }
     return {};
 }
 
