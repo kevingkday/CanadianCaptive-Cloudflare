@@ -3570,18 +3570,67 @@
   },
   {
     "name": "Singapore",
-    "summary": "After licensing its first captive in 1983, Singapore has grown into the largest Asia Pacific captive domicile and a major reinsurance center. It is governed by the Insurance Act and offers chargeable income tax exemptions of up to SGD 152,500. Capital adequacy is set strictly such that equity and retained earnings must exceed the sum of SGD 400,000 and calculated insurance fund components.",
+    "summary": "Singapore licenses captive insurers under the Insurance Act 1966. A captive insurer is an insurer whose licence is restricted to insurance business that consists principally of the risks of its related corporations. Before licensing, the applicant must have paid-up ordinary share capital, or an equivalent the Monetary Authority of Singapore recognises, of at least S$400,000. Shareholders' equity and surplus, less contingent liabilities, must at all times be at least S$400,000 plus the GSIF amount defined for a Singapore-policy general fund. The prescribed annual fee is S$6,000. IRAS publishes a flat corporate income tax rate of 17 percent of chargeable income. Qualifying income of an approved captive insurer is exempt, taxed at 10 percent, or taxed at 10 or 15 percent, depending on when the approval was granted and which rate was approved. On 14 December 2026 the MAS Financial Institutions Directory listed 86 captive insurer licences: 1 life, 78 general and 7 composite. An MAS overview page still states that Singapore had 79 captive insurers as of 15 January 2021. MAS says processing a complete application takes up to 3 months. The Singapore Captive Insurance Association is the domicile association.",
     "jurisdiction": "Onshore",
-    "legislation": "Singapore Insurance Act",
+    "legislation": "Insurance Act 1966",
+    "legislation_year": 1966,
+    "applicable_legislation": "Insurance Act 1966 (2020 Revised Edition). The Act defines a captive insurer as an insurer whose licence is restricted to the carrying on of insurance business which consists principally of risks of its related corporations, and it divides insurance business into life business and general business. The Insurance (General Provisions and Exemptions for Captive Insurers) Regulations 2018 (S 835/2018) came into operation on 1 January 2019, set the financial requirement before licensing, the fund solvency requirement and the capital adequacy requirement, and revoked the Insurance (General Provisions and Exemptions for Captive Insurers) Regulations 2004. Regulation 3(2)(a) of the Insurance (General Provisions) Regulations, substituted by the Insurance (General Provisions) (Amendment No. 3) Regulations 2020 with effect from 31 December 2020, sets the annual fee for a captive insurer. MAS Notice 130, Notice on Insurance Returns (Accounts and Statements) for Captive Insurers, issued on 28 September 2018 and last revised on 15 March 2021 in the copy MAS publishes, sets the accounts and statements. The MAS compliance toolkit for captive insurers dated June 2026 still points the annual fee to regulation 3(2)(a) and the annual returns to Notice 130. Concessionary tax treatment of an approved captive insurer is regulation 11 of the Income Tax (Exemption and Concessionary Tax Rate for Income from General Business) Regulations 2017, including the amendments noted as in force from 1 January 2025.",
     "min_capital": {
-      "Ordinary Share Capital": "SGD 400,000 (~$285,000)"
+      "Paid-up ordinary share capital": "For the purposes of section 8(3)(b) of the Insurance Act 1966, an applicant for a captive insurer licence must have paid-up ordinary share capital of at least S$400,000, or an equivalent recognised by MAS as applicable to the applicant under the laws of the country or territory where it is incorporated, formed or established (regulation 3 of the Insurance (General Provisions and Exemptions for Captive Insurers) Regulations 2018).",
+      "Fund solvency, Singapore general business": "For an insurance fund for general business relating to Singapore policies, the surplus of assets over liabilities of the fund, less contingent liabilities, must not at any time be less than the GSIF amount. The GSIF amount is the highest of S$400,000, 20 percent of net premiums written of that fund in the preceding financial year, and 20 percent of claim liabilities of that fund, net of reinsurance, at the end of the preceding financial year (regulations 2 and 4(a)).",
+      "Fund solvency, offshore general business": "For an insurance fund for general business relating to offshore policies, the assets in the fund, less contingent liabilities, must not at any time be less than the liabilities of the fund (regulation 4(b)).",
+      "Fund solvency, life business": "For an insurance fund for life business, the assets in the fund, less contingent liabilities, must not at any time be less than the liabilities of the fund (regulation 4(c)).",
+      "Capital adequacy": "Shareholders' equity and surplus, less the contingent liabilities of the captive insurer, must not at any time be less than the sum of S$400,000 and the GSIF amount (regulation 5)."
     },
-    "tax_notes": "17% corporate rate with 10% concessionary rate for qualifying activity",
+    "tax_notes": "IRAS states that a company is taxed at a flat rate of 17 percent of its chargeable income, whether the company is local or foreign. That is the ordinary corporate rate. Regulation 11 of the Income Tax (Exemption and Concessionary Tax Rate for Income from General Business) Regulations 2017 sets a separate treatment for income of an approved captive insurer, subject to the Singapore-substance condition in regulation 11(5). If approval was granted on or after 1 June 2017 but before 1 April 2018, that income is exempt. If approval was granted between 1 April 2018 and 18 February 2025, inclusive, tax is payable at 10 percent. If approval is granted on or after 19 February 2025, tax is payable at 10 percent or 15 percent, whichever rate was approved for that captive insurer. The income is underwriting income from the insurer's captive general business in Singapore, excluding specified captive business, plus the portions of insurance-fund and shareholders'-fund income produced by the formulas in regulation 11(3). The condition is that, throughout the basis period, compliance with the Insurance Act 1966 and with the Monetary Authority of Singapore Act 1970 or the Financial Services and Markets Act 2022, compliance with the financial accounting, auditing and reporting requirements of the Companies Act 1967, and the day-to-day management of the business, are undertaken by the approved captive insurer, by a company incorporated in Singapore, or by personnel located in Singapore who are employed by a company incorporated outside Singapore. No premium tax was found in the Insurance Act materials reviewed.",
     "slug": "singapore",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "contact_name": "Insurance Department, Monetary Authority of Singapore",
+    "contact_email": "id_registry@mas.gov.sg",
+    "last_verified": "2026-12-14",
+    "source_urls": [
+      "https://www.mas.gov.sg/regulation/Insurance/Captive-Insurers-Licence",
+      "https://laws.sg/legislation/insurance-act-1966",
+      "https://laws.sg/legislation/sub-leg-1966-ia-s835-2018",
+      "https://laws.sg/legislation/insurance-general-provisions-regulations-1966",
+      "https://laws.sg/legislation/sub-leg-1947-ita-s614-2017",
+      "https://www.mas.gov.sg/regulation/subsidiary-legislation/insurance-general-provisions-and-exemptions-for-captive-insurers-regulations-2018",
+      "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulations-guidance-and-licensing/insurance/regulations-guidance-and-licensing/subsidiary-legislation/insurance-general-provisions-amendment-no-3-regulations-2020.pdf",
+      "https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulations-guidance-and-licensing/insurance/regulations-guidance-and-licensing/notices/notices-to-all-insurers/mas-130_clean_15032021.pdf",
+      "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidance/id/compliance-toolkit-for-captive-insurers_22062026.pdf",
+      "https://www.iras.gov.sg/quick-links/tax-rates/corporate-income-tax-rates",
+      "https://eservices.mas.gov.sg/fid/institution?sector=Insurance",
+      "https://www.mas.gov.sg/development/insurance-and-risk-financing/overview-of-insurance-and-risk-financing",
+      "https://www.mas.gov.sg/contact-us",
+      "https://captive.sg/"
+    ],
+    "stats": {
+      "reporting_year": 2026,
+      "total_captives": 86
+    },
+    "types_allowed": [
+      "Captive insurer licensed for general business",
+      "Captive insurer licensed for life business",
+      "Composite captive insurer licensed for both life business and general business"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "The MAS captive insurer licence page does not publish a separate application fee. It requires the Application to Carry on Captive Insurance Business in Singapore and the supporting documents described on that page. Fees for incorporating a company are payable to the Accounting and Corporate Regulatory Authority and are not set in the Insurance Act materials reviewed.",
+      "annual_fees": "The prescribed annual fee for a captive insurer is S$6,000 (Insurance (General Provisions) Regulations, regulation 3(2)(a), as substituted by the Insurance (General Provisions) (Amendment No. 3) Regulations 2020 with effect from 31 December 2020). The fee must be paid to MAS on or before the date specified by written notification from MAS. The June 2026 captive compliance toolkit lists the same regulation as the source of the annual fee.",
+      "premium_tax_rate": "No premium tax was found in the Insurance Act, the captive regulations, or the annual-fee regulation. Qualifying income of an approved captive insurer is taxed under regulation 11 of the Income Tax (Exemption and Concessionary Tax Rate for Income from General Business) Regulations 2017. Other chargeable income is taxed at the 17 percent corporate rate published by IRAS unless another concession applies."
+    },
+    "annual_filing_requirements": "MAS Notice 130 requires every captive insurer to lodge the forms for its type: a general captive insurer under Appendix A-1, a life captive insurer under Appendix A-2, and a composite captive insurer under Appendix A-3. On those appendices, the statement of financial position and the statement of profit and loss have an electronic submission 3 weeks after the end of the accounting period and a further submission at 6 months. The certificate on the accounts of the insurer, signed by the chief executive and 2 directors, the independent auditor's report, and the annual report of an insurer incorporated in Singapore, are due 6 months after the end of the relevant period. Annual returns marked to be audited must be audited. Other annual returns need not be audited. An insurer incorporated outside Singapore also lodges financial statements of its Singapore operations and an annual report of the head office in respect of global operations, on the timetable in the applicable appendix. The June 2026 compliance toolkit still directs captive insurers to Notice 130 for annual and other annual financial returns.",
+    "captive_administrator": {
+      "name": "Insurance Department, Monetary Authority of Singapore",
+      "email": "id_registry@mas.gov.sg",
+      "phone": "6225 5577",
+      "fax": null
+    },
+    "licensing_speed": "Up to 3 months after MAS receives a complete application. MAS says each application is evaluated on its own facts, and the time depends on the circumstances and on whether the information submitted is complete.",
+    "regulator": {
+      "name": "Monetary Authority of Singapore",
+      "address": "10 Shenton Way, MAS Building, Singapore 079117",
+      "website": "https://www.mas.gov.sg/regulation/Insurance/Captive-Insurers-Licence"
+    }
   },
   {
     "name": "South Carolina",
@@ -3654,34 +3703,132 @@
   },
   {
     "name": "South Dakota",
-    "summary": "South Dakota is nationally recognized for user-friendly trust laws and a common-sense regulatory environment where owners work directly with decision makers. It does not charge premium taxes, opting instead for a supervision fee that can never exceed $50,000 annually. Captives must maintain their principal place of business and hold at least one board meeting in the state with a physical quorum.",
+    "summary": "South Dakota licenses captive insurance companies under South Dakota Codified Laws Chapter 58-46, which began as SL 1996, chapter 287. A captive other than a trust captive must possess and maintain unimpaired paid-in capital and surplus of at least $250,000. A trust captive must maintain at least $100,000, or a greater amount set by the director. Initial capital may be cash or an approved irrevocable letter of credit. The nonrefundable application fee is $2,000, with an extra $1,000 for each protected-cell application after the first. Chapter 58-46 does not impose a premium tax. The annual charge is a supervision fee of the greater of $5,000 or 0.08 percent of the gross premiums described in the statute, plus a protected-cell amount, and the aggregate fee may not exceed $50,000. The fee is due by 1 March. The governing board must hold at least one meeting each year in South Dakota with a quorum physically present, and the captive must keep its principal place of business in the state. The Division of Insurance domestic-company list states that the list does not include farm mutual and captive insurance companies. The Division has not published a captive census, so no captive count is recorded here.",
     "jurisdiction": "Onshore (USA)",
-    "legislation": "Chapter 58-46, South Dakota Captive Legislation",
+    "legislation": "South Dakota Codified Laws Chapter 58-46 (Captive Insurance Companies)",
+    "legislation_year": 1996,
+    "applicable_legislation": "South Dakota Codified Laws Chapter 58-46. The chapter originates in SL 1996, chapter 287. SL 2013, chapter 257 added sponsored captive insurance companies, protected cells, special purpose captive insurance companies and trust captive insurance companies. SL 2015, chapter 257 added agency captive insurance companies. SL 2016, chapter 234 amended the application fee in section 58-46-6. Capital and surplus are section 58-46-8. Annual reports are section 58-46-15. The supervision fee is section 58-46-24. Section 58-46-23.2 provides that a captive insurance company may not insure any life or health risk or any personal lines property casualty risk. Section 58-46-23 provides that a captive may not join or contribute financially to any plan, pool, association, or guaranty or insolvency fund in the state. Section 58-46-26 provides that no provision of Title 58 other than this chapter, or a provision specifically referenced in this chapter, applies to a captive insurance company. The Division of Insurance publishes a captive application that repeats the $2,000 fee. No active South Dakota captive association site was found.",
     "min_capital": {
-      "Trust Captives": "$100,000",
-      "All Others": "$250,000"
+      "Captive other than a trust captive": "Unimpaired paid-in capital and surplus of $250,000. A sponsored captive may include the capital and surplus of its protected cells in calculating its capital and surplus (SDCL section 58-46-8).",
+      "Trust captive": "Unimpaired paid-in capital and surplus of $100,000, or a greater amount determined by the director (section 58-46-8).",
+      "Form of initial capital": "Cash, or an irrevocable letter of credit issued by a bank chartered by South Dakota or a member bank of the Federal Reserve System and approved by the director (section 58-46-8).",
+      "Additional capital": "The director may prescribe additional capital and surplus based on the type, volume and nature of insurance business transacted (section 58-46-8)."
     },
-    "tax_notes": "No premium tax; supervision fee capped at $50,000",
+    "tax_notes": "Chapter 58-46 does not impose a premium tax. Section 58-46-26 provides that no other provision of Title 58 applies to a captive except the provisions of this chapter and the provisions the chapter specifically references. The annual charge is the supervision fee in section 58-46-24. Each captive pays the Division of Insurance the greater of $5,000 or eight one-hundredths of one percent (0.08 percent) of gross premiums, less return premiums, for insurance on risks or property in South Dakota and on risks and property elsewhere on which no premium tax or fee is otherwise paid, for the year ending the preceding 31 December. A sponsored captive also pays, for each protected cell, the greater of $500 or eight hundredths of one percent (0.08 percent) of that same premium base. The fee is due on or before 1 March. If the aggregate fees calculated under the section are less than $5,000, the captive pays $5,000. The aggregate may not exceed $50,000.",
     "slug": "south-dakota",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "contact_name": "Division of Insurance, South Dakota Department of Labor and Regulation",
+    "contact_email": "sdinsurance@state.sd.us",
+    "last_verified": "2026-12-14",
+    "source_urls": [
+      "https://sdlegislature.gov/Statutes/58-46",
+      "https://sdlegislature.gov/Statutes/58-46-8",
+      "https://sdlegislature.gov/Statutes/58-46-6",
+      "https://sdlegislature.gov/Statutes/58-46-15",
+      "https://sdlegislature.gov/Statutes/58-46-24",
+      "https://dlr.sd.gov/insurance/default.aspx",
+      "https://dlr.sd.gov/insurance/companies/documents/CaptiveApplication.pdf",
+      "https://dlr.sd.gov/insurance/company_listings/domestics.aspx"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Pure captive insurance companies",
+      "Group captive insurance companies",
+      "Agency captive insurance companies",
+      "Sponsored captive insurance companies, with protected cells",
+      "Special purpose captive insurance companies",
+      "Trust captive insurance companies"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "A nonrefundable fee of $2,000 for examining, investigating and processing an application for a certificate of authority. Captives under common ownership or control pay the fee for each application. A sponsored captive pays an additional $1,000 for each protected-cell application, and no additional fee is required for the first protected-cell application. The director may charge the applicant, with notice, the reasonable cost of outside legal, financial and examination services (SDCL section 58-46-6). The Division's captive application asks for a $2,000 check payable to the South Dakota Division of Insurance. Secretary of State formation fees are not set in chapter 58-46.",
+      "annual_fees": "Annual supervision fee under section 58-46-24, due on or before 1 March. The company amount is the greater of $5,000 or 0.08 percent of the gross premiums described in the section, less return premiums. Each protected cell adds the greater of $500 or 0.08 percent of that premium base. If the aggregate calculated under the section is less than $5,000, the captive pays $5,000. The aggregate may not exceed $50,000. No separate annual certificate-renewal fee is stated in chapter 58-46.",
+      "premium_tax_rate": "No premium tax is imposed by chapter 58-46. The premium-based charge is the supervision fee: 0.08 percent, with a $5,000 minimum and a $50,000 aggregate maximum, plus the protected-cell amount in section 58-46-24. Due 1 March."
+    },
+    "annual_filing_requirements": "A group or sponsored captive submits a report of its financial condition under section 58-6-75 no later than six months after the close of its financial year, audited by an independent certified public accountant under chapter 58-43, and files an actuarial opinion under section 58-26-13.1 with that report. The director may require quarterly reports. A pure, agency or trust captive submits annually, no later than six months after the close of its financial year, a report of its financial condition using statutory accounting principles, certified under oath by two of its officers. One with annual direct premiums written of less than $2,500,000 provides an audited report every five years. One with $2,500,000 or more provides an audited report every three years. After its first year of operation, and with its audited statement, it files an actuarial opinion. A special purpose captive submits an audited report no later than six months after the close of its financial year, and files an actuarial opinion after its first year and every three years thereafter. The director may approve generally accepted accounting principles instead of statutory accounting principles, and may approve consolidated or nonconsolidated reporting. A pure, agency or trust captive may apply to report on a fiscal year consistent with its parent. If that date is granted, the annual report is due six months after fiscal year-end. The director examines each captive at least once in five years and whenever the director finds an examination prudent. The governing board holds at least one meeting each year in South Dakota with a quorum physically present. The captive maintains its principal place of business in the state, unless the director instead requires an approved captive manager to keep the records.",
+    "captive_administrator": {
+      "name": "Division of Insurance, South Dakota Department of Labor and Regulation",
+      "email": "sdinsurance@state.sd.us",
+      "phone": "605.773.3563",
+      "fax": "605.773.5369"
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "South Dakota Division of Insurance, Department of Labor and Regulation",
+      "address": "124 South Euclid Avenue, 2nd Floor, Pierre, SD 57501",
+      "website": "https://dlr.sd.gov/insurance/default.aspx"
+    }
   },
   {
-    "name": "St Lucia",
-    "summary": "St Lucia requires all insurance applications to be conducted through an international business company (IBC) with a local registered agent and office. The FSRA maintains the discretion to fix solvency margins and guidelines distinguish between Class A, B, and C licenses based on risk type. IBC structures generally enjoy tax-neutral status unless they elect for a 1% tax.",
+    "name": "St. Lucia",
+    "summary": "Saint Lucia licenses international insurers under the International Insurance Act, Chapter 12.15, which is Act 38 of 1999. A subclass 1 licence is restricted to the risks of the owners or of affiliates in the group. A subclass 2 licence is the broad licence and may cover third-party risks. Class A is general business, Class B is long-term business, and Class C is both. Amounts expressed as dollars in the Act are United States dollars. A subclass 1 licensee must have paid-up capital of at least US$50,000 and must deposit or invest US$50,000. A subclass 2 licensee must have paid-up capital of at least US$100,000 and the same deposit. A class B or class C licensee must have paid-up capital of at least US$100,000 for its long-term business and the same deposit. An incorporated cell company must have minimum capital of US$200,000 and a statutory deposit of US$50,000. An incorporated cell must have minimum capital of US$50,000 and has no statutory deposit. The application fee is US$500 for an international insurance company and US$1,000 for an incorporated cell company. The annual licence fee is US$2,500. At the end of 2025 the Financial Services Regulatory Authority recorded 27 international insurance entities: 3 incorporated cell companies, 10 incorporated cells and 14 international insurance companies, of which 6 were Class A1, 7 were Class A2 and 1 was Class C2. Three incorporated cells were approved to surrender. The old international business company choice of a full income-tax exemption or tax at 1 percent applied only until 30 June 2021, and only to companies incorporated before 1 December 2018.",
     "jurisdiction": "Offshore",
-    "legislation": "International Insurance Act",
+    "legislation": "International Insurance Act, Chapter 12.15 (Act 38 of 1999)",
+    "legislation_year": 1999,
+    "applicable_legislation": "International Insurance Act, Chapter 12.15, Act 38 of 1999, in force 26 January 2000, amended by Act 3 of 2003 and Act 44 of 2006. The Financial Services Regulatory Authority publishes the revised edition showing the law at 31 December 2008. The Attorney General's Chambers publishes the same chapter in the 2023 Revised Laws of Saint Lucia, and the capital section on that site matches the 2008 text. Section 2(2) provides that a reference to $ is, unless otherwise stated, to the lawful currency of the United States of America. Section 27 provides that the Insurance Act and the Exchange Control Act do not apply. International Insurance Regulations, Statutory Instruments 82/2000 and 35/2001, set the application and annual fees and prorate the fee payable when a licence is first granted. International Insurance Regulations, Statutory Instrument 32/2007, in force 30 April 2007, govern incorporated cell companies and incorporated cells, including minimum capital in regulation 14. The FSRA Guidance Notes dated 24 November 2014 state solvency margins and the timing of half-yearly returns. The tax change is in the International Business Companies Act, Chapter 12.14, sections 5A, 5B and 109, and in Schedule 5 of the Income Tax Act, Chapter 15.02. No later amendment of the International Insurance Act, after the 2006 amendment consolidated in the 2008 revision, was identified on the 2023 revised-laws arrangement.",
     "min_capital": {
-      "Requirement": "$50,000 - $100,000 (FSRA prescribed)"
+      "Subclass 1, pure captive, general business": "Paid-up capital of not less than US$50,000, or a greater sum that may be prescribed, and a deposit or investment of US$50,000 in the manner the Minister prescribes. The licensee must also maintain total capital and surplus, and liquidity, adequate to its needs and planned operations and in compliance with the regulations (International Insurance Act, section 12(1)(a)). A subclass 1 licence is granted only where the company is wholly owned by one or more persons and will insure only the risks of those persons, or is an affiliate of a group and will insure only the risks of other affiliates of that group or of its own shareholders (section 7).",
+      "Subclass 2, broad general business": "Paid-up capital of not less than US$100,000, or a greater sum the Minister determines, and a deposit or investment of US$50,000. Capital, surplus and liquidity must be adequate and in compliance with the regulations (section 12(1)(b)).",
+      "Class B or Class C, long-term business": "Paid-up capital of not less than US$100,000 for long-term insurance business, or a greater sum the Minister prescribes, and a deposit or investment of US$50,000. Capital, surplus and liquidity must be adequate and in compliance with the regulations (section 12(1)(c)).",
+      "Incorporated cell company": "Minimum capital of US$200,000 and a further statutory deposit of US$50,000 (International Insurance Regulations, S.I. 32/2007, regulation 14(1)). The Act's section 2(2) makes $ the United States dollar unless otherwise stated.",
+      "Incorporated cell": "Minimum capital of US$50,000 and no statutory deposit (regulation 14(2)).",
+      "Solvency margins in FSRA guidance": "The FSRA Guidance Notes of 24 November 2014 state a minimum margin of allowable assets over liabilities. For Class A1 the notes state statutory capital plus deposit of US$100,000 and a margin of the higher of US$100,000 and 10 percent of net retained annual premium. For Class A2 they state US$150,000, then US$150,000 up to US$750,000 of net retained annual premium, 20 percent from US$750,000 through US$4,999,999, and US$1,000,000 plus 10 percent of the excess over US$5,000,000 at US$5,000,000 and over. For Class B they state US$150,000. For Class C1 they state US$200,000 and the sum of the A1 and B margins. For Class C2 they state US$250,000 and the sum of the A2 and B margins. For an incorporated cell company they state US$250,000 of statutory capital plus deposit, with an A1-style percentage margin, an A2-style band, and a US$250,000 margin for Class B. These figures are the guidance notes. They are not a restatement of a later amendment of section 12."
     },
-    "tax_notes": "No tax unless 1% election is made; special confidentiality provisions",
+    "tax_notes": "Section 109 of the International Business Companies Act, which allowed an international business company to elect a full income-tax exemption or income tax at 1 percent, applies only to a company incorporated before 1 December 2018, and only until 30 June 2021. Section 5A provides that, for tax purposes, a company incorporated as an international business company is a resident under section 2 of the Income Tax Act. An international business company incorporated from 1 January 2019 is subject to the Income Tax Act and must file annual tax returns. Section 5A(5) provides that sections 109 and 110 do not apply to a company incorporated from that date. Section 5B allows a pre-2019 company that was exempt or taxed at 1 percent under section 109(1) to resolve to pay income tax as a resident. Schedule 5 of the Income Tax Act, item 2(a)(vi), sets tax at 30 percent of chargeable income for income year 2005 and subsequent income years for the companies described in that item, subject to the compliance conditions in items 2(aa) and 2(ab). The FSRA annual report covering 2023 states that amendments to the International Business Companies Act subject international business companies to the same 30 percent corporate income tax treatment as domestic companies, in place of the preferential 1 percent rate. The International Insurance Act does not itself impose a premium tax.",
     "slug": "st-lucia",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "contact_name": "Financial Services Regulatory Authority",
+    "contact_email": "finsersup@gosl.gov.lc",
+    "last_verified": "2026-12-14",
+    "source_urls": [
+      "https://fsrastlucia.org/index.php/international-sector/international-insurance/overview",
+      "https://fsrastlucia.org/images/Legislation/international_insurance/International%20Insurance%20Act%20-%20Cap%5B1%5D.12.15%202008%5B1%5D.pdf",
+      "https://fsrastlucia.org/images/guidelines/International%20Insurance/Insurance%20Guidance%20Notes%20-%20Revised%20FSRA%201.pdf",
+      "https://fsrastlucia.org/images/FSRA20252026_VFinalcompressed.pdf",
+      "https://fsrastlucia.org/images/FSRA2024v6.5Final.pdf",
+      "https://fsrastlucia.org/index.php/faqs",
+      "https://attorneygeneralchambers.com/laws-of-saint-lucia/international-insurance-act",
+      "https://attorneygeneralchambers.com/laws-of-saint-lucia/international-insurance-act/section-12",
+      "https://attorneygeneralchambers.com/laws-of-saint-lucia/international-business-companies-act/section-5a",
+      "https://attorneygeneralchambers.com/laws-of-saint-lucia/international-business-companies-act/section-5b",
+      "https://attorneygeneralchambers.com/laws-of-saint-lucia/international-business-companies-act/section-109",
+      "https://attorneygeneralchambers.com/laws-of-saint-lucia/income-tax-act/schedule-5"
+    ],
+    "stats": {
+      "reporting_year": 2025,
+      "total_captives": 27,
+      "pure_captives": 6,
+      "sponsored_cell_captives": 3,
+      "individual_cells_count": 10,
+      "individual_cells_year": 2025,
+      "surrendered_licenses": 3,
+      "other_captives": 8
+    },
+    "types_allowed": [
+      "Class A subclass 1 international insurance licence, general business restricted to the risks of the owners or of affiliates in the group",
+      "Class A subclass 2 international insurance licence, general business that may cover third-party risks",
+      "Class B international insurance licence, long-term business",
+      "Class C subclass 1 international insurance licence, general and long-term business on the restricted basis",
+      "Class C subclass 2 international insurance licence, general and long-term business on the broad basis",
+      "Incorporated cell companies and their incorporated cells"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Schedule 2 of the International Insurance Regulations (S.I. 82/2000, as amended) sets an application fee of US$500 and an annual licence fee of US$2,500. The fee payable when a licence is first granted is the full annual fee if the licence is granted from 1 January through 31 March, 75 percent from 1 April through 30 June, 50 percent from 1 July through 30 September, and 25 percent from 1 October through 31 December. The FSRA overview page states the same US$500 application fee for an international insurance company. For an incorporated cell company the application fee is US$1,000 and the fee for an application for a certificate of registration of an incorporated cell is US$500 (S.I. 32/2007, Second Schedule). The fee for the certificate of registration of an incorporated cell is US$1,000. International business company incorporation fees are prescribed under the International Business Companies Act and are not restated in the International Insurance Act.",
+      "annual_fees": "An international insurance company pays an annual licence fee of US$2,500, due on or before 15 January after the first grant of the licence (International Insurance Act, section 8, and Schedule 2 of the regulations). An incorporated cell company pays an annual fee of US$2,500 plus US$500 for each incorporated cell associated with it. Unless the Minister waives the fee, a late payment draws a surcharge of not more than one-twelfth of the fee for every month or part of a month it remains unpaid.",
+      "premium_tax_rate": "The International Insurance Act does not impose a premium tax. Section 27 provides that the Insurance Act does not apply. The Insurance Premium Tax Act defines insurance business by reference to the Insurance Act. Because of that cross-reference, this profile states no premium-tax rate for an international insurer. Income tax follows the Income Tax Act treatment in the tax notes."
+    },
+    "annual_filing_requirements": "Section 15 of the International Insurance Act requires a licensee to have its financial statements audited annually, or at other times the Minister requires, by an auditor who is a member of the Institute of Chartered Accountants of Saint Lucia or is approved by the Minister. The audit is conducted in accordance with International Standards on Auditing. The audited accounts are forwarded to the Minister within 3 months of the end of the licensee's financial year, unless the Minister has given prior written approval for an extension. The audited accounts include an actuarial opinion, on standards acceptable to the Minister, on liabilities outstanding for long-term business and on loss and loss-reserve provisions for general business. An incorporated cell company files audited financial statements on a consolidated basis, including each linked incorporated cell. Separate audited statements and actuarial opinions for each cell are not required. Unaudited management financial statements for each cell are provided to the incorporated cell company within 3 months of the financial year-end and are made available to the Director on request. Regulation 13 requires an incorporated cell company to file semi-annual reports for each cell and for the company within the time limits specified in the Act. A day count for those semi-annual reports was not stated in section 15. The FSRA Guidance Notes of 24 November 2014 say that half-yearly returns must be submitted within 2 months of the end of the period. A licensee must have at least two directors, all natural persons, of whom one is a resident. An eligible company must be incorporated or continued under the International Business Companies Act, must have at least one director who is a resident, and must designate a registered agent in Saint Lucia who is not a director or officer of the company.",
+    "captive_administrator": {
+      "name": "Financial Services Regulatory Authority",
+      "email": "finsersup@gosl.gov.lc",
+      "phone": "(758) 468-2990",
+      "fax": "(758) 451-7655"
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Financial Services Regulatory Authority of Saint Lucia",
+      "address": "6th Floor, Francis Compton Building, Waterfront, Castries, Saint Lucia",
+      "website": "https://fsrastlucia.org/index.php/international-sector/international-insurance/overview"
+    }
   },
   {
     "name": "Switzerland",
