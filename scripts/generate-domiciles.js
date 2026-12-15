@@ -462,14 +462,26 @@ function statDisplay(domicile) {
             otherFallback: 'The 86 licences are the life, general and composite captive licences.',
         };
     }
+    if (domicile.slug === 'hong-kong') {
+        return {
+            newLabel: 'New authorisations in 2026',
+            exitLabel: 'Surrenders in 2026',
+            pureFallback: 'Only single-parent captives are currently allowed',
+            groupFallback: 'Only single-parent captives are currently allowed',
+            sponsoredFallback: 'Only single-parent captives are currently allowed',
+            cellFallback: 'Only single-parent captives are currently allowed',
+            otherFallback: 'Only single-parent captives are currently allowed',
+        };
+    }
     if (domicile.slug === 'south-dakota') {
         return {
-            total: 'No captive census on the Division of Insurance site',
-            pureFallback: 'Pure captives are authorized. No count is published.',
-            groupFallback: 'Group captives are authorized. No count is published.',
-            sponsoredFallback: 'Sponsored captives are authorized. No count is published.',
-            cellFallback: 'Protected cells are authorized. No count is published.',
-            otherFallback: 'Agency, special purpose and trust captives are authorized. No count is published.',
+            total: 'Captives with an active South Dakota licence',
+            totalWide: true,
+            pureLabel: 'Pure',
+            groupLabel: 'Group',
+            sponsoredLabel: 'Sponsored',
+            cellFallback: 'Protected cells are authorized. This count is of licensed captives.',
+            otherLabel: 'Trust',
         };
     }
     if (domicile.slug === 'st-lucia') {
