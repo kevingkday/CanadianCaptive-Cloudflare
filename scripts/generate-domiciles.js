@@ -19,6 +19,10 @@ const {
     getComparisonsForDomicile,
     getLatestVerifiedDate
 } = require('./generate-comparisons');
+const {
+    AUDIT_REPORT_FILENAME,
+    generateAuditReport
+} = require('./generate-audit-report');
 
 const ROOT = path.join(__dirname, '..');
 const DATA_FILE = path.join(ROOT, 'data', 'domiciles.json');
@@ -1462,9 +1466,26 @@ ${buildNav('', 'domiciles', totalCount)}
                     Captive Insurance <span class="text-primary">Domiciles</span>
                 </h1>
                 <div class="horizon-line mb-6"></div>
-                <p class="text-lg md:text-xl text-secondary max-w-3xl leading-relaxed">
+                <p class="text-lg md:text-xl text-secondary max-w-3xl leading-relaxed mb-8">
                     Screen, filter, and compare ${totalCount} captive insurance domiciles worldwide using regulator-verified capital floors, active captive counts, and published licensing timelines.
                 </p>
+                <!-- 2026 Audit Report Banner -->
+                <a href="${AUDIT_REPORT_FILENAME}"
+                    class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-inverse-surface text-inverse-on-surface px-6 py-4 rounded-2xl border border-white/10 hover:opacity-95 transition-all group shadow-sm">
+                    <div class="flex items-start sm:items-center gap-3.5">
+                        <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-primary text-on-primary shrink-0">
+                            <span class="material-symbols-outlined text-xl">analytics</span>
+                        </span>
+                        <div>
+                            <div class="text-[0.65rem] font-label uppercase tracking-widest text-emerald-300 font-semibold">Flagship Data Report &bull; ${verifiedCount} of ${totalCount} Verified</div>
+                            <div class="font-bold text-base sm:text-lg text-white group-hover:underline">Read the 2026 Global Captive Domicile Audit</div>
+                            <div class="text-xs text-secondary-fixed-dim">Top 10 largest domiciles, lowest statutory capital floors, and fastest regulator-confirmed licensing timelines.</div>
+                        </div>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-white bg-primary px-4 py-2 rounded-xl shrink-0 self-start sm:self-center">
+                        View Report <span class="material-symbols-outlined text-sm group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+                    </span>
+                </a>
             </div>
         </section>
 
@@ -1841,6 +1862,7 @@ function generateSitemap(domiciles) {
     const staticEntries = [
         { loc: `${DOMAIN}/`, lastmod: latestVerified, changefreq: 'weekly', priority: '1.0' },
         { loc: `${DOMAIN}/domiciles.html`, lastmod: latestVerified, changefreq: 'weekly', priority: '0.9' },
+        { loc: `${DOMAIN}/${AUDIT_REPORT_FILENAME}`, lastmod: latestVerified, changefreq: 'monthly', priority: '0.90' },
         { loc: `${DOMAIN}/captive-management.html`, lastmod: latestVerified, changefreq: 'monthly', priority: '0.8' },
         { loc: `${DOMAIN}/feasibility-studies.html`, lastmod: latestVerified, changefreq: 'monthly', priority: '0.8' },
         { loc: `${DOMAIN}/formation-structuring.html`, lastmod: latestVerified, changefreq: 'monthly', priority: '0.8' },
@@ -1884,10 +1906,10 @@ function generateSitemap(domiciles) {
     ];
 
     const allEntries = [
-        ...staticEntries.slice(0, 2),
+        ...staticEntries.slice(0, 3),
         ...canadianDomicileEntries,
         ...compareEntries,
-        ...staticEntries.slice(2),
+        ...staticEntries.slice(3),
         ...otherDomicileEntries,
         ...legalEntries
     ];
@@ -1969,8 +1991,12 @@ const SHARED_HELPERS = {
     buildFooter,
     socialMetaTags,
     escapeTemplateValue,
+    escapeAttr,
     jurisdictionBadgeColor,
     getSlug,
+    getScreenerRegion,
+    extractScreenerPureCapital,
+    SCREENER_REGIONS,
     DOMAIN
 };
 
@@ -1997,6 +2023,9 @@ if (require.main === module) {
     // Generate comparison pages
     const generatedComparisons = generateComparisons(domiciles, SHARED_HELPERS);
 
+    // Generate 2026 Audit Report
+    generateAuditReport(domiciles, SHARED_HELPERS);
+
     // Generate directory page
     const directoryPath = path.join(ROOT, 'domiciles.html');
     const directoryHtml = generateDirectoryPage(domiciles);
@@ -2007,7 +2036,7 @@ if (require.main === module) {
     generateSitemap(domiciles);
     updateDynamicCountsAcrossSite(domiciles.length);
 
-    console.log(`\nDone! Generated ${domiciles.length} domicile pages, ${generatedComparisons.length} comparison pages, 1 directory page, and sitemap.xml.`);
+    console.log(`\nDone! Generated ${domiciles.length} domicile pages, ${generatedComparisons.length} comparison pages, 1 audit report, 1 directory page, and sitemap.xml.`);
 }
 
 module.exports = SHARED_HELPERS;
