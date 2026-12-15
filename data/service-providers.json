@@ -128,6 +128,30 @@
     "last_verified": "2026-12-15"
   },
   {
+    "slug": "beeghly-ricoy-law-group",
+    "firm_name": "Beeghly Ricoy Law Group, LLC",
+    "category": "Legal & Tax Counsel",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Oregon"
+    ],
+    "headquarters": null,
+    "website": "https://www.beeghlyricoy.com",
+    "captive_practice_url": "https://www.beeghlyricoy.com/co-counsel-legal-services",
+    "contact_email": "info@beeghlyricoy.com",
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Beeghly Ricoy Law Group is a Pacific Northwest insurance regulatory and healthcare law firm with offices in Portland, Oregon and Seattle, Washington. Its co-counsel page lists assisting with the analysis, formation, and maintenance of captive insurance companies, alongside insurance company licensure and regulatory filings.",
+    "source_urls": [
+      "https://www.beeghlyricoy.com/",
+      "https://www.beeghlyricoy.com/insurance-healthcare-legal-services",
+      "https://www.beeghlyricoy.com/co-counsel-legal-services",
+      "https://www.beeghlyricoy.com/contact"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
     "slug": "bennett-jones",
     "firm_name": "Bennett Jones LLP",
     "category": "Legal & Tax Counsel",

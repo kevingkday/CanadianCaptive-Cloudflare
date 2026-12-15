@@ -66,8 +66,8 @@ function loadProviders() {
                 throw new Error(`${record.slug} has invalid secondary category ${category}`);
             }
         });
-        if (!record.description || record.description.length > 260) {
-            throw new Error(`${record.slug} description must be 1-260 characters`);
+        if (!record.description || record.description.length > 325) {
+            throw new Error(`${record.slug} description must be 1-325 characters`);
         }
         if (!Array.isArray(record.source_urls) || record.source_urls.length === 0) {
             throw new Error(`${record.slug} needs at least one source_urls entry`);

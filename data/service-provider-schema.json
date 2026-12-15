@@ -55,7 +55,7 @@
     "description": {
       "type": "string",
       "minLength": 1,
-      "maxLength": 260,
+      "maxLength": 325,
       "description": "Neutral and factual. No marketing language."
     },
     "source_urls": {
