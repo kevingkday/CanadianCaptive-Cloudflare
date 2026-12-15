@@ -13,6 +13,12 @@
 
 const fs = require('fs');
 const path = require('path');
+const {
+    COMPARISONS,
+    generateComparisons,
+    getComparisonsForDomicile,
+    getLatestVerifiedDate
+} = require('./generate-comparisons');
 
 const ROOT = path.join(__dirname, '..');
 const DATA_FILE = path.join(ROOT, 'data', 'domiciles.json');
@@ -77,6 +83,171 @@ function socialMetaTags({ title, description, url, type }) {
     <meta name="twitter:title" content="${title}" />
     <meta name="twitter:description" content="${description}" />
     <meta name="twitter:image" content="${OG_IMAGE}" />`;
+}
+
+function escapeAttr(value) {
+    return escapeTemplateValue(value).replace(/"/g, '&quot;');
+}
+
+function buildDomicileTitle(domicile) {
+    const year = domicile.last_verified ? domicile.last_verified.slice(0, 4) : '2026';
+    const name = domicile.name;
+    const candidates = [
+        `${name} Captive Domicile (${year}): Capital, Fees & Licensing | CanadianCaptive.com`,
+        `${name} Captive Domicile (${year}): Capital & Fees | CanadianCaptive.com`,
+        `${name} Captive Domicile (${year}) | CanadianCaptive.com`,
+        `${name} Captive (${year}) | CanadianCaptive.com`
+    ];
+    for (const candidate of candidates) {
+        if (candidate.length <= 72) return candidate;
+    }
+    return candidates[candidates.length - 1];
+}
+
+function buildDomicileDescription(domicile) {
+    const year = domicile.last_verified ? domicile.last_verified.slice(0, 4) : '2026';
+    const parts = [`${domicile.name} captive insurance domicile (${year}): ${domicile.jurisdiction}.`];
+
+    if (domicile.stats && domicile.stats.total_captives !== null && domicile.stats.total_captives !== undefined) {
+        const yr = domicile.stats.reporting_year ? ` (${domicile.stats.reporting_year})` : '';
+        parts.push(`${Number(domicile.stats.total_captives).toLocaleString('en-US')} active captives${yr}.`);
+    }
+
+    if (domicile.licensing_speed && domicile.licensing_speed.length <= 45) {
+        parts.push(`Licensing: ${domicile.licensing_speed}.`);
+    }
+
+    if (domicile.last_verified) {
+        parts.push(`Regulator-verified ${domicile.last_verified}.`);
+    }
+
+    const base = parts.join(' ');
+    if (base.length >= 115 && base.length <= 165) {
+        return base;
+    }
+
+    // Supplement with summary excerpt if short, or trim cleanly to ~160 chars
+    const combined = base.length < 115
+        ? `${base} ${domicile.summary}`
+        : base;
+    if (combined.length <= 160) return combined;
+    return `${combined.slice(0, 157).replace(/\s+\S*$/, '')}...`;
+}
+
+function buildDomicileJsonLd(domicile, slug, pageTitle, pageDescription, pageUrl) {
+    const webPage = {
+        '@type': 'WebPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: pageTitle,
+        description: pageDescription,
+        inLanguage: 'en',
+        isPartOf: {
+            '@type': 'WebSite',
+            '@id': `${DOMAIN}/#website`,
+            name: 'CanadianCaptive.com',
+            url: `${DOMAIN}/`
+        },
+        publisher: {
+            '@type': 'Organization',
+            name: 'CanadianCaptive.com',
+            url: `${DOMAIN}/`
+        },
+        mainEntity: {
+            '@id': `${pageUrl}#dataset`
+        },
+        breadcrumb: {
+            '@id': `${pageUrl}#breadcrumb`
+        }
+    };
+
+    if (domicile.last_verified) {
+        webPage.dateModified = domicile.last_verified;
+    }
+
+    const variablesMeasured = ['Minimum Capital Requirements', 'Tax Environment', 'Captive Insurance Legislation'];
+    if (domicile.stats && domicile.stats.total_captives !== null && domicile.stats.total_captives !== undefined) {
+        variablesMeasured.push('Active Captive Insurers Count');
+    }
+    if (domicile.fees && (domicile.fees.licensing_incorporation || domicile.fees.annual_fees)) {
+        variablesMeasured.push('Licensing and Annual Regulatory Fees');
+    }
+    if (domicile.licensing_speed) {
+        variablesMeasured.push('Typical Licensing Timeline');
+    }
+
+    const dataset = {
+        '@type': 'Dataset',
+        '@id': `${pageUrl}#dataset`,
+        name: `${domicile.name} Captive Insurance Domicile Regulatory Profile`,
+        description: domicile.summary,
+        url: pageUrl,
+        identifier: slug,
+        inLanguage: 'en',
+        spatialCoverage: {
+            '@type': 'Place',
+            name: domicile.name
+        },
+        creator: {
+            '@type': 'Organization',
+            name: 'CanadianCaptive.com',
+            url: `${DOMAIN}/`
+        },
+        variableMeasured: variablesMeasured
+    };
+
+    if (domicile.last_verified) {
+        dataset.dateModified = domicile.last_verified;
+    }
+    if (Array.isArray(domicile.source_urls) && domicile.source_urls.length > 0) {
+        dataset.citation = domicile.source_urls;
+    }
+
+    const graph = [webPage, dataset];
+
+    if (domicile.regulator && domicile.regulator.name) {
+        const serviceOperator = {
+            '@type': 'GovernmentOrganization',
+            name: domicile.regulator.name
+        };
+        if (domicile.regulator.website) {
+            serviceOperator.url = domicile.regulator.website;
+        }
+        const govService = {
+            '@type': 'GovernmentService',
+            '@id': `${pageUrl}#regulator-service`,
+            name: `${domicile.name} Captive Insurance Licensing & Supervision`,
+            serviceType: 'Captive Insurance Regulation',
+            areaServed: {
+                '@type': 'AdministrativeArea',
+                name: domicile.name
+            },
+            serviceOperator
+        };
+        if (domicile.regulator.website) {
+            govService.url = domicile.regulator.website;
+        }
+        webPage.about = { '@id': `${pageUrl}#regulator-service` };
+        graph.push(govService);
+    }
+
+    const breadcrumb = {
+        '@type': 'BreadcrumbList',
+        '@id': `${pageUrl}#breadcrumb`,
+        itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+            { '@type': 'ListItem', position: 2, name: 'Domiciles', item: `${DOMAIN}/domiciles.html` },
+            { '@type': 'ListItem', position: 3, name: domicile.name, item: pageUrl }
+        ]
+    };
+    graph.push(breadcrumb);
+
+    const json = JSON.stringify({
+        '@context': 'https://schema.org',
+        '@graph': graph
+    }, null, 2).replace(/</g, '\\u003c');
+
+    return `    <script type="application/ld+json">\n${json}\n    </script>`;
 }
 
 function formatSourceLabel(url) {
@@ -659,9 +830,38 @@ function generateDomicilePage(domicile, allDomiciles) {
 
     const hasSourceUrls = Array.isArray(domicile.source_urls) && domicile.source_urls.length > 0;
 
-    const pageTitle = `${escapeTemplateValue(domicile.name)} Domicile | CanadianCaptive.com`;
-    const pageDescription = `${escapeTemplateValue(domicile.summary.substring(0, 160).replace(/"/g, '&quot;'))}...`;
+    const rawTitle = buildDomicileTitle(domicile);
+    const rawDescription = buildDomicileDescription(domicile);
+    const pageTitle = escapeAttr(rawTitle);
+    const pageDescription = escapeAttr(rawDescription);
     const pageUrl = `${DOMAIN}/domiciles/${slug}.html`;
+    const jsonLd = buildDomicileJsonLd(domicile, slug, rawTitle, rawDescription, pageUrl);
+    const relatedComparisons = getComparisonsForDomicile(slug);
+    const relatedComparisonsSection = relatedComparisons.length > 0 ? `
+        <!-- Head-to-Head Comparisons -->
+        <section class="py-12 bg-surface border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+                    <div>
+                        <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">Side-by-Side Analysis</span>
+                        <h2 class="text-2xl font-headline font-bold text-on-surface">Compare ${escapeTemplateValue(domicile.name)} Head-to-Head</h2>
+                    </div>
+                    <a href="${pathPrefix}domiciles.html#popular-comparisons" class="text-sm font-semibold text-primary hover:underline inline-flex items-center gap-1">
+                        All Domicile Comparisons <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    ${relatedComparisons.map(c => `<a href="${pathPrefix}compare/${c.slug}.html" class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-center justify-between gap-4 group">
+                        <div>
+                            <div class="text-xs font-label uppercase tracking-wider text-primary font-semibold mb-1">Head-to-Head Comparison</div>
+                            <div class="font-bold text-on-surface group-hover:text-primary transition-colors">${escapeTemplateValue(c.shortTitle)}</div>
+                            <p class="text-xs text-secondary mt-1 line-clamp-2">${escapeTemplateValue(c.subtitle)}</p>
+                        </div>
+                        <span class="material-symbols-outlined text-secondary group-hover:text-primary group-hover:translate-x-1 transition-all shrink-0">arrow_forward</span>
+                    </a>`).join('\n                    ')}
+                </div>
+            </div>
+        </section>` : '';
 
     return `<!DOCTYPE html>
 <html class="light" lang="en">
@@ -682,6 +882,7 @@ ${buildFaviconLinks(pathPrefix)}
 ${socialMetaTags({ title: pageTitle, description: pageDescription, url: pageUrl, type: 'article' })}
     <title>${pageTitle}</title>
     <meta name="description" content="${pageDescription}" />
+${jsonLd}
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
@@ -715,7 +916,7 @@ ${buildNav(pathPrefix, 'domiciles', totalCount)}
                             </span>
                             ${domicile.last_verified ? `<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold uppercase tracking-wider border bg-emerald-50 text-emerald-700 border-emerald-200">
                                 <span class="material-symbols-outlined text-sm">verified</span>
-                                Last Verified: ${escapeTemplateValue(domicile.last_verified)}
+                                Regulator / Statute Verified: ${escapeTemplateValue(domicile.last_verified)}
                             </span>` : ''}
                         </div>
                         <h1 class="text-5xl md:text-6xl font-headline font-extrabold tracking-tight text-on-surface leading-[1.1] mb-8">
@@ -937,6 +1138,7 @@ ${capitalRows}
                 </a>
             </div>
         </section>
+${relatedComparisonsSection}
 
         <!-- Prev/Next Navigation -->
         <section class="py-12 bg-surface border-t border-outline-variant/10">
@@ -1075,6 +1277,16 @@ ${cardsHTML}
     const pageDescription = `Explore ${totalCount} captive insurance domiciles worldwide. Compare jurisdictions, capital requirements, and tax environments to find the right home for your captive.`;
     const pageUrl = `${DOMAIN}/domiciles.html`;
 
+    const comparisonCardsHTML = COMPARISONS.map(c => `
+                    <a href="compare/${c.slug}.html"
+                        class="bg-surface-container-lowest px-5 py-4 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-center justify-between gap-3 group">
+                        <div class="min-w-0">
+                            <div class="text-[0.65rem] font-label uppercase tracking-widest text-primary font-semibold mb-0.5">Head-to-Head</div>
+                            <div class="font-bold text-sm text-on-surface group-hover:text-primary transition-colors truncate">${escapeTemplateValue(c.shortTitle)}</div>
+                        </div>
+                        <span class="material-symbols-outlined text-sm text-secondary group-hover:text-primary group-hover:translate-x-0.5 transition-all shrink-0">arrow_forward</span>
+                    </a>`).join('');
+
     return `<!DOCTYPE html>
 <html class="scroll-smooth light" lang="en">
 <head>
@@ -1124,6 +1336,21 @@ ${buildNav('', 'domiciles', totalCount)}
                 </p>
                 <div class="flex flex-wrap gap-3">
                     ${jumpPills}
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Domicile Comparisons -->
+        <section id="popular-comparisons" class="py-12 bg-surface border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+                    <div>
+                        <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">Side-by-Side Guides</span>
+                        <h2 class="text-2xl font-headline font-bold text-on-surface">Popular Domicile Comparisons</h2>
+                    </div>
+                    <p class="text-xs text-secondary">Built directly from regulator-verified domicile records</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">${comparisonCardsHTML}
                 </div>
             </div>
         </section>
@@ -1194,6 +1421,19 @@ function generateSitemap(domiciles) {
         else otherDomicileEntries.push(entry);
     });
 
+    const bySlug = new Map(domiciles.map(d => [getSlug(d), d]));
+    const compareEntries = COMPARISONS.map(pair => {
+        const left = bySlug.get(pair.leftSlug);
+        const right = bySlug.get(pair.rightSlug);
+        const lastmod = (left && right && getLatestVerifiedDate(left, right)) || latestVerified;
+        return {
+            loc: `${DOMAIN}/compare/${pair.slug}.html`,
+            lastmod,
+            changefreq: 'monthly',
+            priority: '0.85'
+        };
+    });
+
     const legalEntries = [
         { loc: `${DOMAIN}/privacy-policy.html`, lastmod: defaultDomicileDate, changefreq: 'monthly', priority: '0.3' },
         { loc: `${DOMAIN}/terms-of-service.html`, lastmod: defaultDomicileDate, changefreq: 'monthly', priority: '0.3' },
@@ -1202,6 +1442,7 @@ function generateSitemap(domiciles) {
     const allEntries = [
         ...staticEntries.slice(0, 2),
         ...canadianDomicileEntries,
+        ...compareEntries,
         ...staticEntries.slice(2),
         ...otherDomicileEntries,
         ...legalEntries
@@ -1277,33 +1518,52 @@ function updateDynamicCountsAcrossSite(totalCount) {
 
 // ── Main Execution ───────────────────────────────────────────────────────────
 
-console.log('Reading domicile data...');
-const domiciles = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
-console.log(`Found ${domiciles.length} domiciles.`);
+const SHARED_HELPERS = {
+    TAILWIND_CONFIG,
+    buildFaviconLinks,
+    buildNav,
+    buildFooter,
+    socialMetaTags,
+    escapeTemplateValue,
+    jurisdictionBadgeColor,
+    getSlug,
+    DOMAIN
+};
 
-// Ensure output directory
-if (!fs.existsSync(DOMICILES_DIR)) {
-    fs.mkdirSync(DOMICILES_DIR, { recursive: true });
+if (require.main === module) {
+    console.log('Reading domicile data...');
+    const domiciles = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
+    console.log(`Found ${domiciles.length} domiciles.`);
+
+    // Ensure output directory
+    if (!fs.existsSync(DOMICILES_DIR)) {
+        fs.mkdirSync(DOMICILES_DIR, { recursive: true });
+    }
+
+    // Generate individual pages
+    domiciles.forEach((domicile) => {
+        const slug = getSlug(domicile);
+        const filename = `${slug}.html`;
+        const filepath = path.join(DOMICILES_DIR, filename);
+        const html = generateDomicilePage(domicile, domiciles);
+        fs.writeFileSync(filepath, html, 'utf-8');
+        console.log(`  ✓ ${filename}`);
+    });
+
+    // Generate comparison pages
+    const generatedComparisons = generateComparisons(domiciles, SHARED_HELPERS);
+
+    // Generate directory page
+    const directoryPath = path.join(ROOT, 'domiciles.html');
+    const directoryHtml = generateDirectoryPage(domiciles);
+    fs.writeFileSync(directoryPath, directoryHtml, 'utf-8');
+    console.log(`  ✓ domiciles.html (directory)`);
+
+    // Generate sitemap.xml and sync dynamic counts across static pages
+    generateSitemap(domiciles);
+    updateDynamicCountsAcrossSite(domiciles.length);
+
+    console.log(`\nDone! Generated ${domiciles.length} domicile pages, ${generatedComparisons.length} comparison pages, 1 directory page, and sitemap.xml.`);
 }
 
-// Generate individual pages
-domiciles.forEach((domicile) => {
-    const slug = getSlug(domicile);
-    const filename = `${slug}.html`;
-    const filepath = path.join(DOMICILES_DIR, filename);
-    const html = generateDomicilePage(domicile, domiciles);
-    fs.writeFileSync(filepath, html, 'utf-8');
-    console.log(`  ✓ ${filename}`);
-});
-
-// Generate directory page
-const directoryPath = path.join(ROOT, 'domiciles.html');
-const directoryHtml = generateDirectoryPage(domiciles);
-fs.writeFileSync(directoryPath, directoryHtml, 'utf-8');
-console.log(`  ✓ domiciles.html (directory)`);
-
-// Generate sitemap.xml and sync dynamic counts across static pages
-generateSitemap(domiciles);
-updateDynamicCountsAcrossSite(domiciles.length);
-
-console.log(`\nDone! Generated ${domiciles.length} domicile pages, 1 directory page, and sitemap.xml.`);
+module.exports = SHARED_HELPERS;

@@ -44,6 +44,7 @@ function getPriority(page) {
     if (page.match(/^(feasibility|formation|captive-management)/)) return '0.8';
     if (page.startsWith('domiciles/') && page.includes('british-columbia')) return '0.85';
     if (page.startsWith('domiciles/') && page.includes('alberta')) return '0.85';
+    if (page.startsWith('compare/')) return '0.85';
     if (page.startsWith('domiciles/')) return '0.7';
     if (page.match(/^(privacy|terms)/)) return '0.3';
     return '0.5';
