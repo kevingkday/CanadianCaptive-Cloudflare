@@ -29,7 +29,7 @@ function checkHtmlLinks(filePath) {
     while ((m = hrefRegex.exec(html)) !== null) {
         const href = m[1];
         if (href.startsWith('http://') || href.startsWith('https://') || href.startsWith('mailto:') || href.startsWith('#')) continue;
-        const [relPath] = href.split('#');
+        const [relPath] = href.split(/[?#]/);
         if (!relPath) continue;
         const resolved = path.resolve(dir, relPath);
         if (!fs.existsSync(resolved)) {
@@ -78,6 +78,10 @@ for (const d of domiciles) {
     }
     if (d.last_verified && !html.includes(`Regulator / Statute Verified: ${d.last_verified}`)) {
         errors.push(`Missing Regulator / Statute Verified badge: ${d.slug}`);
+    }
+    const expectedSpHref = `../service-providers.html?domicile=${encodeURIComponent(d.name)}#submit-provider`;
+    if (!html.includes(`href="${expectedSpHref}"`)) {
+        errors.push(`Missing service provider CTA link in ${d.slug}: expected ${expectedSpHref}`);
     }
     const graph = checkJsonLd(fp, d.last_verified);
     if (graph && !graph.some(n => n['@type'] === 'Dataset')) {
@@ -167,20 +171,108 @@ if (!screenerScript) {
 }
 
 if (!dirHtml.includes('Popular Domicile Comparisons')) errors.push('Missing Popular Domicile Comparisons on domiciles.html');
+if (!dirHtml.includes('href="2026-global-captive-domicile-audit.html"')) errors.push('Missing 2026 Audit Report banner link on domiciles.html');
 for (const f of compareFiles) {
     if (!dirHtml.includes(`compare/${f}`)) errors.push(`domiciles.html missing link to compare/${f}`);
 }
 checkHtmlLinks(dirPath);
 
-// 4. Verify sitemap.xml
+// 4. Verify 2026 Audit Report page
+const auditFile = '2026-global-captive-domicile-audit.html';
+const auditPath = path.join(ROOT, auditFile);
+if (!fs.existsSync(auditPath)) {
+    errors.push(`Missing audit report page: ${auditFile}`);
+} else {
+    const auditHtml = fs.readFileSync(auditPath, 'utf8');
+    if (!auditHtml.includes(`rel="canonical" href="https://canadiancaptive.com/${auditFile}"`)) {
+        errors.push(`Missing canonical URL in ${auditFile}`);
+    }
+    if (!auditHtml.includes('property="og:title"') || !auditHtml.includes('name="twitter:card"')) {
+        errors.push(`Missing OG/X tags in ${auditFile}`);
+    }
+    const auditSections = [
+        'Regional Breakdown',
+        'Top 10 Largest Captive Domiciles',
+        'Lowest Verified Minimum Pure-Captive Capital',
+        'Fastest Verified Licensing Timelines',
+        'Key Findings for Canadian Parents',
+        'Methodology &amp; Primary-Source Verification'
+    ];
+    for (const s of auditSections) {
+        if (!auditHtml.includes(s)) errors.push(`Missing section "${s}" in ${auditFile}`);
+    }
+    const m = auditHtml.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    if (!m) {
+        errors.push(`Missing JSON-LD in ${auditFile}`);
+    } else {
+        try {
+            const parsed = JSON.parse(m[1]);
+            const graph = parsed['@graph'] || [parsed];
+            const article = graph.find(n => n['@type'] === 'Article');
+            const dataset = graph.find(n => n['@type'] === 'Dataset');
+            const breadcrumb = graph.find(n => n['@type'] === 'BreadcrumbList');
+            if (!article || !article.datePublished || !article.dateModified) {
+                errors.push(`Missing Article JSON-LD or dates in ${auditFile}`);
+            }
+            if (!dataset) errors.push(`Missing Dataset JSON-LD in ${auditFile}`);
+            if (!breadcrumb) errors.push(`Missing BreadcrumbList JSON-LD in ${auditFile}`);
+        } catch (e) {
+            errors.push(`Invalid JSON-LD in ${auditFile}: ${e.message}`);
+        }
+    }
+    checkHtmlLinks(auditPath);
+}
+
+// 5. Verify service-providers.html submission & verification flow
+const spPath = path.join(ROOT, 'service-providers.html');
+if (!fs.existsSync(spPath)) {
+    errors.push('Missing service-providers.html');
+} else {
+    const spHtml = fs.readFileSync(spPath, 'utf8');
+    const spRequiredTokens = [
+        'id="submit-provider"',
+        'id="provider-submission-form"',
+        'id="sp-firm-name"',
+        'id="sp-category"',
+        'id="sp-contact-name"',
+        'id="sp-email"',
+        'id="sp-website"',
+        'id="sp-domiciles"',
+        'id="sp-license"',
+        'id="sp-description"',
+        'id="sp-sponsorship"',
+        'https://formsubmit.co/ajax/hello@canadiancaptive.com',
+        'Service Provider Verification'
+    ];
+    for (const token of spRequiredTokens) {
+        if (!spHtml.includes(token)) errors.push(`service-providers.html missing ${token}`);
+    }
+    const spScripts = [...spHtml.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+    const spFormScript = spScripts.find(m => m[1].includes('provider-submission-form'));
+    if (!spFormScript) {
+        errors.push('service-providers.html missing inline submission script');
+    } else {
+        try {
+            new Function(spFormScript[1]);
+        } catch (e) {
+            errors.push(`Syntax error in service-providers.html inline script: ${e.message}`);
+        }
+    }
+    checkHtmlLinks(spPath);
+}
+
+// 6. Verify sitemap.xml
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+if (!sitemap.includes(`https://canadiancaptive.com/${auditFile}`)) {
+    errors.push(`sitemap.xml missing ${auditFile}`);
+}
 for (const f of compareFiles) {
     if (!sitemap.includes(`https://canadiancaptive.com/compare/${f}`)) {
         errors.push(`sitemap.xml missing compare/${f}`);
     }
 }
 
-console.log(`Checked ${domiciles.length} domicile pages, ${compareFiles.length} comparison pages, domiciles.html (${rowMatches.length} static screener rows), and sitemap.xml.`);
+console.log(`Checked ${domiciles.length} domicile pages, ${compareFiles.length} comparison pages, 1 audit report, domiciles.html (${rowMatches.length} static screener rows), and sitemap.xml.`);
 console.log(`Verification errors: ${errors.length}`);
 if (errors.length > 0) {
     console.error(errors.join('\n'));
