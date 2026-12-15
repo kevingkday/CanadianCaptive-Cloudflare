@@ -1188,93 +1188,224 @@ ${buildFooter(pathPrefix)}
 </html>`;
 }
 
-// ── Directory Page Template ──────────────────────────────────────────────────
+// ── Directory Page Helpers & Template ────────────────────────────────────────
+
+const SCREENER_REGIONS = [
+    { id: 'all', label: 'All' },
+    { id: 'canada', label: 'Canada' },
+    { id: 'us', label: 'US' },
+    { id: 'offshore-caribbean', label: 'Offshore / Caribbean' },
+    { id: 'europe-uk', label: 'Europe & UK' },
+    { id: 'middle-east-asia', label: 'Middle East & Asia' },
+];
+
+const EUROPE_UK_SLUGS = new Set([
+    'france', 'germany', 'gibraltar', 'guernsey', 'ireland', 'isle-of-man',
+    'jersey', 'liechtenstein', 'luxembourg', 'malta', 'netherlands', 'switzerland'
+]);
+
+const MIDDLE_EAST_ASIA_SLUGS = new Set([
+    'abu-dhabi', 'bahrain', 'china', 'dubai', 'hong-kong', 'kazakhstan',
+    'labuan', 'mauritius', 'new-zealand', 'singapore'
+]);
+
+function getScreenerRegion(domicile) {
+    const slug = getSlug(domicile);
+    const j = (domicile.jurisdiction || '').toLowerCase();
+    if (j.includes('canada')) return { id: 'canada', label: 'Canada' };
+    if (j.includes('usa') || j.includes('us territory')) return { id: 'us', label: 'US' };
+    if (EUROPE_UK_SLUGS.has(slug) || j.includes('eu') || j.includes('eea')) {
+        return { id: 'europe-uk', label: 'Europe & UK' };
+    }
+    if (MIDDLE_EAST_ASIA_SLUGS.has(slug) || j.includes('uae') || j.includes('china') || j.includes('malaysia') || j.includes('aifc')) {
+        return { id: 'middle-east-asia', label: 'Middle East & Asia' };
+    }
+    return { id: 'offshore-caribbean', label: 'Offshore / Caribbean' };
+}
+
+function extractScreenerPureCapital(domicile) {
+    const mc = domicile.min_capital;
+    if (!mc || typeof mc !== 'object') {
+        return { display: null, full: null, sortValue: null };
+    }
+    const keys = Object.keys(mc);
+    if (keys.length === 0) {
+        return { display: null, full: null, sortValue: null };
+    }
+    const preferredKey = keys.find(k =>
+        /\bpure\b|class 1\b|class b\(i\)|category 5.*general|category c1|subclass 1.*pure|single-parent|restricted external/i.test(k)
+    ) || keys.find(k =>
+        !/sponsored|cell|association|group|rrg|risk retention|spfi|arc|reinsurance|long-term/i.test(k)
+    ) || keys[0];
+
+    const raw = String(mc[preferredKey] || '').trim();
+    if (!raw) {
+        return { display: null, full: null, sortValue: null };
+    }
+
+    const currencyRegex = /(?:US\$|USD\s*\$?|CAD\s*\$?|BDS\s*\$?|CI\$|Afl\.\s*|BD\s*|EUR\s*|€|£|CHF\s*|HK\$|S\$|SGD\s*|NZ\$|MYR\s*|RM\s*|RMB\s*|CNY\s*|AED\s*|MUR\s*|BHD\s*|B\/\.|\$)\s*\d[\d,]*(?:\.\d+)?(?:\s*(?:million|M|thousand|K))?/i;
+    const altRegex = /(\d[\d,]*(?:\.\d+)?)\s*(million|thousand)?\s*(rupees|balboas|euros|pounds|dollars)/i;
+
+    let display = null;
+    let sortValue = null;
+
+    const m = raw.match(currencyRegex);
+    if (m) {
+        display = m[0].replace(/\s+/g, ' ').trim();
+        const numMatch = display.match(/(\d[\d,]*(?:\.\d+)?)/);
+        if (numMatch) {
+            let val = parseFloat(numMatch[1].replace(/,/g, ''));
+            if (/million|\bM\b/i.test(display)) val *= 1000000;
+            else if (/thousand|\bK\b/i.test(display)) val *= 1000;
+            sortValue = val;
+        }
+    } else {
+        const am = raw.match(altRegex);
+        if (am) {
+            display = am[0].replace(/\s+/g, ' ').trim();
+            let val = parseFloat(am[1].replace(/,/g, ''));
+            if (am[2] && /million/i.test(am[2])) val *= 1000000;
+            else if (am[2] && /thousand/i.test(am[2])) val *= 1000;
+            sortValue = val;
+        }
+    }
+
+    if (!display) {
+        display = raw.length > 52 ? `${raw.slice(0, 49).replace(/\s+\S*$/, '')}...` : raw;
+    }
+
+    return { display, full: `${preferredKey}: ${raw}`, sortValue };
+}
+
+function formatScreenerTimeline(domicile) {
+    const raw = domicile.licensing_speed;
+    if (!raw || String(raw).trim() === '') {
+        return { display: null, full: null };
+    }
+    const text = String(raw).trim();
+    if (text.length <= 54) {
+        return { display: text, full: text };
+    }
+    const firstSentence = text.split(/\.\s+/)[0];
+    if (firstSentence.length <= 58) {
+        return { display: firstSentence, full: text };
+    }
+    return {
+        display: `${text.slice(0, 51).replace(/\s+\S*$/, '')}...`,
+        full: text
+    };
+}
 
 function generateDirectoryPage(domiciles) {
     const totalCount = domiciles.length;
     const verifiedCount = domiciles.filter(d => Boolean(d.last_verified)).length;
 
-    // Group by category
-    const groups = {};
+    // Count domiciles per screener region
+    const regionCounts = { all: totalCount };
+    SCREENER_REGIONS.forEach(r => {
+        if (r.id !== 'all') regionCounts[r.id] = 0;
+    });
     domiciles.forEach(d => {
-        const cat = jurisdictionCategory(d.jurisdiction);
-        if (!groups[cat]) groups[cat] = [];
-        groups[cat].push(d);
+        const reg = getScreenerRegion(d);
+        regionCounts[reg.id] = (regionCounts[reg.id] || 0) + 1;
     });
 
-    // Order: Canadian first, then USA, US Territories, European, Offshore, Other
-    const categoryOrder = ['Canadian', 'United States', 'US Territories', 'European', 'Offshore / International', 'Other Onshore'];
-    const categoryIcons = {
-        'Canadian': 'flag',
-        'United States': 'account_balance',
-        'US Territories': 'map',
-        'European': 'euro',
-        'Offshore / International': 'public',
-        'Other Onshore': 'location_on',
-    };
+    // Default initial render order: Active Captives (High to Low), nulls last, alphabetical tie-break
+    const sortedDomiciles = [...domiciles].sort((a, b) => {
+        const ac = a.stats?.total_captives;
+        const bc = b.stats?.total_captives;
+        const aHas = ac !== null && ac !== undefined;
+        const bHas = bc !== null && bc !== undefined;
+        if (aHas && bHas && ac !== bc) return bc - ac;
+        if (aHas !== bHas) return aHas ? -1 : 1;
+        return a.name.localeCompare(b.name);
+    });
 
-    let sectionsHTML = '';
-    for (const cat of categoryOrder) {
-        const items = groups[cat];
-        if (!items || items.length === 0) continue;
-        const icon = categoryIcons[cat] || 'public';
-        const cardsHTML = items.map(d => {
-            const slug = getSlug(d);
-            const badge = jurisdictionBadgeColor(d.jurisdiction);
-            const firstCapitalKey = Object.keys(d.min_capital)[0];
-            const firstCapitalVal = d.min_capital[firstCapitalKey];
-            const verifiedBadge = d.last_verified
-                ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[0.65rem] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
-                                <span class="material-symbols-outlined text-[12px]">verified</span> Verified ${escapeTemplateValue(d.last_verified)}
-                            </span>`
-                : '';
+    const rowsHTML = sortedDomiciles.map(d => {
+        const slug = getSlug(d);
+        const badge = jurisdictionBadgeColor(d.jurisdiction);
+        const region = getScreenerRegion(d);
+        const captives = d.stats?.total_captives;
+        const hasCaptives = captives !== null && captives !== undefined;
+        const reportingYear = d.stats?.reporting_year;
+        const pureCap = extractScreenerPureCapital(d);
+        const timeline = formatScreenerTimeline(d);
+        const regulatorName = d.regulator?.name || '';
+        const searchBlob = [d.name, d.jurisdiction, region.label, regulatorName].filter(Boolean).join(' ').toLowerCase();
 
-            return `
-                    <a href="domiciles/${slug}.html"
-                        class="bg-surface-container-lowest p-8 rounded-xl hover:shadow-md transition-all group border border-outline-variant/10 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-center justify-between mb-4">
-                                <h3 class="text-lg font-bold text-on-surface group-hover:text-primary transition-colors">${escapeTemplateValue(d.name)}</h3>
-                                <span class="material-symbols-outlined text-secondary group-hover:text-primary group-hover:translate-x-1 transition-all text-sm">arrow_forward</span>
+        const captivesCell = hasCaptives
+            ? `<div class="font-bold text-on-surface text-sm">${Number(captives).toLocaleString('en-US')}</div>` +
+              (reportingYear ? `<div class="text-[0.7rem] text-secondary">${escapeTemplateValue(reportingYear)} data</div>` : '')
+            : `<span class="text-slate-400 italic text-xs">Not published</span>`;
+
+        const capitalCell = pureCap.display
+            ? `<div class="font-semibold text-on-surface text-sm" title="${escapeAttr(pureCap.full)}">${escapeTemplateValue(pureCap.display)}</div>`
+            : `<span class="text-slate-400 italic text-xs">Not published</span>`;
+
+        const timelineCell = timeline.display
+            ? `<div class="text-secondary text-xs leading-snug" title="${escapeAttr(timeline.full)}">${escapeTemplateValue(timeline.display)}</div>`
+            : `<span class="text-slate-400 italic text-xs">Not published</span>`;
+
+        const verifiedCell = d.last_verified
+            ? `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[0.7rem] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 whitespace-nowrap">
+                                    <span class="material-symbols-outlined text-[13px]">verified</span> ${escapeTemplateValue(d.last_verified)}
+                                </span>`
+            : `<span class="text-slate-400 italic text-xs">&mdash;</span>`;
+
+        return `
+                        <div class="screener-row grid grid-cols-1 lg:grid-cols-12 gap-3 lg:gap-4 px-5 py-5 lg:px-6 lg:py-4 items-start lg:items-center hover:bg-surface-container-low/60 transition-colors"
+                            data-name="${escapeAttr(d.name)}"
+                            data-slug="${escapeAttr(slug)}"
+                            data-region="${escapeAttr(region.id)}"
+                            data-captives="${hasCaptives ? Number(captives) : ''}"
+                            data-capital="${pureCap.sortValue !== null ? pureCap.sortValue : ''}"
+                            data-verified="${d.last_verified ? escapeAttr(d.last_verified) : ''}"
+                            data-search="${escapeAttr(searchBlob)}">
+                            <div class="lg:col-span-4 min-w-0">
+                                <div class="flex items-start justify-between gap-2">
+                                    <a href="domiciles/${slug}.html" class="font-bold text-base text-on-surface hover:text-primary transition-colors inline-flex items-center gap-1.5 group">
+                                        <span>${escapeTemplateValue(d.name)}</span>
+                                        <span class="material-symbols-outlined text-sm text-secondary group-hover:text-primary group-hover:translate-x-0.5 transition-all">arrow_forward</span>
+                                    </a>
+                                </div>
+                                <div class="flex flex-wrap items-center gap-2 mt-1.5">
+                                    <span class="inline-block px-2 py-0.5 rounded text-[0.65rem] font-semibold uppercase tracking-wider border ${badge.bg} ${badge.text} ${badge.border}">${escapeTemplateValue(d.jurisdiction)}</span>
+                                    ${regulatorName ? `<span class="text-xs text-secondary truncate max-w-[260px]" title="${escapeAttr(regulatorName)}">${escapeTemplateValue(regulatorName)}</span>` : ''}
+                                </div>
                             </div>
-                            <div class="flex flex-wrap items-center gap-2 mb-3">
-                                <span class="inline-block px-2 py-0.5 rounded text-[0.65rem] font-semibold uppercase tracking-wider ${badge.bg} ${badge.text} ${badge.border} border">${escapeTemplateValue(d.jurisdiction)}</span>
-                                ${verifiedBadge}
+                            <div class="lg:col-span-2 flex lg:block justify-between items-center pt-2 lg:pt-0 border-t lg:border-t-0 border-outline-variant/10">
+                                <span class="lg:hidden text-[0.7rem] font-label uppercase tracking-wider text-secondary">Active Captives</span>
+                                <div class="text-right lg:text-left">${captivesCell}</div>
                             </div>
-                            <p class="text-secondary text-sm leading-relaxed mb-4 line-clamp-2">${escapeTemplateValue(d.summary.substring(0, 140))}...</p>
-                        </div>
-                        <div class="text-xs text-on-surface-variant pt-3 border-t border-outline-variant/10">
-                            <span class="font-semibold">${escapeTemplateValue(firstCapitalKey)}:</span> ${escapeTemplateValue(firstCapitalVal)}
-                        </div>
-                    </a>`;
-        }).join('\n');
+                            <div class="lg:col-span-2 flex lg:block justify-between items-center">
+                                <span class="lg:hidden text-[0.7rem] font-label uppercase tracking-wider text-secondary">Min. Pure Capital</span>
+                                <div class="text-right lg:text-left max-w-[65%] lg:max-w-none">${capitalCell}</div>
+                            </div>
+                            <div class="lg:col-span-2 flex lg:block justify-between items-start gap-3">
+                                <span class="lg:hidden text-[0.7rem] font-label uppercase tracking-wider text-secondary shrink-0">Licensing Timeline</span>
+                                <div class="text-right lg:text-left">${timelineCell}</div>
+                            </div>
+                            <div class="lg:col-span-2 flex lg:block justify-between items-center lg:text-right">
+                                <span class="lg:hidden text-[0.7rem] font-label uppercase tracking-wider text-secondary">Last Verified</span>
+                                <div>${verifiedCell}</div>
+                            </div>
+                        </div>`;
+    }).join('');
 
-        sectionsHTML += `
-            <div class="mb-16" id="${cat.toLowerCase().replace(/[^a-z]+/g, '-')}">
-                <div class="flex items-center gap-3 mb-8">
-                    <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center">
-                        <span class="material-symbols-outlined text-primary">${icon}</span>
-                    </div>
-                    <h2 class="text-2xl font-headline font-bold text-on-surface">${cat}</h2>
-                    <span class="text-sm text-secondary">(${items.length} domicile${items.length > 1 ? 's' : ''})</span>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-${cardsHTML}
-                </div>
-            </div>`;
-    }
+    const regionPillsHTML = SCREENER_REGIONS.map(r => {
+        const isAll = r.id === 'all';
+        const activeClasses = isAll
+            ? 'bg-primary text-on-primary border-primary shadow-sm'
+            : 'bg-surface text-secondary border-outline-variant/25 hover:border-primary/40 hover:text-primary';
+        return `<button type="button" data-region-pill="${r.id}" aria-pressed="${isAll ? 'true' : 'false'}"
+                                class="region-pill px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold border transition-all inline-flex items-center gap-1.5 ${activeClasses}">
+                                <span>${escapeTemplateValue(r.label)}</span>
+                                <span class="text-[0.7rem] opacity-75">(${regionCounts[r.id] || 0})</span>
+                            </button>`;
+    }).join('\n                            ');
 
-    // Quick-jump pills
-    const jumpPills = categoryOrder
-        .filter(cat => groups[cat] && groups[cat].length > 0)
-        .map(cat => {
-            const id = cat.toLowerCase().replace(/[^a-z]+/g, '-');
-            const count = groups[cat].length;
-            return `<a href="#${id}" class="px-4 py-2 rounded-full text-sm font-medium border border-outline-variant/20 text-secondary hover:text-primary hover:border-primary/30 transition-all">${cat} (${count})</a>`;
-        }).join('\n                    ');
-
-    const pageTitle = `Global Captive Domiciles (${totalCount}) | CanadianCaptive.com`;
-    const pageDescription = `Explore ${totalCount} captive insurance domiciles worldwide. Compare jurisdictions, capital requirements, and tax environments to find the right home for your captive.`;
+    const pageTitle = `Global Captive Domicile Directory & Screener (${totalCount}) | CanadianCaptive.com`;
+    const pageDescription = `Filter and compare ${totalCount} global captive insurance domiciles (${verifiedCount} regulator-verified) by region, active captives, minimum pure capital, and licensing timeline.`;
     const pageUrl = `${DOMAIN}/domiciles.html`;
 
     const comparisonCardsHTML = COMPARISONS.map(c => `
@@ -1321,27 +1452,114 @@ ${buildNav('', 'domiciles', totalCount)}
 
     <main class="pt-24">
         <!-- Hero -->
-        <section class="py-20 md:py-28 bg-surface">
+        <section class="py-16 md:py-20 bg-surface">
             <div class="max-w-7xl mx-auto px-6">
-                <div class="mb-6 flex flex-wrap items-center gap-4">
+                <div class="mb-5 flex flex-wrap items-center gap-4">
                     <div class="h-px w-12 bg-primary"></div>
-                    <span class="text-secondary font-label text-xs tracking-widest uppercase">Global Directory &bull; ${totalCount} Jurisdictions (${verifiedCount} Verified Profiles)</span>
+                    <span class="text-secondary font-label text-xs tracking-widest uppercase">Global Directory &amp; Screener &bull; ${totalCount} Jurisdictions (${verifiedCount} Verified Profiles)</span>
                 </div>
-                <h1 class="text-5xl md:text-6xl font-headline font-extrabold tracking-tight text-on-surface leading-[1.1] mb-6">
+                <h1 class="text-4xl md:text-6xl font-headline font-extrabold tracking-tight text-on-surface leading-[1.1] mb-6">
                     Captive Insurance <span class="text-primary">Domiciles</span>
                 </h1>
-                <div class="horizon-line mb-8"></div>
-                <p class="text-lg md:text-xl text-secondary max-w-3xl leading-relaxed mb-10">
-                    Explore ${totalCount} domiciles worldwide. Each jurisdiction offers unique regulatory frameworks, capital requirements, and tax environments &mdash; our consultants help you find the optimal fit for your organization.
+                <div class="horizon-line mb-6"></div>
+                <p class="text-lg md:text-xl text-secondary max-w-3xl leading-relaxed">
+                    Screen, filter, and compare ${totalCount} captive insurance domiciles worldwide using regulator-verified capital floors, active captive counts, and published licensing timelines.
                 </p>
-                <div class="flex flex-wrap gap-3">
-                    ${jumpPills}
+            </div>
+        </section>
+
+        <!-- Interactive Domicile Screener -->
+        <section id="domicile-screener" class="py-12 md:py-16 bg-surface-container-low border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <!-- Filter Bar -->
+                <div class="bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/15 p-5 md:p-6 mb-6 space-y-5">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                        <!-- Search Box -->
+                        <div class="md:col-span-5 relative">
+                            <label for="screener-search" class="sr-only">Search domiciles by name, country, or regulator</label>
+                            <span class="material-symbols-outlined text-secondary text-xl absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+                            <input id="screener-search" type="search" autocomplete="off"
+                                placeholder="Search by domicile, country, or regulator..."
+                                class="w-full pl-11 pr-9 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm text-on-surface placeholder:text-secondary/70 focus:border-primary focus:ring-1 focus:ring-primary" />
+                            <button id="screener-search-clear" type="button" aria-label="Clear search"
+                                class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-secondary hover:text-primary p-1 rounded-lg">
+                                <span class="material-symbols-outlined text-base">close</span>
+                            </button>
+                        </div>
+
+                        <!-- Sort Dropdown -->
+                        <div class="md:col-span-4 flex items-center gap-2.5">
+                            <label for="screener-sort" class="text-xs font-label uppercase tracking-wider text-secondary shrink-0">Sort</label>
+                            <select id="screener-sort"
+                                class="w-full py-2.5 pl-3.5 pr-9 rounded-xl border border-outline-variant/30 bg-surface text-sm font-medium text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                                <option value="captives-desc">Active Captives (High to Low)</option>
+                                <option value="capital-asc">Minimum Pure Capital (Low to High)</option>
+                                <option value="verified-desc">Recently Verified (Newest First)</option>
+                                <option value="name-asc">Alphabetical (A&ndash;Z)</option>
+                            </select>
+                        </div>
+
+                        <!-- Verified Only Toggle -->
+                        <div class="md:col-span-3 flex md:justify-end">
+                            <label for="screener-verified"
+                                class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-outline-variant/25 bg-surface cursor-pointer select-none hover:border-emerald-300 transition-colors w-full md:w-auto justify-between md:justify-start">
+                                <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-on-surface">
+                                    <span class="material-symbols-outlined text-emerald-700 text-base">verified</span>
+                                    Verified Only
+                                </span>
+                                <input id="screener-verified" type="checkbox"
+                                    class="h-4 w-4 rounded border-outline-variant/40 text-emerald-700 focus:ring-emerald-600" />
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Region / Type Pills -->
+                    <div class="flex flex-wrap items-center gap-2 pt-4 border-t border-outline-variant/10" role="group" aria-label="Filter by region">
+                            ${regionPillsHTML}
+                    </div>
+
+                    <!-- Live Counter & Reset -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-outline-variant/10 text-xs sm:text-sm">
+                        <div id="screener-counter" class="font-medium text-secondary" aria-live="polite">
+                            Showing <span class="font-bold text-on-surface">${totalCount}</span> of ${totalCount} domiciles &bull; <span class="text-emerald-700 font-semibold">${verifiedCount} Regulator &amp; Statute Verified</span>
+                        </div>
+                        <button id="screener-reset" type="button"
+                            class="hidden text-xs font-semibold text-primary hover:underline inline-flex items-center gap-1">
+                            <span class="material-symbols-outlined text-sm">restart_alt</span>
+                            Reset Filters
+                        </button>
+                    </div>
                 </div>
+
+                <!-- Directory Table / Responsive List -->
+                <div class="bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/15 overflow-hidden">
+                    <div class="hidden lg:grid lg:grid-cols-12 gap-4 bg-inverse-surface text-inverse-on-surface px-6 py-4 text-xs font-label uppercase tracking-widest">
+                        <div class="lg:col-span-4">Domicile &amp; Regulator</div>
+                        <div class="lg:col-span-2">Active Captives</div>
+                        <div class="lg:col-span-2">Min. Pure Capital</div>
+                        <div class="lg:col-span-2">Licensing Timeline</div>
+                        <div class="lg:col-span-2 text-right">Last Verified</div>
+                    </div>
+                    <div id="screener-list" class="divide-y divide-outline-variant/15">${rowsHTML}
+                    </div>
+                    <div id="screener-empty" class="hidden px-6 py-16 text-center">
+                        <span class="material-symbols-outlined text-4xl text-secondary/40 mb-2">search_off</span>
+                        <h3 class="text-lg font-bold text-on-surface mb-1">No matching domiciles found</h3>
+                        <p class="text-sm text-secondary mb-5">Try clearing your search term, selecting &ldquo;All&rdquo; regions, or turning off Verified Only.</p>
+                        <button id="screener-empty-reset" type="button"
+                            class="bg-primary text-on-primary px-5 py-2.5 rounded-xl text-sm font-semibold hover:opacity-90 transition-opacity">
+                            Reset All Filters
+                        </button>
+                    </div>
+                </div>
+                <p class="text-xs text-secondary mt-4">
+                    All figures reflect published statutory or regulator-verified records. Fields marked &ldquo;Not published&rdquo; or &ldquo;&mdash;&rdquo; indicate data not published in primary regulator sources. Minimum Pure Capital sorting orders published numeric floors from lowest to highest (local currency face value) with formula-based or unspecified domiciles listed afterward.
+                </p>
             </div>
         </section>
 
         <!-- Popular Domicile Comparisons -->
-        <section id="popular-comparisons" class="py-12 bg-surface border-t border-outline-variant/10">
+        <section id="popular-comparisons" class="py-16 bg-surface border-t border-outline-variant/10">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
                     <div>
@@ -1355,21 +1573,14 @@ ${buildNav('', 'domiciles', totalCount)}
             </div>
         </section>
 
-        <!-- Domicile Grid -->
-        <section class="py-16 bg-surface-container-low">
-            <div class="max-w-7xl mx-auto px-6">
-${sectionsHTML}
-            </div>
-        </section>
-
         <!-- CTA -->
-        <section class="py-24 bg-surface">
+        <section class="py-24 bg-surface-container-low border-t border-outline-variant/10">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="bg-on-surface text-surface rounded-2xl overflow-hidden relative">
                     <div class="p-12 md:p-20 text-center max-w-3xl mx-auto">
                         <h2 class="text-4xl font-headline font-extrabold mb-6 tracking-tight">Not Sure Which Domicile Is Right?</h2>
                         <p class="text-secondary-fixed-dim text-lg mb-10">Our domicile selection analysis compares jurisdictions head-to-head based on your unique corporate profile, risk appetite, and strategic objectives.</p>
-                        <a href="index.html#contact" class="bg-white text-on-surface px-10 py-4 rounded-xl font-bold hover:bg-surface-container-low transition-all inline-block">
+                        <a href="index.html#project-brief" class="bg-white text-on-surface px-10 py-4 rounded-xl font-bold hover:bg-surface-container-low transition-all inline-block">
                             Schedule a Domicile Consultation
                         </a>
                     </div>
@@ -1379,6 +1590,239 @@ ${sectionsHTML}
     </main>
 
 ${buildFooter('')}
+
+    <script>
+    (function () {
+        var listEl = document.getElementById('screener-list');
+        if (!listEl) return;
+
+        var rows = Array.prototype.slice.call(listEl.querySelectorAll('.screener-row'));
+        var totalCount = rows.length;
+        var searchInput = document.getElementById('screener-search');
+        var searchClearBtn = document.getElementById('screener-search-clear');
+        var sortSelect = document.getElementById('screener-sort');
+        var verifiedCheckbox = document.getElementById('screener-verified');
+        var regionPills = Array.prototype.slice.call(document.querySelectorAll('[data-region-pill]'));
+        var counterEl = document.getElementById('screener-counter');
+        var resetBtn = document.getElementById('screener-reset');
+        var emptyEl = document.getElementById('screener-empty');
+        var emptyResetBtn = document.getElementById('screener-empty-reset');
+
+        var state = {
+            q: '',
+            region: 'all',
+            sort: 'captives-desc',
+            verified: false
+        };
+
+        var validRegions = {};
+        regionPills.forEach(function (pill) {
+            validRegions[pill.getAttribute('data-region-pill')] = true;
+        });
+
+        var validSorts = {
+            'captives-desc': true,
+            'capital-asc': true,
+            'verified-desc': true,
+            'name-asc': true
+        };
+
+        function readUrlParams() {
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var q = params.get('q') || '';
+                var region = params.get('region') || 'all';
+                var sort = params.get('sort') || 'captives-desc';
+                var verified = params.get('verified') === '1' || params.get('verified') === 'true';
+
+                state.q = q;
+                state.region = validRegions[region] ? region : 'all';
+                state.sort = validSorts[sort] ? sort : 'captives-desc';
+                state.verified = verified;
+
+                if (searchInput) searchInput.value = state.q;
+                if (sortSelect) sortSelect.value = state.sort;
+                if (verifiedCheckbox) verifiedCheckbox.checked = state.verified;
+            } catch (e) {
+                // Ignore malformed URL parameters
+            }
+        }
+
+        function syncUrlParams() {
+            try {
+                var params = new URLSearchParams();
+                if (state.q.trim()) params.set('q', state.q.trim());
+                if (state.region !== 'all') params.set('region', state.region);
+                if (state.sort !== 'captives-desc') params.set('sort', state.sort);
+                if (state.verified) params.set('verified', '1');
+                var query = params.toString();
+                var nextUrl = window.location.pathname + (query ? '?' + query : '') + window.location.hash;
+                window.history.replaceState(null, '', nextUrl);
+            } catch (e) {
+                // Ignore history API restrictions
+            }
+        }
+
+        function updatePillStyles() {
+            regionPills.forEach(function (pill) {
+                var isActive = pill.getAttribute('data-region-pill') === state.region;
+                pill.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+                if (isActive) {
+                    pill.classList.add('bg-primary', 'text-on-primary', 'border-primary', 'shadow-sm');
+                    pill.classList.remove('bg-surface', 'text-secondary', 'border-outline-variant/25', 'hover:border-primary/40', 'hover:text-primary');
+                } else {
+                    pill.classList.remove('bg-primary', 'text-on-primary', 'border-primary', 'shadow-sm');
+                    pill.classList.add('bg-surface', 'text-secondary', 'border-outline-variant/25', 'hover:border-primary/40', 'hover:text-primary');
+                }
+            });
+        }
+
+        function compareRows(a, b) {
+            var aName = a.getAttribute('data-name') || '';
+            var bName = b.getAttribute('data-name') || '';
+
+            if (state.sort === 'name-asc') {
+                return aName.localeCompare(bName);
+            }
+            if (state.sort === 'captives-desc') {
+                var ac = a.getAttribute('data-captives');
+                var bc = b.getAttribute('data-captives');
+                var aHas = ac !== '';
+                var bHas = bc !== '';
+                if (aHas && bHas) {
+                    var diff = Number(bc) - Number(ac);
+                    if (diff !== 0) return diff;
+                } else if (aHas !== bHas) {
+                    return aHas ? -1 : 1;
+                }
+                return aName.localeCompare(bName);
+            }
+            if (state.sort === 'capital-asc') {
+                var ak = a.getAttribute('data-capital');
+                var bk = b.getAttribute('data-capital');
+                var akHas = ak !== '';
+                var bkHas = bk !== '';
+                if (akHas && bkHas) {
+                    var kdiff = Number(ak) - Number(bk);
+                    if (kdiff !== 0) return kdiff;
+                } else if (akHas !== bkHas) {
+                    return akHas ? -1 : 1;
+                }
+                return aName.localeCompare(bName);
+            }
+            if (state.sort === 'verified-desc') {
+                var av = a.getAttribute('data-verified') || '';
+                var bv = b.getAttribute('data-verified') || '';
+                if (av && bv && av !== bv) return bv.localeCompare(av);
+                if (Boolean(av) !== Boolean(bv)) return av ? -1 : 1;
+                return aName.localeCompare(bName);
+            }
+            return aName.localeCompare(bName);
+        }
+
+        function applyFilters(updateUrl) {
+            var query = state.q.trim().toLowerCase();
+            var visibleRows = [];
+            var hiddenRows = [];
+            var visibleVerified = 0;
+
+            rows.forEach(function (row) {
+                var matchesRegion = state.region === 'all' || row.getAttribute('data-region') === state.region;
+                var isVerified = Boolean(row.getAttribute('data-verified'));
+                var matchesVerified = !state.verified || isVerified;
+                var matchesQuery = !query || (row.getAttribute('data-search') || '').indexOf(query) !== -1;
+
+                if (matchesRegion && matchesVerified && matchesQuery) {
+                    row.classList.remove('hidden');
+                    visibleRows.push(row);
+                    if (isVerified) visibleVerified++;
+                } else {
+                    row.classList.add('hidden');
+                    hiddenRows.push(row);
+                }
+            });
+
+            visibleRows.sort(compareRows);
+
+            var frag = document.createDocumentFragment();
+            visibleRows.forEach(function (r) { frag.appendChild(r); });
+            hiddenRows.forEach(function (r) { frag.appendChild(r); });
+            listEl.appendChild(frag);
+
+            if (counterEl) {
+                counterEl.innerHTML = 'Showing <span class="font-bold text-on-surface">' + visibleRows.length + '</span> of ' + totalCount +
+                    ' domiciles &bull; <span class="text-emerald-700 font-semibold">' + visibleVerified + ' Regulator &amp; Statute Verified</span>';
+            }
+
+            if (emptyEl) {
+                emptyEl.classList.toggle('hidden', visibleRows.length > 0);
+            }
+
+            if (searchClearBtn) {
+                searchClearBtn.classList.toggle('hidden', !state.q);
+            }
+
+            var hasActiveFilter = Boolean(query) || state.region !== 'all' || state.verified || state.sort !== 'captives-desc';
+            if (resetBtn) {
+                resetBtn.classList.toggle('hidden', !hasActiveFilter);
+            }
+
+            updatePillStyles();
+            if (updateUrl) syncUrlParams();
+        }
+
+        function resetAll() {
+            state.q = '';
+            state.region = 'all';
+            state.sort = 'captives-desc';
+            state.verified = false;
+            if (searchInput) searchInput.value = '';
+            if (sortSelect) sortSelect.value = 'captives-desc';
+            if (verifiedCheckbox) verifiedCheckbox.checked = false;
+            applyFilters(true);
+        }
+
+        if (searchInput) {
+            searchInput.addEventListener('input', function () {
+                state.q = searchInput.value;
+                applyFilters(true);
+            });
+        }
+        if (searchClearBtn) {
+            searchClearBtn.addEventListener('click', function () {
+                state.q = '';
+                if (searchInput) {
+                    searchInput.value = '';
+                    searchInput.focus();
+                }
+                applyFilters(true);
+            });
+        }
+        if (sortSelect) {
+            sortSelect.addEventListener('change', function () {
+                state.sort = sortSelect.value;
+                applyFilters(true);
+            });
+        }
+        if (verifiedCheckbox) {
+            verifiedCheckbox.addEventListener('change', function () {
+                state.verified = verifiedCheckbox.checked;
+                applyFilters(true);
+            });
+        }
+        regionPills.forEach(function (pill) {
+            pill.addEventListener('click', function () {
+                state.region = pill.getAttribute('data-region-pill') || 'all';
+                applyFilters(true);
+            });
+        });
+        if (resetBtn) resetBtn.addEventListener('click', resetAll);
+        if (emptyResetBtn) emptyResetBtn.addEventListener('click', resetAll);
+
+        readUrlParams();
+        applyFilters(false);
+    })();
+    </script>
 </body>
 </html>`;
 }
