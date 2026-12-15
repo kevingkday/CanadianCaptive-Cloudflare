@@ -1,40 +1,82 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://canadiancaptive.com/data/service-provider-schema.json",
   "title": "CanadianCaptive Service Provider",
+  "description": "One verified captive-insurance service provider. Later domicile batches append records or merge domiciles_served when the slug already exists. Slugs are permanent.",
   "type": "object",
+  "additionalProperties": false,
   "required": [
-    "id",
-    "name",
+    "slug",
+    "firm_name",
     "category",
-    "description",
-    "website",
+    "secondary_categories",
+    "domiciles_served",
     "headquarters",
-    "verified"
+    "website",
+    "captive_practice_url",
+    "contact_email",
+    "phone",
+    "regulatory_license_ref",
+    "canadian_parent_experience",
+    "description",
+    "source_urls",
+    "last_verified"
   ],
   "properties": {
-    "id": {
+    "slug": {
       "type": "string",
-      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Stable unique id. Do not change once published; later batches merge on this value."
     },
-    "name": { "type": "string", "minLength": 1 },
+    "firm_name": { "type": "string", "minLength": 1 },
+    "category": { "$ref": "#/$defs/category" },
+    "secondary_categories": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/category" }
+    },
+    "domiciles_served": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Domicile names exactly as in data/domiciles.json. Later batches union new names into this array."
+    },
+    "headquarters": { "type": ["string", "null"] },
+    "website": { "type": "string", "format": "uri" },
+    "captive_practice_url": { "type": "string", "format": "uri" },
+    "contact_email": {
+      "type": ["string", "null"],
+      "description": "Published corporate or practice inbox only. Null when the only published addresses are personal."
+    },
+    "phone": { "type": ["string", "null"] },
+    "regulatory_license_ref": { "type": ["string", "null"] },
+    "canadian_parent_experience": { "type": "boolean" },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 260,
+      "description": "Neutral and factual. No marketing language."
+    },
+    "source_urls": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "format": "uri" }
+    },
+    "last_verified": { "type": "string", "format": "date" }
+  },
+  "$defs": {
     "category": {
       "type": "string",
       "enum": [
         "Captive Manager",
-        "Actuary",
-        "Legal Advisor",
-        "Auditor & Accountant",
-        "Reinsurance Broker",
-        "Fronting Carrier"
+        "Legal & Tax Counsel",
+        "Actuarial & Feasibility",
+        "Independent Auditor",
+        "Fronting Carrier",
+        "Banking & Asset Management"
       ]
-    },
-    "description": { "type": "string", "minLength": 1 },
-    "website": { "type": "string", "format": "uri" },
-    "contact_email": { "type": ["string", "null"] },
-    "contact_phone": { "type": ["string", "null"] },
-    "headquarters": { "type": "string", "minLength": 1 },
-    "logo_url": { "type": ["string", "null"] },
-    "verified": { "type": "boolean" }
-  },
-  "additionalProperties": false
+    }
+  }
 }

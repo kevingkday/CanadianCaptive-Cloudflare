@@ -1,62 +1,298 @@
 [
   {
-    "id": "marsh-captive-solutions",
-    "name": "Marsh Captive Solutions",
+    "slug": "aon-reed-stenhouse",
+    "firm_name": "Aon Reed Stenhouse Inc.",
     "category": "Captive Manager",
-    "description": "As the world's largest captive manager, Marsh manages over 1,200 captives globally, offering bespoke structuring, feasibility analysis, and full-scale regulatory administrative services.",
-    "website": "https://www.marsh.com",
-    "contact_email": "captivesolutions@marsh.com",
-    "contact_phone": "212-345-5000",
-    "headquarters": "New York, NY, USA",
-    "logo_url": null,
-    "verified": true
-  },
-  {
-    "id": "milliman-actuarial",
-    "name": "Milliman",
-    "category": "Actuary",
-    "description": "Milliman is a premier global actuarial consulting firm, providing claims reserve modeling, feasibility projections, and regulatory actuarial opinions for corporate self-insurance entities.",
-    "website": "https://www.milliman.com",
-    "contact_email": "actuaries@milliman.com",
-    "contact_phone": "206-624-7940",
-    "headquarters": "Seattle, WA, USA",
-    "logo_url": null,
-    "verified": true
-  },
-  {
-    "id": "strategic-risk-solutions",
-    "name": "Strategic Risk Solutions (SRS)",
-    "category": "Captive Manager",
-    "description": "SRS is the world's leading independent captive management firm, providing specialized formation and ongoing management services across all major onshore and offshore domiciles.",
-    "website": "https://www.strategicrisks.com",
-    "contact_email": "info@strategicrisks.com",
-    "contact_phone": "781-660-3555",
-    "headquarters": "Concord, MA, USA",
-    "logo_url": null,
-    "verified": true
-  },
-  {
-    "id": "test-captive-services",
-    "name": "Test Captive Services",
-    "category": "Captive Manager",
-    "headquarters": "Toronto, ON, Canada",
-    "website": "https://www.testcaptiveservices.ca",
+    "secondary_categories": [
+      "Actuarial & Feasibility"
+    ],
+    "domiciles_served": [
+      "Alberta",
+      "British Columbia"
+    ],
+    "headquarters": null,
+    "website": "https://www.aon.com",
+    "captive_practice_url": "https://www.aon.com/getmedia/496379b2-fb62-4238-9f4a-d9856021f20e/AGRC_Alternative-Risk-Financing_2025-1.pdf",
     "contact_email": null,
-    "contact_phone": null,
-    "verified": true,
-    "description": "A leading independent manager based in Toronto, Canada providing premium captives support.",
-    "logo_url": null
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Aon Reed Stenhouse Inc. states that a dedicated national team in Canada provides captive feasibility studies, including actuarial assessment, and describes Aon as a captive manager.",
+    "source_urls": [
+      "https://www.aon.com/getmedia/496379b2-fb62-4238-9f4a-d9856021f20e/AGRC_Alternative-Risk-Financing_2025-1.pdf",
+      "https://www.aon.com/canada/products-services/risk/specialty/marine.jsp"
+    ],
+    "last_verified": "2026-12-15"
   },
   {
-    "id": "zurich-fronting-services",
-    "name": "Zurich North America Fronting",
+    "slug": "bennett-jones",
+    "firm_name": "Bennett Jones LLP",
+    "category": "Legal & Tax Counsel",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta",
+      "British Columbia"
+    ],
+    "headquarters": "4500 Bankers Hall East, 855 2nd Street SW, Calgary, Alberta T2P 4K7, Canada",
+    "website": "https://www.bennettjones.com",
+    "captive_practice_url": "https://www.bennettjones.com/services/corporate/other-corporate-services/captive-insurers-and-risk-management",
+    "contact_email": null,
+    "phone": "403.298.3100",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Bennett Jones publishes a Canadian captive-insurer practice, with offices including Calgary and Vancouver. The page states that the firm advises on Alberta captive formation, structure, tax, and regulation.",
+    "source_urls": [
+      "https://www.bennettjones.com/services/corporate/other-corporate-services/captive-insurers-and-risk-management",
+      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "borden-ladner-gervais",
+    "firm_name": "Borden Ladner Gervais LLP",
+    "category": "Legal & Tax Counsel",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta"
+    ],
+    "headquarters": null,
+    "website": "https://www.blg.com",
+    "captive_practice_url": "https://www.blg.com/en/insights/2025/12/captive-insurance-in-alberta",
+    "contact_email": "corpcgy@blg.com",
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Borden Ladner Gervais states that its lawyers structure and redomesticate Alberta captives and advise on Alberta captive licensing and capital guidelines. Alberta's licensed-insurer list names the firm as attorney for service for captive insurers.",
+    "source_urls": [
+      "https://www.blg.com/en/insights/2025/12/captive-insurance-in-alberta",
+      "https://www.blg.com/en/people/d/dacosta-rick",
+      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "david-w-huber-professional-corporation",
+    "firm_name": "David W. Huber Professional Corporation",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta"
+    ],
+    "headquarters": "18 Alpaugh Crescent, Leduc, AB T9E 5G9, Canada",
+    "website": "https://www.dwhcpa.ca/",
+    "captive_practice_url": "https://www.dwhcpa.ca/",
+    "contact_email": null,
+    "phone": "+1 780-719-6839",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "David W. Huber Professional Corporation states that it manages Alberta captives, including formation, accounting, and regulatory filings. Alberta's licensed-insurer list names David Walter Huber as attorney for service for Jupiter Assurance Company Inc.",
+    "source_urls": [
+      "https://www.dwhcpa.ca/",
+      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "deloitte",
+    "firm_name": "Deloitte LLP",
+    "category": "Actuarial & Feasibility",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta",
+      "British Columbia"
+    ],
+    "headquarters": null,
+    "website": "https://www.deloitte.com/ca/en.html",
+    "captive_practice_url": "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/industries/financial-services/2026/ins-risk-and-insurance-value-optimization-through-captive-insurance.pdf",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "A Deloitte LLP briefing on captive insurance names British Columbia and Alberta as domicile options and describes feasibility, formation, and management support. The listed contact is a Deloitte Canada actuarial partner.",
+    "source_urls": [
+      "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/industries/financial-services/2026/ins-risk-and-insurance-value-optimization-through-captive-insurance.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "dgm-captive-management-alberta",
+    "firm_name": "DGM Captive Management (Alberta) Limited",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta"
+    ],
+    "headquarters": "Bow Valley Square II, 205 5th Ave SW, Suite 3300, Calgary, AB, Canada T2P 2V7",
+    "website": "https://dgmfinancialgroup.com/",
+    "captive_practice_url": "https://dgmfinancialgroup.com/barbados-captivemanager-forms-alberta-company/",
+    "contact_email": null,
+    "phone": "(587) 847-3160",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "DGM Captive Management (Alberta) Limited is DGM Financial Group's Calgary office. The firm states that it was formed to manage Alberta captives for Canadian clients. Alberta names the firm as attorney for service for licensed captive insurers.",
+    "source_urls": [
+      "https://dgmfinancialgroup.com/barbados-captivemanager-forms-alberta-company/",
+      "https://dgmfinancialgroup.com/contact-us/",
+      "https://dgmfinancialgroup.com/our-services/",
+      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "eckler",
+    "firm_name": "Eckler Ltd.",
+    "category": "Actuarial & Feasibility",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta",
+      "British Columbia"
+    ],
+    "headquarters": "5140 Yonge Street, Suite 1700, Toronto, Ontario M2N 6L7, Canada",
+    "website": "https://www.eckler.ca/",
+    "captive_practice_url": "https://www.eckler.ca/services/insurance-consulting/property-and-casualty-insurance/",
+    "contact_email": "info@eckler.ca",
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Eckler Ltd. states that its property and casualty practice serves insurers, reinsurers, and captives in the Canadian and Caribbean markets, including appointed-actuary work for Canadian insurance companies.",
+    "source_urls": [
+      "https://www.eckler.ca/services/insurance-consulting/property-and-casualty-insurance/",
+      "https://www.eckler.ca/contact/"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "great-pacific-management-services",
+    "firm_name": "Great Pacific Management Services Ltd.",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta"
+    ],
+    "headquarters": "Suite 501, 326-11th Avenue SW, Calgary, Alberta T2R 0C5, Canada",
+    "website": "https://www.greatpacificgroup.com/",
+    "captive_practice_url": "https://www.greatpacificgroup.com/alberta/",
+    "contact_email": "Info@greatpacificgroup.com",
+    "phone": "403-213-3333",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Great Pacific Management Services Ltd. states that its Alberta company, opened in 2024, provides captive management, administration, and regulatory compliance. Alberta's licensed-insurer list names the firm as attorney for service for captive insurers.",
+    "source_urls": [
+      "https://www.greatpacificgroup.com/alberta/",
+      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "liberty-mutual-canada",
+    "firm_name": "Liberty Mutual Canada",
     "category": "Fronting Carrier",
-    "description": "Zurich provides leading admitted fronting capabilities across Canada and the United States, issuing local compliant policies backed by captive reinsurance structures.",
-    "website": "https://www.zurichna.com",
-    "contact_email": "fronting.inquiries@zurich.com",
-    "contact_phone": "800-382-2150",
-    "headquarters": "Schaumburg, IL, USA",
-    "logo_url": null,
-    "verified": true
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta",
+      "British Columbia"
+    ],
+    "headquarters": "Suite 900, 181 Bay Street, Toronto, ON M5J 2T3, Canada",
+    "website": "https://www.libertymutualcanada.com/",
+    "captive_practice_url": "https://www.libertymutualcanada.com/solutions/fronting/captives/",
+    "contact_email": "InfoCanada@libertymutual.com",
+    "phone": "800-461-5079",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Liberty Mutual Canada states that it has provided fronting and other captive alternative-risk solutions in the Canadian market since 1996, including policies reinsured to an affiliated captive.",
+    "source_urls": [
+      "https://www.libertymutualcanada.com/solutions/fronting/captives/"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "marsh-captive-solutions",
+    "firm_name": "Marsh",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta",
+      "British Columbia"
+    ],
+    "headquarters": null,
+    "website": "https://www.marsh.com",
+    "captive_practice_url": "https://www.marsh.com/en/services/captive-insurance.html",
+    "contact_email": "marshcaptivesolutions@marsh.com",
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Marsh's captive insurance page describes captive management from feasibility through day-to-day operations and identifies a Regional Leader, US and Canada, Captive Solutions.",
+    "source_urls": [
+      "https://www.marsh.com/en/services/captive-insurance.html"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "pinnacle-actuarial-resources-of-canada",
+    "firm_name": "Pinnacle Actuarial Resources of Canada",
+    "category": "Actuarial & Feasibility",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta",
+      "British Columbia"
+    ],
+    "headquarters": null,
+    "website": "https://www.pinnacleactuaries.ca/",
+    "captive_practice_url": "https://www.pinnacleactuaries.ca/alternative-markets",
+    "contact_email": null,
+    "phone": "(309) 807-2300",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Pinnacle Actuarial Resources of Canada publishes a captive and alternative-markets page describing actuarial services for captive insurance companies and other risk-retention programs.",
+    "source_urls": [
+      "https://www.pinnacleactuaries.ca/alternative-markets",
+      "https://www.pinnacleactuaries.ca/contact"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "stikeman-elliott",
+    "firm_name": "Stikeman Elliott LLP",
+    "category": "Legal & Tax Counsel",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta"
+    ],
+    "headquarters": null,
+    "website": "https://www.stikeman.com/",
+    "captive_practice_url": "https://stikeman.com/en-CA/kh/insurance-law/alberta-introduces-captive-insurance-company-legislation",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Stikeman Elliott states that it advised Alberta stakeholders on the design of the province's captive regime and has acted on licensed Alberta captives through its Toronto and Calgary offices.",
+    "source_urls": [
+      "https://stikeman.com/en-CA/kh/insurance-law/alberta-introduces-captive-insurance-company-legislation",
+      "https://stikeman.com/siteassets/media-library/files/kh-general/alberta-captive-insurance-company-regime.pdf",
+      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "strategic-risk-solutions",
+    "firm_name": "Strategic Risk Solutions",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Alberta",
+      "British Columbia"
+    ],
+    "headquarters": null,
+    "website": "https://www.strategicrisks.com/",
+    "captive_practice_url": "https://www.strategicrisks.com/wp-content/uploads/2025/05/SRS-DomicileFlyer-Canada.pdf",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": true,
+    "description": "Strategic Risk Solutions states that it manages captive insurers and has operations in Canada. Its Canada domicile note lists British Columbia and Alberta as captive domiciles.",
+    "source_urls": [
+      "https://www.strategicrisks.com/wp-content/uploads/2025/05/SRS-DomicileFlyer-Canada.pdf"
+    ],
+    "last_verified": "2026-12-15"
   }
 ]

@@ -15,11 +15,10 @@
     <link rel="icon" type="image/png" sizes="192x192" href="favicon.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
     <link rel="shortcut icon" href="favicon.ico" />
-    <meta name="description" content="Discover verified captive insurance service providers for Canadian companies, including captive managers, actuarial consultants, fronting carriers, and legal advisors." />
-    <meta name="keywords" content="captive manager, captive insurance actuary, fronting carrier, captive insurance auditor, Willis Towers Watson, Milliman, Marsh, SRS" />
+    <meta name="description" content="Filterable directory of captive managers, counsel, actuaries, auditors, fronting carriers, and asset managers compiled from public regulator and firm sources. Last verified 2026-12-15." />
     <link rel="canonical" href="https://canadiancaptive.com/service-providers.html" />
-    <meta property="og:title" content="Verified Service Provider Directory | CanadianCaptive.com" />
-    <meta property="og:description" content="Discover verified captive insurance service providers for Canadian companies, including captive managers, actuarial consultants, fronting carriers, and legal advisors." />
+    <meta property="og:title" content="Captive Insurance Service Providers | CanadianCaptive.com" />
+    <meta property="og:description" content="Filterable directory of captive managers, counsel, actuaries, auditors, fronting carriers, and asset managers compiled from public regulator and firm sources. Last verified 2026-12-15." />
     <meta property="og:image" content="https://canadiancaptive.com/images/og-default.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -27,10 +26,10 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="CanadianCaptive.com" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Verified Service Provider Directory | CanadianCaptive.com" />
-    <meta name="twitter:description" content="Discover verified captive insurance service providers for Canadian companies, including captive managers, actuarial consultants, fronting carriers, and legal advisors." />
+    <meta name="twitter:title" content="Captive Insurance Service Providers | CanadianCaptive.com" />
+    <meta name="twitter:description" content="Filterable directory of captive managers, counsel, actuaries, auditors, fronting carriers, and asset managers compiled from public regulator and firm sources. Last verified 2026-12-15." />
     <meta name="twitter:image" content="https://canadiancaptive.com/images/og-default.png" />
-    <title>Verified Service Provider Directory | CanadianCaptive.com</title>
+    <title>Captive Insurance Service Providers | CanadianCaptive.com</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
@@ -211,227 +210,365 @@
     </nav>
 
     <main class="pt-24">
-        <!-- Hero Section -->
         <section class="py-20 md:py-28 bg-surface relative overflow-hidden">
-            <div class="max-w-7xl mx-auto px-6 relative z-10 text-center max-w-3xl">
+            <div class="max-w-3xl mx-auto px-6 relative z-10 text-center">
                 <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-red-50 border border-red-200 text-red-700 mb-6">
-                    <span class="material-symbols-outlined text-sm">handshake</span> Verified Directory
+                    <span class="material-symbols-outlined text-sm">handshake</span> Public-source directory
                 </span>
                 <h1 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight text-on-surface leading-tight mb-6">
                     Captive Insurance Service Providers
                 </h1>
                 <div class="horizon-line mx-auto mb-6"></div>
                 <p class="text-lg md:text-xl text-secondary leading-relaxed">
-                    Connect with industry-leading captive managers, actuaries, fronting carriers, legal specialists, and auditors supporting Canadian risk management structures.
+                    Captive managers, legal and tax counsel, actuarial and feasibility firms, auditors, fronting carriers, and banking or asset managers named in public sources for Canadian and other listed domiciles.
                 </p>
             </div>
-            <div class="absolute top-0 right-0 w-1/3 h-full bg-surface-container-low -z-10 opacity-30"></div>
         </section>
 
-        <!-- Search & Filter Controls -->
         <section class="pb-24 bg-surface">
             <div class="max-w-7xl mx-auto px-6">
-                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-outline-variant/10 mb-10 flex flex-col md:flex-row gap-6 justify-between items-center">
-                    <div class="relative w-full md:max-w-md">
-                        <span class="material-symbols-outlined absolute left-3.5 top-3 text-slate-400">search</span>
-                        <input type="text" id="search-box" oninput="filterProviders()" placeholder="Search providers by name..." class="w-full pl-10 pr-4 py-2.5 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-red-700">
+                <div class="bg-amber-50 border border-amber-200 text-amber-950 rounded-xl px-5 py-4 mb-8 text-sm leading-relaxed">
+                    This listing is informational, not an endorsement. It is compiled from public regulator and firm sources. Last verified 2026-12-15. Blank contact fields were not confirmed in a primary source. Personal email addresses are not listed.
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-outline-variant/10 mb-10 flex flex-col gap-6">
+                    <div class="flex flex-col md:flex-row gap-4 justify-between items-center">
+                        <div class="relative w-full md:max-w-md">
+                            <span class="material-symbols-outlined absolute left-3.5 top-3 text-slate-400">search</span>
+                            <input type="text" id="search-box" oninput="filterProviders()" placeholder="Search providers by name..." class="w-full pl-10 pr-4 py-2.5 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-red-700">
+                        </div>
+                        <label class="flex items-center gap-2 text-sm text-slate-600 w-full md:w-auto">
+                            <span class="font-semibold whitespace-nowrap">Domicile</span>
+                            <select id="domicile-filter" onchange="filterProviders()" class="w-full md:w-auto px-3 py-2.5 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-red-700">
+                                <option value="All">All domiciles</option><option value="Alberta">Alberta</option><option value="British Columbia">British Columbia</option>
+                            </select>
+                        </label>
                     </div>
-                    <!-- Categories (Horizontal Scroll on Mobile) -->
-                    <div class="flex gap-2 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 scrollbar-thin">
-                        <button onclick="selectCategory('All Specialties', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-primary text-on-primary border-primary whitespace-nowrap">All Specialties</button>
-                        <button onclick="selectCategory('Captive Manager', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Captive Manager</button>
-                        <button onclick="selectCategory('Actuary', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Actuary</button>
-                        <button onclick="selectCategory('Legal Advisor', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Legal Advisor</button>
-                        <button onclick="selectCategory('Auditor & Accountant', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Auditor & Accountant</button>
-                        <button onclick="selectCategory('Reinsurance Broker', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Reinsurance Broker</button>
-                        <button onclick="selectCategory('Fronting Carrier', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Fronting Carrier</button>
+                    <div class="flex gap-2 overflow-x-auto w-full pb-1">
+                        <button type="button" onclick="selectCategory('All', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-primary text-on-primary border-primary whitespace-nowrap">All</button>
+                        <button type="button" onclick="selectCategory('Captive Manager', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Captive Manager</button>
+                        <button type="button" onclick="selectCategory('Legal &amp; Tax Counsel', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Legal &amp; Tax Counsel</button>
+                        <button type="button" onclick="selectCategory('Actuarial &amp; Feasibility', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Actuarial &amp; Feasibility</button>
+                        <button type="button" onclick="selectCategory('Independent Auditor', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Independent Auditor</button>
+                        <button type="button" onclick="selectCategory('Fronting Carrier', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Fronting Carrier</button>
+                        <button type="button" onclick="selectCategory('Banking &amp; Asset Management', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap">Banking &amp; Asset Management</button>
                     </div>
                 </div>
 
-                <!-- Cards Grid -->
                 <div id="providers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Captive Manager" data-name="marsh captive solutions">
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Captive Manager|Actuarial &amp; Feasibility" data-domiciles="Alberta|British Columbia" data-name="aon reed stenhouse inc.">
                 <div>
                     <div class="flex items-start justify-between gap-4 mb-4">
                         <div>
                             <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Captive Manager</span>
-                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Marsh Captive Solutions</h3>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Aon Reed Stenhouse Inc.</h3>
                         </div>
-                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">
-               <span class="material-symbols-outlined text-[12px] font-bold">verified</span> Verified
-           </span>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
                     </div>
-                    <p class="text-secondary text-sm leading-relaxed mb-6">As the world's largest captive manager, Marsh manages over 1,200 captives globally, offering bespoke structuring, feasibility analysis, and full-scale regulatory administrative services.</p>
+                    <div class="flex flex-wrap gap-1.5 mb-3"><span class="inline-block bg-slate-50 text-slate-600 border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium">Actuarial &amp; Feasibility</span></div>
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span> <span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">British Columbia</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Aon Reed Stenhouse Inc. states that a dedicated national team in Canada provides captive feasibility studies, including actuarial assessment, and describes Aon as a captive manager.</p>
                     <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">location_on</span>
-                            <span>New York, NY, USA</span>
-                        </div>
                         
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">mail</span>
-                            <a href="mailto:captivesolutions@marsh.com" class="hover:text-primary transition-colors hover:underline">captivesolutions@marsh.com</a>
-                        </div>
-                        
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">phone</span>
-                            <span>212-345-5000</span>
-                        </div>
                     </div>
                 </div>
-                <a href="https://www.marsh.com" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">
-                    Visit Website
-                    <span class="material-symbols-outlined text-sm">open_in_new</span>
-                </a>
-            </div>
-            <div class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Actuary" data-name="milliman">
+                <div class="flex flex-col gap-2">
+        <a href="https://www.aon.com" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.aon.com/getmedia/496379b2-fb62-4238-9f4a-d9856021f20e/AGRC_Alternative-Risk-Financing_2025-1.pdf" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Legal &amp; Tax Counsel" data-domiciles="Alberta|British Columbia" data-name="bennett jones llp">
                 <div>
                     <div class="flex items-start justify-between gap-4 mb-4">
                         <div>
-                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Actuary</span>
-                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Milliman</h3>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Legal &amp; Tax Counsel</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Bennett Jones LLP</h3>
                         </div>
-                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">
-               <span class="material-symbols-outlined text-[12px] font-bold">verified</span> Verified
-           </span>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
                     </div>
-                    <p class="text-secondary text-sm leading-relaxed mb-6">Milliman is a premier global actuarial consulting firm, providing claims reserve modeling, feasibility projections, and regulatory actuarial opinions for corporate self-insurance entities.</p>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span> <span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">British Columbia</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Bennett Jones publishes a Canadian captive-insurer practice, with offices including Calgary and Vancouver. The page states that the firm advises on Alberta captive formation, structure, tax, and regulation.</p>
                     <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">location_on</span>
-                            <span>Seattle, WA, USA</span>
-                        </div>
-                        
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">mail</span>
-                            <a href="mailto:actuaries@milliman.com" class="hover:text-primary transition-colors hover:underline">actuaries@milliman.com</a>
-                        </div>
-                        
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">phone</span>
-                            <span>206-624-7940</span>
-                        </div>
+                        <div class="flex items-start gap-2 text-secondary"><span class="material-symbols-outlined text-base">location_on</span><span>4500 Bankers Hall East, 855 2nd Street SW, Calgary, Alberta T2P 4K7, Canada</span></div>
+<div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">phone</span><span>403.298.3100</span></div>
                     </div>
                 </div>
-                <a href="https://www.milliman.com" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">
-                    Visit Website
-                    <span class="material-symbols-outlined text-sm">open_in_new</span>
-                </a>
-            </div>
-            <div class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Captive Manager" data-name="strategic risk solutions (srs)">
+                <div class="flex flex-col gap-2">
+        <a href="https://www.bennettjones.com" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.bennettjones.com/services/corporate/other-corporate-services/captive-insurers-and-risk-management" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Legal &amp; Tax Counsel" data-domiciles="Alberta" data-name="borden ladner gervais llp">
                 <div>
                     <div class="flex items-start justify-between gap-4 mb-4">
                         <div>
-                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Captive Manager</span>
-                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Strategic Risk Solutions (SRS)</h3>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Legal &amp; Tax Counsel</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Borden Ladner Gervais LLP</h3>
                         </div>
-                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">
-               <span class="material-symbols-outlined text-[12px] font-bold">verified</span> Verified
-           </span>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
                     </div>
-                    <p class="text-secondary text-sm leading-relaxed mb-6">SRS is the world's leading independent captive management firm, providing specialized formation and ongoing management services across all major onshore and offshore domiciles.</p>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Borden Ladner Gervais states that its lawyers structure and redomesticate Alberta captives and advise on Alberta captive licensing and capital guidelines. Alberta's licensed-insurer list names the firm as attorney for service for captive insurers.</p>
                     <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">location_on</span>
-                            <span>Concord, MA, USA</span>
-                        </div>
-                        
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">mail</span>
-                            <a href="mailto:info@strategicrisks.com" class="hover:text-primary transition-colors hover:underline">info@strategicrisks.com</a>
-                        </div>
-                        
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">phone</span>
-                            <span>781-660-3555</span>
-                        </div>
+                        <div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">mail</span><a href="mailto:corpcgy@blg.com" class="hover:text-primary transition-colors hover:underline break-all">corpcgy@blg.com</a></div>
                     </div>
                 </div>
-                <a href="https://www.strategicrisks.com" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">
-                    Visit Website
-                    <span class="material-symbols-outlined text-sm">open_in_new</span>
-                </a>
-            </div>
-            <div class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Captive Manager" data-name="test captive services">
+                <div class="flex flex-col gap-2">
+        <a href="https://www.blg.com" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.blg.com/en/insights/2025/12/captive-insurance-in-alberta" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Captive Manager" data-domiciles="Alberta" data-name="david w. huber professional corporation">
                 <div>
                     <div class="flex items-start justify-between gap-4 mb-4">
                         <div>
                             <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Captive Manager</span>
-                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Test Captive Services</h3>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">David W. Huber Professional Corporation</h3>
                         </div>
-                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">
-               <span class="material-symbols-outlined text-[12px] font-bold">verified</span> Verified
-           </span>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
                     </div>
-                    <p class="text-secondary text-sm leading-relaxed mb-6">A leading independent manager based in Toronto, Canada providing premium captives support.</p>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">David W. Huber Professional Corporation states that it manages Alberta captives, including formation, accounting, and regulatory filings. Alberta's licensed-insurer list names David Walter Huber as attorney for service for Jupiter Assurance Company Inc.</p>
                     <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">location_on</span>
-                            <span>Toronto, ON, Canada</span>
+                        <div class="flex items-start gap-2 text-secondary"><span class="material-symbols-outlined text-base">location_on</span><span>18 Alpaugh Crescent, Leduc, AB T9E 5G9, Canada</span></div>
+<div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">phone</span><span>+1 780-719-6839</span></div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2">
+        <a href="https://www.dwhcpa.ca/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Actuarial &amp; Feasibility" data-domiciles="Alberta|British Columbia" data-name="deloitte llp">
+                <div>
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Actuarial &amp; Feasibility</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Deloitte LLP</h3>
                         </div>
-                        
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span> <span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">British Columbia</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">A Deloitte LLP briefing on captive insurance names British Columbia and Alberta as domicile options and describes feasibility, formation, and management support. The listed contact is a Deloitte Canada actuarial partner.</p>
+                    <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
                         
                     </div>
                 </div>
-                <a href="https://www.testcaptiveservices.ca" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">
-                    Visit Website
-                    <span class="material-symbols-outlined text-sm">open_in_new</span>
-                </a>
-            </div>
-            <div class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Fronting Carrier" data-name="zurich north america fronting">
+                <div class="flex flex-col gap-2">
+        <a href="https://www.deloitte.com/ca/en.html" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/industries/financial-services/2026/ins-risk-and-insurance-value-optimization-through-captive-insurance.pdf" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Captive Manager" data-domiciles="Alberta" data-name="dgm captive management (alberta) limited">
+                <div>
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Captive Manager</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">DGM Captive Management (Alberta) Limited</h3>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">DGM Captive Management (Alberta) Limited is DGM Financial Group's Calgary office. The firm states that it was formed to manage Alberta captives for Canadian clients. Alberta names the firm as attorney for service for licensed captive insurers.</p>
+                    <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
+                        <div class="flex items-start gap-2 text-secondary"><span class="material-symbols-outlined text-base">location_on</span><span>Bow Valley Square II, 205 5th Ave SW, Suite 3300, Calgary, AB, Canada T2P 2V7</span></div>
+<div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">phone</span><span>(587) 847-3160</span></div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2">
+        <a href="https://dgmfinancialgroup.com/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://dgmfinancialgroup.com/barbados-captivemanager-forms-alberta-company/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Actuarial &amp; Feasibility" data-domiciles="Alberta|British Columbia" data-name="eckler ltd.">
+                <div>
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Actuarial &amp; Feasibility</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Eckler Ltd.</h3>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span> <span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">British Columbia</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Eckler Ltd. states that its property and casualty practice serves insurers, reinsurers, and captives in the Canadian and Caribbean markets, including appointed-actuary work for Canadian insurance companies.</p>
+                    <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
+                        <div class="flex items-start gap-2 text-secondary"><span class="material-symbols-outlined text-base">location_on</span><span>5140 Yonge Street, Suite 1700, Toronto, Ontario M2N 6L7, Canada</span></div>
+<div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">mail</span><a href="mailto:info@eckler.ca" class="hover:text-primary transition-colors hover:underline break-all">info@eckler.ca</a></div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2">
+        <a href="https://www.eckler.ca/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.eckler.ca/services/insurance-consulting/property-and-casualty-insurance/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Captive Manager" data-domiciles="Alberta" data-name="great pacific management services ltd.">
+                <div>
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Captive Manager</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Great Pacific Management Services Ltd.</h3>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Great Pacific Management Services Ltd. states that its Alberta company, opened in 2024, provides captive management, administration, and regulatory compliance. Alberta's licensed-insurer list names the firm as attorney for service for captive insurers.</p>
+                    <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
+                        <div class="flex items-start gap-2 text-secondary"><span class="material-symbols-outlined text-base">location_on</span><span>Suite 501, 326-11th Avenue SW, Calgary, Alberta T2R 0C5, Canada</span></div>
+<div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">mail</span><a href="mailto:Info@greatpacificgroup.com" class="hover:text-primary transition-colors hover:underline break-all">Info@greatpacificgroup.com</a></div>
+<div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">phone</span><span>403-213-3333</span></div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2">
+        <a href="https://www.greatpacificgroup.com/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.greatpacificgroup.com/alberta/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Fronting Carrier" data-domiciles="Alberta|British Columbia" data-name="liberty mutual canada">
                 <div>
                     <div class="flex items-start justify-between gap-4 mb-4">
                         <div>
                             <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Fronting Carrier</span>
-                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Zurich North America Fronting</h3>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Liberty Mutual Canada</h3>
                         </div>
-                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">
-               <span class="material-symbols-outlined text-[12px] font-bold">verified</span> Verified
-           </span>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
                     </div>
-                    <p class="text-secondary text-sm leading-relaxed mb-6">Zurich provides leading admitted fronting capabilities across Canada and the United States, issuing local compliant policies backed by captive reinsurance structures.</p>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span> <span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">British Columbia</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Liberty Mutual Canada states that it has provided fronting and other captive alternative-risk solutions in the Canadian market since 1996, including policies reinsured to an affiliated captive.</p>
                     <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">location_on</span>
-                            <span>Schaumburg, IL, USA</span>
-                        </div>
-                        
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">mail</span>
-                            <a href="mailto:fronting.inquiries@zurich.com" class="hover:text-primary transition-colors hover:underline">fronting.inquiries@zurich.com</a>
-                        </div>
-                        
-                        <div class="flex items-center gap-2 text-secondary">
-                            <span class="material-symbols-outlined text-base">phone</span>
-                            <span>800-382-2150</span>
-                        </div>
+                        <div class="flex items-start gap-2 text-secondary"><span class="material-symbols-outlined text-base">location_on</span><span>Suite 900, 181 Bay Street, Toronto, ON M5J 2T3, Canada</span></div>
+<div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">mail</span><a href="mailto:InfoCanada@libertymutual.com" class="hover:text-primary transition-colors hover:underline break-all">InfoCanada@libertymutual.com</a></div>
+<div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">phone</span><span>800-461-5079</span></div>
                     </div>
                 </div>
-                <a href="https://www.zurichna.com" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">
-                    Visit Website
-                    <span class="material-symbols-outlined text-sm">open_in_new</span>
-                </a>
-            </div>
+                <div class="flex flex-col gap-2">
+        <a href="https://www.libertymutualcanada.com/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.libertymutualcanada.com/solutions/fronting/captives/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Captive Manager" data-domiciles="Alberta|British Columbia" data-name="marsh">
+                <div>
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Captive Manager</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Marsh</h3>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span> <span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">British Columbia</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Marsh's captive insurance page describes captive management from feasibility through day-to-day operations and identifies a Regional Leader, US and Canada, Captive Solutions.</p>
+                    <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
+                        <div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">mail</span><a href="mailto:marshcaptivesolutions@marsh.com" class="hover:text-primary transition-colors hover:underline break-all">marshcaptivesolutions@marsh.com</a></div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2">
+        <a href="https://www.marsh.com" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.marsh.com/en/services/captive-insurance.html" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Actuarial &amp; Feasibility" data-domiciles="Alberta|British Columbia" data-name="pinnacle actuarial resources of canada">
+                <div>
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Actuarial &amp; Feasibility</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Pinnacle Actuarial Resources of Canada</h3>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span> <span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">British Columbia</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Pinnacle Actuarial Resources of Canada publishes a captive and alternative-markets page describing actuarial services for captive insurance companies and other risk-retention programs.</p>
+                    <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
+                        <div class="flex items-center gap-2 text-secondary"><span class="material-symbols-outlined text-base">phone</span><span>(309) 807-2300</span></div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2">
+        <a href="https://www.pinnacleactuaries.ca/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.pinnacleactuaries.ca/alternative-markets" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Legal &amp; Tax Counsel" data-domiciles="Alberta" data-name="stikeman elliott llp">
+                <div>
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Legal &amp; Tax Counsel</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Stikeman Elliott LLP</h3>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Stikeman Elliott states that it advised Alberta stakeholders on the design of the province's captive regime and has acted on licensed Alberta captives through its Toronto and Calgary offices.</p>
+                    <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
+                        
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2">
+        <a href="https://www.stikeman.com/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://stikeman.com/en-CA/kh/insurance-law/alberta-introduces-captive-insurance-company-legislation" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
+            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="Captive Manager" data-domiciles="Alberta|British Columbia" data-name="strategic risk solutions">
+                <div>
+                    <div class="flex items-start justify-between gap-4 mb-4">
+                        <div>
+                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">Captive Manager</span>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">Strategic Risk Solutions</h3>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> 2026-12-15
+                        </span>
+                    </div>
+                    
+                    <div class="flex flex-wrap gap-1.5 mb-4"><span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">Alberta</span> <span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">British Columbia</span></div>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">Strategic Risk Solutions states that it manages captive insurers and has operations in Canada. Its Canada domicile note lists British Columbia and Alberta as captive domiciles.</p>
+                    <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
+                        
+                    </div>
+                </div>
+                <div class="flex flex-col gap-2">
+        <a href="https://www.strategicrisks.com/" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+        <a href="https://www.strategicrisks.com/wp-content/uploads/2025/05/SRS-DomicileFlyer-Canada.pdf" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>
+    </div>
+            </article>
                 </div>
 
-                <!-- Empty State -->
                 <div id="empty-state" class="hidden text-center py-20 bg-white border border-outline-variant/10 rounded-2xl shadow-sm">
                     <span class="material-symbols-outlined text-slate-300 text-6xl mb-4">person_search</span>
-                    <h3 class="font-headline font-bold text-xl mb-2 text-on-surface">No Service Providers Found</h3>
-                    <p class="text-secondary text-sm">Try broadening your search term or selecting a different specialty category.</p>
+                    <h3 class="font-headline font-bold text-xl mb-2 text-on-surface">No service providers found</h3>
+                    <p class="text-secondary text-sm">Try another category, domicile, or search term.</p>
                 </div>
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <section class="py-24 bg-surface-container-low border-t border-outline-variant/10">
-            <div class="max-w-7xl mx-auto px-6 text-center max-w-2xl">
-                <h2 class="text-3xl font-headline font-bold mb-4 text-on-surface">Are you a Captive Service Provider?</h2>
-                <p class="text-secondary mb-8 leading-relaxed">Join our independent directory to help Canadian risk managers and financial officers discover your firm during their feasibility and formation lifecycle phases.</p>
-                <a href="index.html#contact" class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold hover:shadow-lg transition-all inline-flex items-center gap-2">
-                    Request a Verified Listing
-                    <span class="material-symbols-outlined">add_circle</span>
-                </a>
             </div>
         </section>
     </main>
@@ -484,21 +621,22 @@
     </footer>
 
     <script>
-        let activeCategory = 'All Specialties';
+        let activeCategory = 'All';
 
         function filterProviders() {
             const query = document.getElementById('search-box').value.toLowerCase();
+            const domicile = document.getElementById('domicile-filter').value;
             const cards = document.querySelectorAll('.provider-card');
             let visibleCount = 0;
 
             cards.forEach(card => {
-                const name = card.getAttribute('data-name');
-                const category = card.getAttribute('data-category');
-                
+                const name = card.getAttribute('data-name') || '';
+                const categories = (card.getAttribute('data-category') || '').split('|');
+                const domiciles = (card.getAttribute('data-domiciles') || '').split('|');
                 const matchesSearch = !query || name.includes(query);
-                const matchesCategory = activeCategory === 'All Specialties' || category === activeCategory;
-
-                if (matchesSearch && matchesCategory) {
+                const matchesCategory = activeCategory === 'All' || categories.indexOf(activeCategory) !== -1;
+                const matchesDomicile = domicile === 'All' || domiciles.indexOf(domicile) !== -1;
+                if (matchesSearch && matchesCategory && matchesDomicile) {
                     card.classList.remove('hidden');
                     visibleCount++;
                 } else {
@@ -507,24 +645,22 @@
             });
 
             const emptyState = document.getElementById('empty-state');
+            const grid = document.getElementById('providers-grid');
             if (visibleCount === 0) {
                 emptyState.classList.remove('hidden');
-                document.getElementById('providers-grid').classList.add('hidden');
+                grid.classList.add('hidden');
             } else {
                 emptyState.classList.add('hidden');
-                document.getElementById('providers-grid').classList.remove('hidden');
+                grid.classList.remove('hidden');
             }
         }
 
         function selectCategory(cat, btn) {
             activeCategory = cat;
-            
-            // Toggle active classes on buttons
             document.querySelectorAll('.category-btn').forEach(b => {
                 b.className = 'category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap';
             });
             btn.className = 'category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-primary text-on-primary border-primary whitespace-nowrap';
-
             filterProviders();
         }
     </script>
