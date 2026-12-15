@@ -362,9 +362,14 @@ ${buildNav()}
                     Captive Insurance Service Providers
                 </h1>
                 <div class="horizon-line mx-auto mb-6"></div>
-                <p class="text-lg md:text-xl text-secondary leading-relaxed">
+                <p class="text-lg md:text-xl text-secondary leading-relaxed mb-8">
                     Connect with industry-leading captive managers, actuaries, fronting carriers, legal specialists, and auditors supporting Canadian risk management structures.
                 </p>
+                <a href="#submit-provider" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-inverse-surface text-inverse-on-surface text-sm font-semibold hover:opacity-90 transition-all shadow-sm">
+                    <span class="material-symbols-outlined text-base text-emerald-300">verified</span>
+                    List or Verify Your Firm
+                    <span class="material-symbols-outlined text-sm">arrow_downward</span>
+                </a>
             </div>
             <div class="absolute top-0 right-0 w-1/3 h-full bg-surface-container-low -z-10 opacity-30"></div>
         </section>
@@ -397,15 +402,176 @@ ${cardsHtml}
             </div>
         </section>
 
-        <!-- CTA Section -->
-        <section class="py-24 bg-surface-container-low border-t border-outline-variant/10">
-            <div class="max-w-7xl mx-auto px-6 text-center max-w-2xl">
-                <h2 class="text-3xl font-headline font-bold mb-4 text-on-surface">Are you a Captive Service Provider?</h2>
-                <p class="text-secondary mb-8 leading-relaxed">Join our independent directory to help Canadian risk managers and financial officers discover your firm during their feasibility and formation lifecycle phases.</p>
-                <a href="index.html#contact" class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold hover:shadow-lg transition-all inline-flex items-center gap-2">
-                    Request a Verified Listing
-                    <span class="material-symbols-outlined">add_circle</span>
-                </a>
+        <!-- Service Provider Verification & Listing Submission -->
+        <section id="submit-provider" class="py-20 md:py-24 bg-surface-container-low border-t border-outline-variant/10 scroll-mt-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                    <!-- Editorial Left Column -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-200">
+                            <span class="material-symbols-outlined text-sm">verified</span>
+                            Free Verified Directory Listing
+                        </span>
+                        <h2 class="text-3xl md:text-4xl font-headline font-extrabold tracking-tight text-on-surface leading-tight">
+                            List or Verify Your Firm
+                        </h2>
+                        <div class="horizon-line"></div>
+                        <p class="text-secondary text-base leading-relaxed">
+                            Standard verified listings are <strong class="text-on-surface">free</strong> for licensed captive insurance service providers serving Canadian or international captive structures.
+                        </p>
+                        <p class="text-secondary text-sm leading-relaxed">
+                            Looking for category prominence or placement on high-intent domicile profiles? <strong class="text-on-surface">Featured Partner</strong> and <strong class="text-on-surface">Domicile Sponsorship</strong> placements are available upon request.
+                        </p>
+
+                        <div class="bg-inverse-surface text-inverse-on-surface rounded-2xl p-6 space-y-4 shadow-sm">
+                            <div class="text-xs font-label uppercase tracking-widest text-emerald-300 font-semibold">What You Receive</div>
+                            <ul class="space-y-3 text-sm text-secondary-fixed-dim">
+                                <li class="flex items-start gap-2.5">
+                                    <span class="material-symbols-outlined text-emerald-300 text-base mt-0.5 shrink-0">check_circle</span>
+                                    <span><strong class="text-white">Verified Badge</strong> once regulatory registration or professional standing is confirmed.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="material-symbols-outlined text-emerald-300 text-base mt-0.5 shrink-0">check_circle</span>
+                                    <span><strong class="text-white">Direct Discovery</strong> by CFOs and risk managers evaluating feasibility, formation, and management.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5">
+                                    <span class="material-symbols-outlined text-emerald-300 text-base mt-0.5 shrink-0">check_circle</span>
+                                    <span><strong class="text-white">Optional Sponsorship</strong> for Featured Partner cards and specific domicile profile placements.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Submission Form Card -->
+                    <div class="lg:col-span-7">
+                        <div id="provider-form-card" class="bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/15 overflow-hidden">
+                            <div class="bg-inverse-surface text-inverse-on-surface px-6 md:px-8 py-4 flex flex-wrap items-center justify-between gap-2">
+                                <div class="text-sm font-bold tracking-tight">Service Provider Verification Application</div>
+                                <span id="sp-prefill-badge" class="hidden text-[0.7rem] font-semibold bg-emerald-500/20 text-emerald-200 px-2.5 py-1 rounded border border-emerald-400/30"></span>
+                            </div>
+
+                            <form id="provider-submission-form" class="p-6 md:p-8 space-y-5" novalidate>
+                                <div id="sp-form-error" class="hidden rounded-xl bg-red-50 border border-red-200 px-4 py-3 text-xs sm:text-sm text-red-800 font-medium" role="alert"></div>
+
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="sp-firm-name" class="block text-xs font-label font-semibold uppercase tracking-wider text-on-surface mb-1.5">Firm Name <span class="text-primary">*</span></label>
+                                        <input type="text" id="sp-firm-name" name="firm_name" required autocomplete="organization"
+                                            placeholder="e.g., Pacific Captive Management Ltd."
+                                            class="w-full px-4 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm text-on-surface placeholder:text-secondary/60 focus:border-primary focus:ring-1 focus:ring-primary" />
+                                    </div>
+                                    <div>
+                                        <label for="sp-category" class="block text-xs font-label font-semibold uppercase tracking-wider text-on-surface mb-1.5">Service Category <span class="text-primary">*</span></label>
+                                        <select id="sp-category" name="service_category" required
+                                            class="w-full px-4 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                                            <option value="">Select a category...</option>
+                                            <option value="Captive Manager">Captive Manager</option>
+                                            <option value="Legal & Tax Counsel">Legal &amp; Tax Counsel</option>
+                                            <option value="Actuarial & Feasibility">Actuarial &amp; Feasibility</option>
+                                            <option value="Independent Auditor">Independent Auditor</option>
+                                            <option value="Fronting Carrier">Fronting Carrier</option>
+                                            <option value="Banking & Asset Management">Banking &amp; Asset Management</option>
+                                            <option value="Other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="sp-contact-name" class="block text-xs font-label font-semibold uppercase tracking-wider text-on-surface mb-1.5">Primary Contact Name <span class="text-primary">*</span></label>
+                                        <input type="text" id="sp-contact-name" name="contact_name" required autocomplete="name"
+                                            placeholder="Full name &amp; title"
+                                            class="w-full px-4 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm text-on-surface placeholder:text-secondary/60 focus:border-primary focus:ring-1 focus:ring-primary" />
+                                    </div>
+                                    <div>
+                                        <label for="sp-email" class="block text-xs font-label font-semibold uppercase tracking-wider text-on-surface mb-1.5">Corporate Email <span class="text-primary">*</span></label>
+                                        <input type="email" id="sp-email" name="corporate_email" required autocomplete="email"
+                                            placeholder="name@yourfirm.com"
+                                            class="w-full px-4 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm text-on-surface placeholder:text-secondary/60 focus:border-primary focus:ring-1 focus:ring-primary" />
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                    <div>
+                                        <label for="sp-website" class="block text-xs font-label font-semibold uppercase tracking-wider text-on-surface mb-1.5">Website URL <span class="text-primary">*</span></label>
+                                        <input type="url" id="sp-website" name="website_url" required autocomplete="url"
+                                            placeholder="https://yourfirm.com"
+                                            class="w-full px-4 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm text-on-surface placeholder:text-secondary/60 focus:border-primary focus:ring-1 focus:ring-primary" />
+                                    </div>
+                                    <div>
+                                        <label for="sp-license" class="block text-xs font-label font-semibold uppercase tracking-wider text-on-surface mb-1.5">Regulatory License / Registration # <span class="text-secondary font-normal normal-case">(optional)</span></label>
+                                        <input type="text" id="sp-license" name="license_number"
+                                            placeholder="e.g., BCFSA / BMA / CIMA license ID"
+                                            class="w-full px-4 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm text-on-surface placeholder:text-secondary/60 focus:border-primary focus:ring-1 focus:ring-primary" />
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label for="sp-domiciles" class="block text-xs font-label font-semibold uppercase tracking-wider text-on-surface mb-1.5">Active Domiciles Served <span class="text-primary">*</span></label>
+                                    <input type="text" id="sp-domiciles" name="active_domiciles" required
+                                        placeholder="e.g., British Columbia, Alberta, Barbados, Bermuda, Cayman Islands"
+                                        class="w-full px-4 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm text-on-surface placeholder:text-secondary/60 focus:border-primary focus:ring-1 focus:ring-primary" />
+                                    <p class="text-[0.7rem] text-secondary mt-1">Comma-separated list of jurisdictions where your firm actively serves captive clients.</p>
+                                </div>
+
+                                <div>
+                                    <div class="flex items-center justify-between mb-1.5">
+                                        <label for="sp-description" class="block text-xs font-label font-semibold uppercase tracking-wider text-on-surface">Brief Firm Description <span class="text-secondary font-normal normal-case">(max 300 chars)</span></label>
+                                        <span id="sp-desc-count" class="text-[0.7rem] font-medium text-secondary">0 / 300</span>
+                                    </div>
+                                    <textarea id="sp-description" name="firm_description" rows="3" maxlength="300"
+                                        placeholder="Summarize your captive practice, key specialties, and Canadian parent experience..."
+                                        class="w-full px-4 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm text-on-surface placeholder:text-secondary/60 focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+                                </div>
+
+                                <div class="rounded-xl bg-surface-container-low border border-outline-variant/20 p-4">
+                                    <label for="sp-sponsorship" class="flex items-start gap-3 cursor-pointer select-none">
+                                        <input type="checkbox" id="sp-sponsorship" name="sponsorship_interest"
+                                            class="mt-0.5 h-4 w-4 rounded border-outline-variant/40 text-primary focus:ring-primary" />
+                                        <span class="text-sm text-on-surface font-medium leading-snug">
+                                            I&rsquo;m interested in Featured Partner / Domicile Page Sponsorship opportunities
+                                            <span class="block text-xs text-secondary font-normal mt-0.5">We&rsquo;ll follow up with placement availability and editorial guidelines.</span>
+                                        </span>
+                                    </label>
+                                </div>
+
+                                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                                    <p class="text-xs text-secondary">
+                                        Submissions are reviewed by our editorial team before publication.
+                                    </p>
+                                    <button type="submit" id="sp-submit-btn"
+                                        class="bg-primary text-on-primary px-7 py-3.5 rounded-xl font-bold text-sm hover:opacity-90 transition-all inline-flex items-center justify-center gap-2 shrink-0 shadow-sm">
+                                        <span>Submit for Verification</span>
+                                        <span class="material-symbols-outlined text-base">arrow_forward</span>
+                                    </button>
+                                </div>
+                            </form>
+
+                            <!-- Inline Confirmation State -->
+                            <div id="sp-confirmation" class="hidden p-8 md:p-10 text-center space-y-4">
+                                <div class="w-14 h-14 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-700 mx-auto flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-3xl">verified</span>
+                                </div>
+                                <h3 class="text-2xl font-headline font-bold text-on-surface">Verification Request Received</h3>
+                                <p id="sp-confirmation-summary" class="text-sm text-secondary max-w-lg mx-auto leading-relaxed"></p>
+                                <div id="sp-confirmation-sponsorship" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200">
+                                    <span class="material-symbols-outlined text-sm">workspace_premium</span>
+                                    Flagged for Featured Partner / Domicile Sponsorship follow-up
+                                </div>
+                                <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+                                    <button type="button" id="sp-submit-another"
+                                        class="px-5 py-2.5 rounded-xl border border-outline-variant/30 text-sm font-semibold text-on-surface hover:border-primary/40 hover:text-primary transition-colors">
+                                        Submit Another Firm
+                                    </button>
+                                    <a href="mailto:hello@canadiancaptive.com?subject=Service%20Provider%20Verification%20Credentials"
+                                        class="text-xs font-semibold text-primary hover:underline">
+                                        Email supporting credentials to hello@canadiancaptive.com
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
@@ -456,6 +622,158 @@ ${buildFooter()}
 
             filterProviders();
         }
+
+        // --- Service Provider Verification Form & Domicile Pre-fill ---
+        (function () {
+            var form = document.getElementById('provider-submission-form');
+            if (!form) return;
+
+            var domicilesInput = document.getElementById('sp-domiciles');
+            var prefillBadge = document.getElementById('sp-prefill-badge');
+            var descInput = document.getElementById('sp-description');
+            var descCount = document.getElementById('sp-desc-count');
+            var errorBox = document.getElementById('sp-form-error');
+            var submitBtn = document.getElementById('sp-submit-btn');
+            var confirmationBox = document.getElementById('sp-confirmation');
+            var confirmationSummary = document.getElementById('sp-confirmation-summary');
+            var confirmationSponsorship = document.getElementById('sp-confirmation-sponsorship');
+            var submitAnotherBtn = document.getElementById('sp-submit-another');
+
+            // Auto-prefill Active Domiciles Served from ?domicile=...
+            try {
+                var params = new URLSearchParams(window.location.search);
+                var prefillDomicile = (params.get('domicile') || '').trim();
+                if (prefillDomicile && domicilesInput && !domicilesInput.value) {
+                    domicilesInput.value = prefillDomicile;
+                    if (prefillBadge) {
+                        prefillBadge.textContent = 'Pre-filled: ' + prefillDomicile;
+                        prefillBadge.classList.remove('hidden');
+                    }
+                }
+            } catch (e) {
+                // Ignore malformed query string
+            }
+
+            // Live character counter for description
+            if (descInput && descCount) {
+                descInput.addEventListener('input', function () {
+                    descCount.textContent = descInput.value.length + ' / 300';
+                });
+            }
+
+            function showError(msg) {
+                if (!errorBox) return;
+                errorBox.textContent = msg;
+                errorBox.classList.remove('hidden');
+            }
+
+            function clearError() {
+                if (!errorBox) return;
+                errorBox.textContent = '';
+                errorBox.classList.add('hidden');
+            }
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                clearError();
+
+                var firmName = (document.getElementById('sp-firm-name').value || '').trim();
+                var category = (document.getElementById('sp-category').value || '').trim();
+                var contactName = (document.getElementById('sp-contact-name').value || '').trim();
+                var email = (document.getElementById('sp-email').value || '').trim();
+                var website = (document.getElementById('sp-website').value || '').trim();
+                var domicilesServed = (domicilesInput.value || '').trim();
+                var licenseNumber = (document.getElementById('sp-license').value || '').trim();
+                var description = (descInput.value || '').trim();
+                var sponsorshipChecked = Boolean(document.getElementById('sp-sponsorship').checked);
+
+                if (!firmName || !category || !contactName || !email || !website || !domicilesServed) {
+                    showError('Please complete all required fields marked with *.');
+                    return;
+                }
+                if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) {
+                    showError('Please enter a valid corporate email address.');
+                    return;
+                }
+                if (!/^https?:\\/\\//i.test(website)) {
+                    website = 'https://' + website;
+                    document.getElementById('sp-website').value = website;
+                }
+                if (description.length > 300) {
+                    showError('Brief Firm Description must be 300 characters or fewer.');
+                    return;
+                }
+
+                if (submitBtn) {
+                    submitBtn.disabled = true;
+                    submitBtn.classList.add('opacity-70', 'cursor-wait');
+                }
+
+                var subjectTag = sponsorshipChecked
+                    ? 'Service Provider Verification [Sponsorship Inquiry]: ' + firmName
+                    : 'Service Provider Verification: ' + firmName;
+
+                var payload = {
+                    _subject: subjectTag,
+                    submission_type: 'Service Provider Verification',
+                    sponsorship_interest: sponsorshipChecked ? 'Yes - Featured Partner / Domicile Sponsorship' : 'No - Standard Free Verified Listing',
+                    firm_name: firmName,
+                    service_category: category,
+                    contact_name: contactName,
+                    corporate_email: email,
+                    website_url: website,
+                    active_domiciles: domicilesServed,
+                    license_number: licenseNumber || 'Not provided',
+                    firm_description: description || 'Not provided'
+                };
+
+                function showConfirmation() {
+                    form.classList.add('hidden');
+                    if (confirmationSummary) {
+                        confirmationSummary.textContent = 'Thank you, ' + contactName + '. We have received the verification request for ' + firmName + ' (' + category + ' — ' + domicilesServed + '). Our editorial team will review your details and follow up at ' + email + '.';
+                    }
+                    if (confirmationSponsorship) {
+                        confirmationSponsorship.classList.toggle('hidden', !sponsorshipChecked);
+                    }
+                    if (confirmationBox) {
+                        confirmationBox.classList.remove('hidden');
+                    }
+                }
+
+                try {
+                    fetch('https://formsubmit.co/ajax/hello@canadiancaptive.com', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                        body: JSON.stringify(payload)
+                    }).then(function () {
+                        showConfirmation();
+                    }).catch(function () {
+                        showConfirmation();
+                    }).finally(function () {
+                        if (submitBtn) {
+                            submitBtn.disabled = false;
+                            submitBtn.classList.remove('opacity-70', 'cursor-wait');
+                        }
+                    });
+                } catch (err) {
+                    showConfirmation();
+                    if (submitBtn) {
+                        submitBtn.disabled = false;
+                        submitBtn.classList.remove('opacity-70', 'cursor-wait');
+                    }
+                }
+            });
+
+            if (submitAnotherBtn) {
+                submitAnotherBtn.addEventListener('click', function () {
+                    form.reset();
+                    if (descCount) descCount.textContent = '0 / 300';
+                    clearError();
+                    if (confirmationBox) confirmationBox.classList.add('hidden');
+                    form.classList.remove('hidden');
+                });
+            }
+        })();
     </script>
 </body>
 </html>`;

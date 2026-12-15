@@ -79,6 +79,10 @@ for (const d of domiciles) {
     if (d.last_verified && !html.includes(`Regulator / Statute Verified: ${d.last_verified}`)) {
         errors.push(`Missing Regulator / Statute Verified badge: ${d.slug}`);
     }
+    const expectedSpHref = `../service-providers.html?domicile=${encodeURIComponent(d.name)}#submit-provider`;
+    if (!html.includes(`href="${expectedSpHref}"`)) {
+        errors.push(`Missing service provider CTA link in ${d.slug}: expected ${expectedSpHref}`);
+    }
     const graph = checkJsonLd(fp, d.last_verified);
     if (graph && !graph.some(n => n['@type'] === 'Dataset')) {
         errors.push(`Missing Dataset in JSON-LD: ${d.slug}`);
@@ -219,7 +223,45 @@ if (!fs.existsSync(auditPath)) {
     checkHtmlLinks(auditPath);
 }
 
-// 5. Verify sitemap.xml
+// 5. Verify service-providers.html submission & verification flow
+const spPath = path.join(ROOT, 'service-providers.html');
+if (!fs.existsSync(spPath)) {
+    errors.push('Missing service-providers.html');
+} else {
+    const spHtml = fs.readFileSync(spPath, 'utf8');
+    const spRequiredTokens = [
+        'id="submit-provider"',
+        'id="provider-submission-form"',
+        'id="sp-firm-name"',
+        'id="sp-category"',
+        'id="sp-contact-name"',
+        'id="sp-email"',
+        'id="sp-website"',
+        'id="sp-domiciles"',
+        'id="sp-license"',
+        'id="sp-description"',
+        'id="sp-sponsorship"',
+        'https://formsubmit.co/ajax/hello@canadiancaptive.com',
+        'Service Provider Verification'
+    ];
+    for (const token of spRequiredTokens) {
+        if (!spHtml.includes(token)) errors.push(`service-providers.html missing ${token}`);
+    }
+    const spScripts = [...spHtml.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+    const spFormScript = spScripts.find(m => m[1].includes('provider-submission-form'));
+    if (!spFormScript) {
+        errors.push('service-providers.html missing inline submission script');
+    } else {
+        try {
+            new Function(spFormScript[1]);
+        } catch (e) {
+            errors.push(`Syntax error in service-providers.html inline script: ${e.message}`);
+        }
+    }
+    checkHtmlLinks(spPath);
+}
+
+// 6. Verify sitemap.xml
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 if (!sitemap.includes(`https://canadiancaptive.com/${auditFile}`)) {
     errors.push(`sitemap.xml missing ${auditFile}`);
