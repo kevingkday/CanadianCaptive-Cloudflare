@@ -1,5 +1,28 @@
 [
   {
+    "slug": "amphora-captive-insurance-managers",
+    "firm_name": "Amphora Captive Insurance Managers Limited",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Barbados"
+    ],
+    "headquarters": "Amphora House, Warleigh, St. Peter BB26020, Barbados",
+    "website": "https://amphorafinancialgroup.com/captive/",
+    "captive_practice_url": "https://amphorafinancialgroup.com/captive/",
+    "contact_email": "info@amphoragroup.bb",
+    "phone": "246 421 7674",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Amphora Captive Insurance Managers Limited states that it provides captive insurance management from St. Peter, Barbados. The Financial Services Commission lists it as a Class 3 management company as at 30 November 2026.",
+    "source_urls": [
+      "https://amphorafinancialgroup.com/captive/",
+      "https://amphorafinancialgroup.com/captive/contact/",
+      "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
     "slug": "aon-reed-stenhouse",
     "firm_name": "Aon Reed Stenhouse Inc.",
     "category": "Captive Manager",
@@ -8,7 +31,10 @@
     ],
     "domiciles_served": [
       "Alberta",
-      "British Columbia"
+      "British Columbia",
+      "Barbados",
+      "Bermuda",
+      "Cayman Islands"
     ],
     "headquarters": null,
     "website": "https://www.aon.com",
@@ -20,7 +46,84 @@
     "description": "Aon Reed Stenhouse Inc. states that a dedicated national team in Canada provides captive feasibility studies, including actuarial assessment, and describes Aon as a captive manager.",
     "source_urls": [
       "https://www.aon.com/getmedia/496379b2-fb62-4238-9f4a-d9856021f20e/AGRC_Alternative-Risk-Financing_2025-1.pdf",
-      "https://www.aon.com/canada/products-services/risk/specialty/marine.jsp"
+      "https://www.aon.com/canada/products-services/risk/specialty/marine.jsp",
+      "https://www.aon.com/barbados/default.jsp",
+      "https://www.aon.com/bermuda/default.jsp",
+      "https://www.aon.com/caymanislands/default.jsp",
+      "https://www.aon.com/about-aon/entities/non-us-entities",
+      "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf",
+      "https://www.bma.bm/regulated-entities",
+      "https://www.cima.ky/upimages/commonfiles/FullListofInsuranceLicenseesbyLicenceTypeQ42022_1675280279.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "appleby",
+    "firm_name": "Appleby",
+    "category": "Legal & Tax Counsel",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Bermuda",
+      "Cayman Islands"
+    ],
+    "headquarters": null,
+    "website": "https://www.applebyglobal.com/",
+    "captive_practice_url": "https://www.applebyglobal.com/services/corporate/insurance-reinsurance/",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Appleby states that it advises on captive and rent-a-captive programmes. Its Cayman Islands note covers CIMA licensing, and a February 2026 Bermuda note covers advice through the captive lifecycle.",
+    "source_urls": [
+      "https://www.applebyglobal.com/services/corporate/insurance-reinsurance/",
+      "https://www.applebyglobal.com/publications/captive-insurance-companies-in-the-cayman-islands/",
+      "https://www.applebyglobal.com/publications/bermuda-monetary-authority-2026-business-plan-overview-expertise-insurance-captives/"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "artex-risk-solutions",
+    "firm_name": "Artex Risk Solutions",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Bermuda"
+    ],
+    "headquarters": "Wessex House, 45 Reid Street, Hamilton HM 12, Bermuda",
+    "website": "https://www.artexrisk.com/",
+    "captive_practice_url": "https://www.artexrisk.com/locations/",
+    "contact_email": null,
+    "phone": "+1 441 292 7505",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Artex Risk Solutions publishes captive insurance management services and lists a Hamilton office. The Bermuda Monetary Authority registers Artex Risk Solutions (Bermuda) Ltd. as an insurance manager.",
+    "source_urls": [
+      "https://www.artexrisk.com/",
+      "https://www.artexrisk.com/locations/",
+      "https://www.bma.bm/regulated-entities"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "atlantic-security",
+    "firm_name": "Atlantic Security Limited",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Bermuda"
+    ],
+    "headquarters": "Windsor Place, 22 Queen Street, Hamilton HM 11, Bermuda",
+    "website": "https://www.asl.bm/",
+    "captive_practice_url": "https://www.asl.bm/contact/",
+    "contact_email": "info@asl.bm",
+    "phone": "+1 (441) 295-5425",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Atlantic Security Limited states that it provides captive management and rent-a-captive services in Bermuda. The Bermuda Monetary Authority register lists it as an insurance manager.",
+    "source_urls": [
+      "https://www.asl.bm/",
+      "https://www.asl.bm/contact/",
+      "https://www.bma.bm/regulated-entities"
     ],
     "last_verified": "2026-12-15"
   },
@@ -67,6 +170,75 @@
       "https://www.blg.com/en/insights/2025/12/captive-insurance-in-alberta",
       "https://www.blg.com/en/people/d/dacosta-rick",
       "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "centurion-assurance-services",
+    "firm_name": "Centurion Assurance Services Ltd.",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Barbados"
+    ],
+    "headquarters": "Carleton Court, High Street, Bridgetown, St. Michael, BB11128, Barbados",
+    "website": "https://centurionassurance.com/",
+    "captive_practice_url": "https://centurionassurance.com/services/",
+    "contact_email": null,
+    "phone": "+1 (246) 537-0102",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Centurion Assurance Services Ltd. states that it provides captive management in Barbados for Class 1 and Class 2 licensees. The FSC lists it as a Class 3 management company as at 30 November 2026.",
+    "source_urls": [
+      "https://centurionassurance.com/",
+      "https://centurionassurance.com/services/",
+      "https://centurionassurance.com/contact/",
+      "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "conyers",
+    "firm_name": "Conyers",
+    "category": "Legal & Tax Counsel",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Bermuda",
+      "Cayman Islands"
+    ],
+    "headquarters": null,
+    "website": "https://www.conyers.com/",
+    "captive_practice_url": "https://www.conyers.com/services/legal-services/insurance-reinsurance/",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Conyers states that it advises on the laws of Bermuda and the Cayman Islands, including insurance, reinsurance, and captives.",
+    "source_urls": [
+      "https://www.conyers.com/services/legal-services/insurance-reinsurance/"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "csi-international-underwriting",
+    "firm_name": "CSI International Underwriting (Cayman) Limited",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Cayman Islands"
+    ],
+    "headquarters": "Athena Tower, 6th Floor, 71 Fort Street, P.O. Box 1392, Grand Cayman KY1-1110, Cayman Islands",
+    "website": "https://csi.ky/",
+    "captive_practice_url": "https://csi.ky/contact/",
+    "contact_email": "csi@csi.ky",
+    "phone": "+1 (345) 949-7322",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "CSI International Underwriting (Cayman) Limited publishes a Cayman Islands office and a captive insurance guide. CIMA's 31 December 2022 licensee list records the company as an insurance manager.",
+    "source_urls": [
+      "https://csi.ky/",
+      "https://csi.ky/contact/",
+      "https://www.cima.ky/upimages/commonfiles/FullListofInsuranceLicenseesbyLicenceTypeQ42022_1675280279.pdf"
     ],
     "last_verified": "2026-12-15"
   },
@@ -120,7 +292,8 @@
     "category": "Captive Manager",
     "secondary_categories": [],
     "domiciles_served": [
-      "Alberta"
+      "Alberta",
+      "Barbados"
     ],
     "headquarters": "Bow Valley Square II, 205 5th Ave SW, Suite 3300, Calgary, AB, Canada T2P 2V7",
     "website": "https://dgmfinancialgroup.com/",
@@ -134,7 +307,8 @@
       "https://dgmfinancialgroup.com/barbados-captivemanager-forms-alberta-company/",
       "https://dgmfinancialgroup.com/contact-us/",
       "https://dgmfinancialgroup.com/our-services/",
-      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf"
+      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf",
+      "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf"
     ],
     "last_verified": "2026-12-15"
   },
@@ -162,12 +336,58 @@
     "last_verified": "2026-12-15"
   },
   {
+    "slug": "global-captive-management",
+    "firm_name": "Global Captive Management Ltd.",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Cayman Islands"
+    ],
+    "headquarters": null,
+    "website": "https://global.ky/",
+    "captive_practice_url": "https://global.ky/about-us/",
+    "contact_email": "info@global.ky",
+    "phone": "+1 (345) 949-7966",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Global Captive Management Ltd. states that it is a Cayman Islands captive manager providing formation, licensing, and ongoing management. CIMA's 31 December 2022 licensee list names the company as an insurance manager.",
+    "source_urls": [
+      "https://global.ky/about-us/",
+      "https://global.ky/contact-us/",
+      "https://www.cima.ky/upimages/commonfiles/FullListofInsuranceLicenseesbyLicenceTypeQ42022_1675280279.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "granite-management",
+    "firm_name": "Granite Management Limited",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Bermuda"
+    ],
+    "headquarters": "29 Richmond Road, P.O. Box HM2014, Hamilton HMHX, Bermuda",
+    "website": "https://www.granite.bm/",
+    "captive_practice_url": "https://www.granite.bm/",
+    "contact_email": "info@granite.bm",
+    "phone": "+1 441 292 0773",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Granite Management Limited states that it provides captive management in Bermuda, including employee-benefits captives. The Bermuda Monetary Authority register lists it as an insurance manager.",
+    "source_urls": [
+      "https://www.granite.bm/",
+      "https://www.bma.bm/regulated-entities"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
     "slug": "great-pacific-management-services",
     "firm_name": "Great Pacific Management Services Ltd.",
     "category": "Captive Manager",
     "secondary_categories": [],
     "domiciles_served": [
-      "Alberta"
+      "Alberta",
+      "Barbados"
     ],
     "headquarters": "Suite 501, 326-11th Avenue SW, Calgary, Alberta T2R 0C5, Canada",
     "website": "https://www.greatpacificgroup.com/",
@@ -179,7 +399,56 @@
     "description": "Great Pacific Management Services Ltd. states that its Alberta company, opened in 2024, provides captive management, administration, and regulatory compliance. Alberta's licensed-insurer list names the firm as attorney for service for captive insurers.",
     "source_urls": [
       "https://www.greatpacificgroup.com/alberta/",
-      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf"
+      "https://www.alberta.ca/system/files/custom_downloaded_images/insurance-companies-licensed-alberta.pdf",
+      "https://www.greatpacificgroup.com/barbados/",
+      "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "independent-management",
+    "firm_name": "Independent Management Ltd.",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Bermuda"
+    ],
+    "headquarters": "The Penthouse, 5 Reid Street, Hamilton HM 11, Bermuda",
+    "website": "https://iml.bm/",
+    "captive_practice_url": "https://iml.bm/contact-us/",
+    "contact_email": "info@iml.bm",
+    "phone": "(441) 295 2144",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Independent Management Ltd. states that it provides captive insurance management in Bermuda. The Bermuda Monetary Authority register lists it as an insurance manager at 5 Reid Street, Hamilton.",
+    "source_urls": [
+      "https://iml.bm/",
+      "https://iml.bm/contact-us/",
+      "https://www.bma.bm/regulated-entities"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "kensington-management-group",
+    "firm_name": "Kensington Management Group, Ltd.",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Cayman Islands"
+    ],
+    "headquarters": "Kensington House, Dr. Roy's Drive, George Town, P.O. Box 10027, Grand Cayman KY1-1001, Cayman Islands",
+    "website": "https://www.kensingtonmanagement.ky/",
+    "captive_practice_url": "https://www.kensingtonmanagement.ky/introduction",
+    "contact_email": "info@kensington.ky",
+    "phone": "+1 (345) 946-2100",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Kensington Management Group, Ltd. states that it is a Cayman Islands insurance manager, licensed in 1999, and that it manages member-owned group captives. CIMA's December 2022 list names the firm.",
+    "source_urls": [
+      "https://www.kensingtonmanagement.ky/",
+      "https://www.kensingtonmanagement.ky/introduction",
+      "https://www.kensingtonmanagement.ky/contact",
+      "https://www.cima.ky/upimages/commonfiles/FullListofInsuranceLicenseesbyLicenceTypeQ42022_1675280279.pdf"
     ],
     "last_verified": "2026-12-15"
   },
@@ -206,13 +475,37 @@
     "last_verified": "2026-12-15"
   },
   {
+    "slug": "maples-group",
+    "firm_name": "Maples Group",
+    "category": "Legal & Tax Counsel",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Cayman Islands"
+    ],
+    "headquarters": null,
+    "website": "https://maples.com/",
+    "captive_practice_url": "https://maples.com/services/legal-services/insurance",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "The Maples Group states that its insurance lawyers advise on Cayman Islands law, including captive insurance and the licensing of insurers, insurance managers, and brokers.",
+    "source_urls": [
+      "https://maples.com/services/legal-services/insurance"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
     "slug": "marsh-captive-solutions",
     "firm_name": "Marsh",
     "category": "Captive Manager",
     "secondary_categories": [],
     "domiciles_served": [
       "Alberta",
-      "British Columbia"
+      "British Columbia",
+      "Barbados",
+      "Bermuda",
+      "Cayman Islands"
     ],
     "headquarters": null,
     "website": "https://www.marsh.com",
@@ -223,7 +516,11 @@
     "canadian_parent_experience": true,
     "description": "Marsh's captive insurance page describes captive management from feasibility through day-to-day operations and identifies a Regional Leader, US and Canada, Captive Solutions.",
     "source_urls": [
-      "https://www.marsh.com/en/services/captive-insurance.html"
+      "https://www.marsh.com/en/services/captive-insurance.html",
+      "https://www.marsh.com/en/corp/compliance2/privacy-statement/bcr-entities.html",
+      "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf",
+      "https://www.bma.bm/regulated-entities",
+      "https://www.cima.ky/upimages/commonfiles/FullListofInsuranceLicenseesbyLicenceTypeQ42022_1675280279.pdf"
     ],
     "last_verified": "2026-12-15"
   },
@@ -280,7 +577,10 @@
     "secondary_categories": [],
     "domiciles_served": [
       "Alberta",
-      "British Columbia"
+      "British Columbia",
+      "Barbados",
+      "Bermuda",
+      "Cayman Islands"
     ],
     "headquarters": null,
     "website": "https://www.strategicrisks.com/",
@@ -291,7 +591,58 @@
     "canadian_parent_experience": true,
     "description": "Strategic Risk Solutions states that it manages captive insurers and has operations in Canada. Its Canada domicile note lists British Columbia and Alberta as captive domiciles.",
     "source_urls": [
-      "https://www.strategicrisks.com/wp-content/uploads/2025/05/SRS-DomicileFlyer-Canada.pdf"
+      "https://www.strategicrisks.com/wp-content/uploads/2025/05/SRS-DomicileFlyer-Canada.pdf",
+      "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf",
+      "https://www.bma.bm/regulated-entities",
+      "https://www.cima.ky/upimages/commonfiles/FullListofInsuranceLicenseesbyLicenceTypeQ42022_1675280279.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "usa-risk-group",
+    "firm_name": "USA Risk Group",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Barbados",
+      "Cayman Islands"
+    ],
+    "headquarters": "Cayman Islands: 5th Floor, Queensgate House, 113 South Church Street, KY1-1102; Barbados: 6th Floor, CGI Tower, Warrens, BB22026",
+    "website": "https://usariskgroup.com/",
+    "captive_practice_url": "https://usariskgroup.com/contact/",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "USA Risk Group states that it manages captive insurers and lists offices in the Cayman Islands and Barbados. The FSC lists Usa Risk Group (Barbados) Ltd. as a Class 3 management company as at 30 November 2026.",
+    "source_urls": [
+      "https://usariskgroup.com/",
+      "https://usariskgroup.com/contact/",
+      "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf",
+      "https://www.cima.ky/upimages/commonfiles/FullListofInsuranceLicenseesbyLicenceTypeQ42022_1675280279.pdf"
+    ],
+    "last_verified": "2026-12-15"
+  },
+  {
+    "slug": "windward-management",
+    "firm_name": "Windward Management Ltd.",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Bermuda"
+    ],
+    "headquarters": "c/o Kane Solutions Limited, Cumberland House, 1 Victoria Street, Hamilton HM11, Bermuda",
+    "website": "https://www.windward.bm/",
+    "captive_practice_url": "https://www.windward.bm/main",
+    "contact_email": null,
+    "phone": "+1-441-296-3777",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Windward Management Ltd. states that it is a licensed Bermuda insurance manager providing underwriting, claims, accounting, and principal-representative services. The BMA register lists it as an insurance manager.",
+    "source_urls": [
+      "https://www.windward.bm/",
+      "https://www.windward.bm/main",
+      "https://www.bma.bm/regulated-entities"
     ],
     "last_verified": "2026-12-15"
   }
