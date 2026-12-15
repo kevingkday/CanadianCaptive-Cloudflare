@@ -6,9 +6,13 @@
  *   2. A domiciles directory page (domiciles.html) listing all domiciles
  *   3. Updated sitemap.xml with all static + domicile pages
  *   4. Synchronized dynamic domicile counts across root HTML pages
+ *   5. service-providers.html and the domicile "Service providers" sections
+ *      (via scripts/generate-service-providers.js)
  * 
  * Usage:  node scripts/generate-domiciles.js
- * Run weekly (or whenever domiciles.json is updated) to regenerate pages.
+ * Run weekly (or whenever domiciles.json or service-providers.json is updated) to regenerate pages.
+ * To rebuild only the service-provider directory and domicile sections:
+ *   node scripts/generate-service-providers.js
  */
 
 const fs = require('fs');
@@ -1992,13 +1996,6 @@ function updateDynamicCountsAcrossSite(totalCount) {
             .replace(/Browse All \d+\+? Domiciles/g, `Browse All ${totalCount} Domiciles`)
             .replace(/across \d+\+? global domiciles/g, `across ${totalCount} global domiciles`)
             .replace(/Explore \d+\+? captive insurance domiciles/g, `Explore ${totalCount} captive insurance domiciles`);
-        if (path.basename(filePath) === 'generate-service-providers.js') {
-            const spNav = buildNav('', 'service-providers', totalCount);
-            updated = updated.replace(
-                /function buildNav\(\) \{[\s\S]*?\n\}/,
-                `function buildNav() {\n    return \`${spNav}\`;\n}`
-            );
-        }
         if (updated !== original) {
             fs.writeFileSync(filePath, updated, 'utf-8');
             console.log(`  ✓ Synced dynamic count (${totalCount}) in ${path.relative(ROOT, filePath)}`);
@@ -2023,6 +2020,8 @@ const SHARED_HELPERS = {
     SCREENER_REGIONS,
     DOMAIN
 };
+
+module.exports = SHARED_HELPERS;
 
 if (require.main === module) {
     console.log('Reading domicile data...');
@@ -2059,8 +2058,7 @@ if (require.main === module) {
     // Generate sitemap.xml and sync dynamic counts across static pages
     generateSitemap(domiciles);
     updateDynamicCountsAcrossSite(domiciles.length);
+    require('./generate-service-providers').generateAll();
 
-    console.log(`\nDone! Generated ${domiciles.length} domicile pages, ${generatedComparisons.length} comparison pages, 1 audit report, 1 directory page, and sitemap.xml.`);
+    console.log(`\nDone! Generated ${domiciles.length} domicile pages, ${generatedComparisons.length} comparison pages, 1 audit report, 1 directory page, sitemap.xml, and the service-provider directory.`);
 }
-
-module.exports = SHARED_HELPERS;

@@ -156,11 +156,15 @@ const server = http.createServer((req, res) => {
         req.on('end', () => {
             try {
                 const payload = JSON.parse(body);
-                if (!payload.id || !payload.name || !payload.category) {
+                const slug = payload.slug || payload.id;
+                const firmName = payload.firm_name || payload.name;
+                if (!slug || !firmName || !payload.category) {
                     res.writeHead(400, { 'Content-Type': 'application/json' });
-                    res.end(JSON.stringify({ error: 'ID, Name, and Category are required' }));
+                    res.end(JSON.stringify({ error: 'Slug, firm name, and category are required' }));
                     return;
                 }
+                payload.slug = slug;
+                payload.firm_name = firmName;
 
                 fs.readFile(PROVIDERS_DATA_FILE, 'utf8', (err, data) => {
                     if (err) {
@@ -170,16 +174,22 @@ const server = http.createServer((req, res) => {
                     }
 
                     let providers = JSON.parse(data);
-                    const idx = providers.findIndex(p => p.id === payload.id);
+                    const idx = providers.findIndex(p => (p.slug || p.id) === payload.slug);
                     
                     if (idx === -1) {
                         providers.push(payload);
                     } else {
-                        providers[idx] = { ...providers[idx], ...payload };
+                        const current = providers[idx];
+                        providers[idx] = {
+                            ...current,
+                            ...payload,
+                            domiciles_served: payload.domiciles_served || current.domiciles_served || [],
+                            secondary_categories: payload.secondary_categories || current.secondary_categories || [],
+                            source_urls: payload.source_urls || current.source_urls || []
+                        };
                     }
 
-                    // Sort alphabetically by name
-                    providers.sort((a, b) => a.name.localeCompare(b.name));
+                    providers.sort((a, b) => (a.firm_name || a.name || '').localeCompare(b.firm_name || b.name || ''));
 
                     fs.writeFile(PROVIDERS_DATA_FILE, JSON.stringify(providers, null, 2), 'utf8', err => {
                         if (err) {
@@ -554,11 +564,11 @@ function getAdminHtml() {
                             <label class="block text-sm font-semibold text-slate-700 mb-2">Specialty Category *</label>
                             <select id="provider-input-category" required class="w-full px-4 py-2.5 border border-slate-200 rounded-lg text-sm focus:outline-none focus:border-red-700">
                                 <option value="Captive Manager">Captive Manager</option>
-                                <option value="Actuary">Actuary</option>
-                                <option value="Legal Advisor">Legal Advisor</option>
-                                <option value="Auditor & Accountant">Auditor &amp; Accountant</option>
-                                <option value="Reinsurance Broker">Reinsurance Broker</option>
+                                <option value="Legal &amp; Tax Counsel">Legal &amp; Tax Counsel</option>
+                                <option value="Actuarial &amp; Feasibility">Actuarial &amp; Feasibility</option>
+                                <option value="Independent Auditor">Independent Auditor</option>
                                 <option value="Fronting Carrier">Fronting Carrier</option>
+                                <option value="Banking &amp; Asset Management">Banking &amp; Asset Management</option>
                             </select>
                         </div>
                         <div>
@@ -681,7 +691,8 @@ function getAdminHtml() {
                     if (currentMode === 'domiciles') {
                         if (!item.name.toLowerCase().includes(searchVal) && !item.jurisdiction.toLowerCase().includes(searchVal)) return;
                     } else {
-                        if (!item.name.toLowerCase().includes(searchVal) && !item.category.toLowerCase().includes(searchVal)) return;
+                        const providerName = item.firm_name || item.name || '';
+                        if (!providerName.toLowerCase().includes(searchVal) && !(item.category || '').toLowerCase().includes(searchVal)) return;
                     }
                 }
 
@@ -705,10 +716,10 @@ function getAdminHtml() {
                     \`;
                 } else {
                     div.innerHTML = \`
-                        <div class="text-sm font-medium">\${item.name}</div>
+                        <div class="text-sm font-medium">\${item.firm_name || item.name}</div>
                         <div class="text-xs text-slate-400 mt-1 flex justify-between">
                             <span>\${item.category}</span>
-                            <span>\${item.verified ? 'Verified' : 'Pending'}</span>
+                            <span>\${item.last_verified || ''}</span>
                         </div>
                     \`;
                 }
@@ -821,8 +832,8 @@ function getAdminHtml() {
             renderList();
 
             const p = providersList[idx];
-            document.getElementById('active-provider-name').innerText = p.name;
-            document.getElementById('active-provider-id').innerText = p.id;
+            document.getElementById('active-provider-name').innerText = p.firm_name || p.name;
+            document.getElementById('active-provider-id').innerText = p.slug || p.id;
             
             const catBadge = document.getElementById('badge-provider-category');
             catBadge.innerText = p.category;
@@ -836,14 +847,14 @@ function getAdminHtml() {
             }
 
             // Populate Form
-            document.getElementById('provider-input-name').value = p.name || '';
-            document.getElementById('provider-input-id').value = p.id || '';
+            document.getElementById('provider-input-name').value = p.firm_name || p.name || '';
+            document.getElementById('provider-input-id').value = p.slug || p.id || '';
             document.getElementById('provider-input-category').value = p.category || 'Captive Manager';
             document.getElementById('provider-input-headquarters').value = p.headquarters || '';
             document.getElementById('provider-input-website').value = p.website || '';
             document.getElementById('provider-input-email').value = p.contact_email || '';
-            document.getElementById('provider-input-phone').value = p.contact_phone || '';
-            document.getElementById('provider-input-verified').checked = !!p.verified;
+            document.getElementById('provider-input-phone').value = p.phone || p.contact_phone || '';
+            document.getElementById('provider-input-verified').checked = true;
             document.getElementById('provider-input-description').value = p.description || '';
         }
 
@@ -1020,22 +1031,28 @@ function getAdminHtml() {
             const headquarters = document.getElementById('provider-input-headquarters').value.trim();
             const website = document.getElementById('provider-input-website').value.trim();
             
-            if (!name || !id || !category || !headquarters || !website) {
-                alert('Name, Unique ID, Category, Headquarters, and Website are required.');
+            if (!name || !id || !category || !website) {
+                alert('Firm name, slug, category, and website are required.');
                 return;
             }
 
+            const existing = activeIndex !== -1 ? providersList[activeIndex] : {};
             const payload = {
-                id,
-                name,
+                slug: id,
+                firm_name: name,
                 category,
-                headquarters,
+                secondary_categories: existing.secondary_categories || [],
+                domiciles_served: existing.domiciles_served || [],
+                headquarters: headquarters || null,
                 website,
+                captive_practice_url: existing.captive_practice_url || website,
                 contact_email: parseString(document.getElementById('provider-input-email').value),
-                contact_phone: parseString(document.getElementById('provider-input-phone').value),
-                verified: document.getElementById('provider-input-verified').checked,
+                phone: parseString(document.getElementById('provider-input-phone').value),
+                regulatory_license_ref: existing.regulatory_license_ref ?? null,
+                canadian_parent_experience: existing.canadian_parent_experience === true,
                 description: document.getElementById('provider-input-description').value.trim(),
-                logo_url: activeIndex !== -1 ? (providersList[activeIndex].logo_url || null) : null
+                source_urls: existing.source_urls || [website],
+                last_verified: existing.last_verified || new Date().toISOString().slice(0, 10)
             };
 
             const saveBtn = document.getElementById('btn-save');
@@ -1057,8 +1074,8 @@ function getAdminHtml() {
                     showToast(result.message || 'Saved successfully!', 'bg-emerald-100 text-emerald-700 border border-emerald-200');
                     if (activeIndex === -1) {
                         providersList.push(payload);
-                        providersList.sort((a, b) => a.name.localeCompare(b.name));
-                        activeIndex = providersList.findIndex(p => p.id === payload.id);
+                        providersList.sort((a, b) => (a.firm_name || a.name || '').localeCompare(b.firm_name || b.name || ''));
+                        activeIndex = providersList.findIndex(p => (p.slug || p.id) === payload.slug);
                     } else {
                         providersList[activeIndex] = { ...providersList[activeIndex], ...payload };
                     }
