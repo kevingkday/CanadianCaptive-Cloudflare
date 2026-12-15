@@ -599,10 +599,15 @@ ${buildFooter('')}
                 });
             }
 
-            function showError(msg) {
-                if (!errorBox) return;
-                errorBox.textContent = msg;
-                errorBox.classList.remove('hidden');
+            function showError(msg, focusEl) {
+                if (errorBox) {
+                    errorBox.textContent = msg;
+                    errorBox.classList.remove('hidden');
+                    errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+                if (focusEl && typeof focusEl.focus === 'function') {
+                    focusEl.focus();
+                }
             }
 
             function clearError() {
@@ -611,41 +616,65 @@ ${buildFooter('')}
                 errorBox.classList.add('hidden');
             }
 
+            function setSubmitting(isSubmitting) {
+                if (!submitBtn) return;
+                submitBtn.disabled = isSubmitting;
+                submitBtn.classList.toggle('opacity-70', isSubmitting);
+                submitBtn.classList.toggle('cursor-wait', isSubmitting);
+                var labelSpan = submitBtn.querySelector('span');
+                if (labelSpan) {
+                    labelSpan.textContent = isSubmitting ? 'Submitting...' : 'Submit for Verification';
+                }
+            }
+
             form.addEventListener('submit', function (e) {
                 e.preventDefault();
                 clearError();
 
-                var firmName = (document.getElementById('sp-firm-name').value || '').trim();
-                var category = (document.getElementById('sp-category').value || '').trim();
-                var contactName = (document.getElementById('sp-contact-name').value || '').trim();
-                var email = (document.getElementById('sp-email').value || '').trim();
-                var website = (document.getElementById('sp-website').value || '').trim();
+                var firmEl = document.getElementById('sp-firm-name');
+                var catEl = document.getElementById('sp-category');
+                var contactEl = document.getElementById('sp-contact-name');
+                var emailEl = document.getElementById('sp-email');
+                var websiteEl = document.getElementById('sp-website');
+
+                var firmName = (firmEl.value || '').trim();
+                var category = (catEl.value || '').trim();
+                var contactName = (contactEl.value || '').trim();
+                var email = (emailEl.value || '').trim();
+                var website = (websiteEl.value || '').trim();
                 var domicilesServed = (domicilesInput.value || '').trim();
                 var licenseNumber = (document.getElementById('sp-license').value || '').trim();
                 var description = (descInput.value || '').trim();
                 var sponsorshipChecked = Boolean(document.getElementById('sp-sponsorship').checked);
 
-                if (!firmName || !category || !contactName || !email || !website || !domicilesServed) {
-                    showError('Please complete all required fields marked with *.');
-                    return;
+                var requiredChecks = [
+                    { val: firmName, el: firmEl, label: 'Firm Name' },
+                    { val: category, el: catEl, label: 'Service Category' },
+                    { val: contactName, el: contactEl, label: 'Primary Contact Name' },
+                    { val: email, el: emailEl, label: 'Corporate Email' },
+                    { val: website, el: websiteEl, label: 'Website URL' },
+                    { val: domicilesServed, el: domicilesInput, label: 'Active Domiciles Served' }
+                ];
+                for (var i = 0; i < requiredChecks.length; i++) {
+                    if (!requiredChecks[i].val) {
+                        showError('Please complete the required field: ' + requiredChecks[i].label + '.', requiredChecks[i].el);
+                        return;
+                    }
                 }
                 if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) {
-                    showError('Please enter a valid corporate email address.');
+                    showError('Please enter a valid corporate email address.', emailEl);
                     return;
                 }
                 if (!/^https?:\\/\\//i.test(website)) {
                     website = 'https://' + website;
-                    document.getElementById('sp-website').value = website;
+                    websiteEl.value = website;
                 }
                 if (description.length > 300) {
-                    showError('Brief Firm Description must be 300 characters or fewer.');
+                    showError('Brief Firm Description must be 300 characters or fewer.', descInput);
                     return;
                 }
 
-                if (submitBtn) {
-                    submitBtn.disabled = true;
-                    submitBtn.classList.add('opacity-70', 'cursor-wait');
-                }
+                setSubmitting(true);
 
                 var subjectTag = sponsorshipChecked
                     ? 'Service Provider Verification [Sponsorship Inquiry]: ' + firmName
@@ -665,40 +694,68 @@ ${buildFooter('')}
                     firm_description: description || 'Not provided'
                 };
 
-                function showConfirmation() {
+                var mailtoBody = [
+                    'Firm Name: ' + firmName,
+                    'Service Category: ' + category,
+                    'Primary Contact: ' + contactName,
+                    'Corporate Email: ' + email,
+                    'Website URL: ' + website,
+                    'Active Domiciles Served: ' + domicilesServed,
+                    'License / Registration #: ' + (licenseNumber || 'Not provided'),
+                    'Sponsorship Interest: ' + payload.sponsorship_interest,
+                    'Description: ' + (description || 'Not provided')
+                ].join('\\n');
+                var mailtoHref = 'mailto:kevin@canadiancaptive.com?subject=' + encodeURIComponent(subjectTag) + '&body=' + encodeURIComponent(mailtoBody);
+
+                function showConfirmation(deliveredOk, fallbackReason) {
                     form.classList.add('hidden');
                     if (confirmationSummary) {
-                        confirmationSummary.textContent = 'Thank you, ' + contactName + '. We have received the verification request for ' + firmName + ' (' + category + ' — ' + domicilesServed + '). Our editorial team will review your details and follow up at ' + email + '.';
+                        if (deliveredOk) {
+                            confirmationSummary.textContent = 'Thank you, ' + contactName + '. We have received the verification request for ' + firmName + ' (' + category + ' — ' + domicilesServed + '). Our editorial team will review your details and follow up at ' + email + '.';
+                        } else {
+                            confirmationSummary.textContent = 'Your details for ' + firmName + ' are ready, but our notification service returned an error' + (fallbackReason ? ' (' + fallbackReason + ')' : '') + '. Please click the email link below to send your pre-filled application directly to kevin@canadiancaptive.com.';
+                        }
+                    }
+                    var emailLink = confirmationBox ? confirmationBox.querySelector('a[href^="mailto:"]') : null;
+                    if (emailLink) {
+                        emailLink.href = mailtoHref;
+                        emailLink.textContent = deliveredOk
+                            ? 'Email supporting credentials to kevin@canadiancaptive.com'
+                            : 'Send Pre-Filled Application via Email (kevin@canadiancaptive.com)';
                     }
                     if (confirmationSponsorship) {
                         confirmationSponsorship.classList.toggle('hidden', !sponsorshipChecked);
                     }
                     if (confirmationBox) {
                         confirmationBox.classList.remove('hidden');
+                        confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
                     }
                 }
 
+                var controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+                var timeoutId = controller ? setTimeout(function () { controller.abort(); }, 10000) : null;
+
                 try {
-                    fetch('https://formsubmit.co/ajax/hello@canadiancaptive.com', {
+                    fetch('/api/submit', {
                         method: 'POST',
                         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                        body: JSON.stringify(payload)
-                    }).then(function () {
-                        showConfirmation();
+                        body: JSON.stringify(payload),
+                        signal: controller ? controller.signal : undefined
+                    }).then(function (res) {
+                        return res.json().catch(function () { return {}; }).then(function (data) {
+                            var ok = res.ok && data.ok === true;
+                            showConfirmation(ok, data.error || (res.ok ? '' : 'HTTP ' + res.status));
+                        });
                     }).catch(function () {
-                        showConfirmation();
+                        showConfirmation(false, 'network error');
                     }).finally(function () {
-                        if (submitBtn) {
-                            submitBtn.disabled = false;
-                            submitBtn.classList.remove('opacity-70', 'cursor-wait');
-                        }
+                        if (timeoutId) clearTimeout(timeoutId);
+                        setSubmitting(false);
                     });
                 } catch (err) {
-                    showConfirmation();
-                    if (submitBtn) {
-                        submitBtn.disabled = false;
-                        submitBtn.classList.remove('opacity-70', 'cursor-wait');
-                    }
+                    if (timeoutId) clearTimeout(timeoutId);
+                    setSubmitting(false);
+                    showConfirmation(false, 'request error');
                 }
             });
 

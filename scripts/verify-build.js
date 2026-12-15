@@ -241,7 +241,7 @@ if (!fs.existsSync(spPath)) {
         'id="sp-license"',
         'id="sp-description"',
         'id="sp-sponsorship"',
-        'https://formsubmit.co/ajax/hello@canadiancaptive.com',
+        "fetch('/api/submit'",
         'Service Provider Verification'
     ];
     for (const token of spRequiredTokens) {
