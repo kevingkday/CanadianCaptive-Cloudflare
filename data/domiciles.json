@@ -3834,18 +3834,62 @@
   },
   {
     "name": "Switzerland",
-    "summary": "Switzerland boasts top-tier political and fiscal stability, with major insurance hubs in Zurich and Zug offering a vast pool of experienced staff. Captives benefit from proportional regulation and relief from tied-asset regulations for intra-group activities. The Swiss Solvency Test (SST) is basically parallel to EU requirements, offering simplified models for reinsurance captives.",
-    "jurisdiction": "Onshore",
-    "legislation": "Swiss Financial Market Supervisory Authority (FINMA)",
-    "min_capital": {
-      "Requirement": "FINMA prescribed; takes less than one year to comply"
-    },
-    "tax_notes": "OECD compliant tax levels; many cantons have lowered corporate tax",
     "slug": "switzerland",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (Switzerland)",
+    "summary": "Switzerland licenses insurance captives under the Insurance Supervision Act of 17 December 2004 (Versicherungsaufsichtsgesetz, VAG) and the Insurance Supervision Ordinance (Aufsichtsverordnung, AVO), both supervised by FINMA. A company that carries on intra-group direct insurance or intra-group reinsurance is a direct or reinsurance captive under Article 30d, added by the revision that entered into force on 1 January 2024. It must belong to an undertaking, group or conglomerate that is not otherwise in the insurance business, and it must insure or reinsure risks of that undertaking, group or conglomerate. Branch C3 in Annex 1 of the AVO is captive reinsurance. A Swiss reinsurer needs a FINMA licence. A foreign insurer that only offers reinsurance in Switzerland does not. Reinsurance captives that only cover their own group's risks also need a licence. The statutory minimum capital is CHF 3 million to CHF 20 million depending on the branch. For branch C3 the ordinance sets CHF 3 million, and FINMA sets the amount required in the individual case inside that statutory range. On the FINMA list of supervised insurance companies updated on 15 December 2026, 27 companies are categorized as reinsurance captives. Two of them, Adecco International Re AG and Volcap SA, are marked as discontinuing their business. The list does not publish a separate count of direct captives. No flat captive application fee, captive-unit headcount, or licensing day-count was published on the reinsurance licensing page.",
+    "legislation": "Insurance Supervision Act of 17 December 2004 (Versicherungsaufsichtsgesetz, VAG, SR 961.01) and Insurance Supervision Ordinance of 9 November 2005 (Aufsichtsverordnung, AVO, SR 961.011)",
+    "legislation_year": 2004,
+    "applicable_legislation": "Insurance Supervision Act, SR 961.01, including Article 8 on minimum capital, Article 9 on solvency, Article 25 on the business report and the supervisory report, Article 30d on intra-group direct and reinsurance captives, and Article 35 on exclusive reinsurers. Article 30d was inserted by the amendment of 18 March 2022 and has been in force since 1 January 2024. Insurance Supervision Ordinance, SR 961.011, status as at 1 January 2026, including Article 9 on reinsurance minimum capital, Article 10 on departure from the ordinance amounts, Article 11 on the organizational fund, Article 1d on relief for small reinsurers, Article 111a on the financial-condition report, and Annex 1 branch C3. Fedlex also lists a 25 February 2026 edition of the ordinance. The capital and C3 provisions below were read in the 1 January 2026 consolidation. A 2008 leaflet of the former Federal Office of Private Insurance, still on the FINMA archive, is not used as current law.",
+    "min_capital": {
+      "Statutory range": "An insurer with its seat in Switzerland must have minimum capital of CHF 3 million to CHF 20 million, depending on the branches it carries on. The Federal Council sets the amount for each branch. FINMA determines the capital required in the individual case (Insurance Supervision Act, Article 8).",
+      "Branch C3, captive reinsurance": "CHF 3 million (Insurance Supervision Ordinance, Article 9(b)). Branches C1 and C2, which are not the captive branch, are CHF 10 million. If several branches are authorized, the branch with the highest amount governs (Article 6). Under Article 10, FINMA may depart from the Article 7 to 9 amounts in special circumstances, within the Article 8 range of CHF 3 million to CHF 20 million. The ordinance figure is therefore the C3 floor, and FINMA can require more.",
+      "Direct captive": "Article 30d covers an intra-group direct captive as well as a reinsurance captive. A direct captive is authorized in a direct-insurance branch, not in branch C3. The direct-branch floors in Articles 7 and 8 of the ordinance run from CHF 3 million to CHF 12 million. Which floor applies depends on the branch. No separate direct-captive dollar floor was published.",
+      "Organizational fund": "Unverified as a single current figure, because the Act and the ordinance do not say the same thing. Article 30d(1) says Article 10 of the Act, the organizational-fund article, does not apply to an intra-group direct or reinsurance captive. Article 35(1) says the same for an insurer that carries on only reinsurance. Article 11(2) of the ordinance still says that an insurer authorized for branch C3 must have an organizational fund of at least CHF 300,000. The ordinary organizational fund is in principle 20 percent of minimum capital (Article 11(1)). FINMA's reinsurance licensing page does not say which of these texts it applies to a new captive.",
+      "Solvency": "The Swiss Solvency Test still applies. Article 30d does not disapply the solvency articles. Risk-bearing capital must be at least equal to target capital (Insurance Supervision Act, Article 9). For reinsurers in size categories 4 and 5, FINMA grants the relief available to small insurers if the conditions in Article 1d of the ordinance are met. Tied assets do not apply to an exclusive reinsurer (Article 35) or to the intra-group business of a captive (Article 30d). FINMA's reinsurance page states the same exception for tied assets."
+    },
+    "tax_notes": "The Insurance Supervision Act does not impose a premium tax. Federal profit tax on a corporation or cooperative is 8.5 percent of net profit. The tax paid is deductible, which reduces the effective federal rate. The Federal Tax Administration's 2026 corporate-return instructions state the 8.5 percent rate. There is no federal capital tax. Cantonal and communal profit tax, and cantonal capital tax, also apply. They are not one national rate, and no single combined captive rate is stated here. The federal stamp duty on insurance premiums is in principle 5 percent. Premiums for reinsurance are exempt under Article 22(i) of the Federal Act on Stamp Duties, as restated in Federal Tax Administration circular no. 33 of 4 February 2011. No captive-specific exemption from that duty was found for direct insurance. A direct captive writing a taxable class for a domestic policyholder is therefore not described here as exempt.",
+    "contact_name": "Swiss Financial Market Supervisory Authority FINMA",
+    "contact_email": "info@finma.ch",
+    "last_verified": "2026-12-15",
+    "source_urls": [
+      "https://www.finma.ch/en/authorisation/insurers/getting-licensed/reinsurance/",
+      "https://www.fedlex.admin.ch/eli/cc/2005/734/de",
+      "https://www.fedlex.admin.ch/eli/cc/2005/735/de?version=20251231",
+      "https://www.finma.ch/en/finma-public/authorised-institutions-individuals-and-products/",
+      "https://www.finma.ch/en/~/media/finma/dokumente/bewilligungstraeger/pdf/vu.pdf?la=en",
+      "https://www.estv.admin.ch/de/abgabe-auf-versicherungspraemien-kurz-erklaert",
+      "https://www.estv.admin.ch/dam/de/sd-web/t5TtXQ1SaqZK/05a-2026-de.pdf",
+      "https://www.estv.admin.ch/dam/de/sd-web/6NqlNIOIq3YO/dbst-ks-2011-1-033-s-de.pdf"
+    ],
+    "stats": {
+      "reporting_year": 2026,
+      "total_captives": 27
+    },
+    "types_allowed": [
+      "Intra-group reinsurance captives, authorized in branch C3, captive reinsurance",
+      "Intra-group direct captives under Article 30d of the Insurance Supervision Act. The public list does not give them a separate captive category",
+      "An insurer that also writes third-party business keeps the Article 30d relief only for the intra-group part",
+      "Insurance special purpose vehicles under Articles 30e and 30f are a separate regime, with minimum capital of CHF 100,000 under Article 111k of the ordinance. They are not captives"
+    ],
+    "regulator_staff_count": "unverified. FINMA does not publish a headcount for captive or reinsurance supervision.",
+    "fees": {
+      "licensing_incorporation": "unverified as a flat amount. The FINMA reinsurance licensing page does not publish an application fee for a captive. Company-formation costs are a matter for the commercial register and are not set in the Insurance Supervision Act.",
+      "annual_fees": "unverified as a flat amount. No captive-specific annual supervision fee was published on the reinsurance licensing page. FINMA is financed by supervisory levies under its fees and levies ordinance. A captive figure was not extracted from that ordinance.",
+      "premium_tax_rate": "No premium tax in the Insurance Supervision Act. Reinsurance premiums are exempt from the federal stamp duty on insurance premiums. The ordinary rate of that duty is 5 percent. Federal profit tax is 8.5 percent of net profit, with cantonal and communal taxes in addition."
+    },
+    "annual_filing_requirements": "Each insurer prepares a business report as at 31 December, consisting of the annual financial statements, the management report and, where required, consolidated financial statements. It also prepares an annual supervisory report. Both are filed with FINMA by 30 April of the following year (Insurance Supervision Act, Article 25). FINMA may require interim reporting. An insurer authorized only for branch C3 is exempt from publishing the financial-condition report (Insurance Supervision Ordinance, Article 111a(5)). A captive in size category 4 or 5 may receive the reporting relief in Article 1d if it meets the conditions in that article. A standard audit-opinion day-count, beyond the 30 April filing, was not extracted.",
+    "captive_administrator": {
+      "name": "Swiss Financial Market Supervisory Authority FINMA",
+      "email": "info@finma.ch",
+      "phone": "+41 31 327 91 00",
+      "fax": "+41 31 327 91 01"
+    },
+    "licensing_speed": "No published standard timeline. The reinsurance licensing page does not publish a number of days. The decision period in Article 1g of the ordinance applies to insurers that had been exempt from supervision and then exceed the exemption thresholds. It is not stated as the captive timetable.",
+    "regulator": {
+      "name": "Swiss Financial Market Supervisory Authority FINMA",
+      "address": "Laupenstrasse 27, 3003 Bern, Switzerland",
+      "website": "https://www.finma.ch/en/authorisation/insurers/getting-licensed/reinsurance/"
+    }
   },
   {
     "name": "Tennessee",
@@ -4045,33 +4089,122 @@
   },
   {
     "name": "Turks and Caicos Islands",
-    "summary": "As a UK overseas territory, Turks and Caicos uses a British common law legal framework and is tax neutral, with no income or corporate taxes. Incorporation can be achieved within two days, and an insurance license can normally be obtained within 10 business days for well-prepared applications. Both pure captives and producer-owned reinsurance companies (PORCs) are welcomed.",
-    "jurisdiction": "Offshore",
-    "legislation": "FSC Licensing Committee framework",
-    "min_capital": {
-      "Requirement": "Varies by amount of capitalization and application queries"
-    },
-    "tax_notes": "No local sales, income, or corporation taxes",
     "slug": "turks-and-caicos-islands",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Offshore",
+    "summary": "The Turks and Caicos Islands Financial Services Commission licenses insurers under the Insurance Ordinance, Chapter 16.06, which commenced on 31 December 1989. The revised edition on the Commission's website shows the law as at 31 December 2014. Captives are not a separately named class. The Commission treats a non-domestic insurer as the captive case, and it treats a producer affiliated reinsurance company, called a PARC in the 2020 regulations and a producer owned reinsurance company in the ordinance heading, as a different section 9 licence. A non-domestic insurer should expect minimum paid-up capital of US$100,000 for general or reinsurance business and US$180,000 for life business. Those figures are in the licensing guidelines issued under regulation 6. A PARC must have minimum paid-up capital of US$5,000 under regulation 5A, inserted by Legal Notice 113 of 2020 and in force on 4 January 2021. The Commission's FAQ still says it recommends US$5,000 for a PARC. The non-domestic insurer application fee is US$500 and the annual fee is US$2,000, due by 31 March. A PARC's current annual fee under the 2020 regulations is US$300. The published fee-schedule page has not been updated to that figure. No current count of captives or PARCs is published. A 2016 Commission release said the Islands regulated several thousand producer affiliated reinsurance companies. That release is not used as a current census.",
+    "legislation": "Insurance Ordinance, Chapter 16.06, and the Insurance Regulations, including the Insurance (Amendment) Regulations 2020, Legal Notice 113 of 2020",
+    "legislation_year": 1989,
+    "applicable_legislation": "Insurance Ordinance, Chapter 16.06, revised edition showing the law as at 31 December 2014, commencing 31 December 1989. Ordinances cited in that edition run through Ordinance 24 of 2011. Section 4 is the licence section and section 9 is the producer owned reinsurance company. Section 12 is the annual return for a licensed insurer. Insurance Regulations, including Schedule 1 fees and the guidelines issued under regulation 6, Gazette Notice 223/1995, as amended. Insurance (Amendment) Regulations 2020, Legal Notice 113 of 2020, in force 4 January 2021, adding regulation 5A and amending the section 9 undertaking fees. Insurance Premium Sales Tax Ordinance, Chapter 19.17, Ordinance 23 of 2011. Regulatory Advisory No. 4 of 2022 on when a PARC is under the control of a direct writer. The Commission's fee-schedule page still cites Insurance (Amendment) Regulations 2009 and 2012 and uses section numbers that do not match this revised edition.",
+    "min_capital": {
+      "Non-domestic insurer, including a captive writing general or reinsurance business": "The guidelines under regulation 6 say companies engaged in reinsurance, and in general business whether domestic or international, should expect minimum paid-up capital of US$100,000. The FAQ restates US$100,000 for general insurance and says the Commission's policy is that the amount is held to the Commission's order in a locally licensed bank. The Commission may require more. The FAQ calls this Regulation 6 of the Insurance Ordinance. In the revised edition, regulation 6 authorizes the guidelines. It does not itself set the dollar amount.",
+      "Life insurance": "The same guidelines set minimum paid-up capital of US$180,000 for a life company. The FAQ restates US$180,000.",
+      "Restricted deposit": "The FAQ says a company licensed only under section 4, which it describes as captive and domestic insurers, must hold the restricted deposit. A PARC does not.",
+      "Producer affiliated reinsurance company": "Regulation 5A, in force 4 January 2021, says a company engaged in producer affiliated reinsurance business shall have minimum paid-up capital of US$5,000. The FAQ still says the Commission recommends US$5,000. The regulation is the binding text. The FAQ's word is the conflict.",
+      "Solvency guideline": "The regulation 6 guidelines say solvency ratios are set case by case. As a guideline, net worth for general business is 20 percent of net annual premiums up to US$5 million, and US$1 million plus 10 percent of net annual premiums above US$5 million. For long-term business only, the guideline net worth is US$180,000. For long-term and general business, the guideline adds US$180,000 to the general-business calculation. Net worth is the excess of acceptable assets over liabilities other than liabilities to partners or shareholders. These are the 1995 guidelines as carried in the 2014 edition. A later replacement of the percentages was not found."
+    },
+    "tax_notes": "The Insurance Premium Sales Tax Ordinance charges the policyholder 2.5 percent of the premium on a contract in respect of domestic business, other than life insurance and health insurance. Domestic business has the same meaning as in the Insurance Ordinance, and that definition excludes reinsurance. The Revenue Department states the same 2.5 percent rate, excluding life and health, and says the payment is due by the 15th of the following month, with a 10 percent monthly penalty if it is late. The Revenue Department's list of revenue streams does not include an income tax or a corporation tax. A Ministry of Finance Exchange of Information presentation describes the regime as non-direct taxation, with no broad-based income tax. There is no captive-specific income-tax statute in the insurance materials. Business-licence fees, customs duties, stamp duty and the other listed streams are separate from the insurance premium sales tax.",
+    "contact_name": "Turks and Caicos Islands Financial Services Commission",
+    "contact_email": "fsc@tcifsc.tc",
+    "last_verified": "2026-12-15",
+    "source_urls": [
+      "https://www.tcifsc.tc/insurance-faq",
+      "https://www.tcifsc.tc/insurance-fee-schedule",
+      "https://www.tcifsc.tc/assets/documents/16.06-Insurance-Ordinance-20240516045959.pdf",
+      "https://www.tcifsc.tc/assets/documents/113-of-2020-Insurance-Amendment-Regulations-2020-1-20240516045648.pdf",
+      "https://www.tcifsc.tc/assets/documents/19.17-Insurance-Premium-Sales-Tax-Ordinance-20240516045934.pdf",
+      "https://www.tcifsc.tc/assets/documents/Regulatory-Advisory-4-of-2022-Under-the-control-of-a-direct-writer-20240523045859.pdf",
+      "https://www.gov.tc/revenue/streams",
+      "https://gov.tc/ftie/images/docs/presentations/Tax%20Information%20Exchange%20and%20AEOI.pdf"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Non-domestic insurers, which the licensing guidelines give as the captive example",
+      "Domestic insurers, licensed under the same ordinance and not a captive category",
+      "Producer affiliated reinsurance companies, also called producer owned reinsurance companies, licensed with an undertaking under section 9",
+      "Insurance managers, agents, brokers, principal insurance representatives and sub-agents"
+    ],
+    "regulator_staff_count": "unverified. The insurance FAQ says the Commission has a cadre of insurance analysts. It does not give a number.",
+    "fees": {
+      "licensing_incorporation": "Schedule 1 of the Insurance Regulations, as printed in the 2014 edition: US$500 to apply for an insurer's licence where the insurer carries on business other than domestic business, and US$1,000 where it carries on domestic business. A licence accompanied by a section 9 undertaking was US$150 for a credit life reinsurer and US$500 for another applicant. Legal Notice 113 of 2020 replaced those two undertaking rows. The substituted application row is US$150 where the undertaking is given by a producer affiliated reinsurance company, and US$1,000 for a fast-track service of 3 working days. The Commission's fee-schedule page still shows the pre-2020 credit-life rows and cites section 7(11). The 2014 edition, the 2020 regulations and Regulatory Advisory No. 4 of 2022 cite section 9. Company-incorporation fees are not set in the Insurance Ordinance.",
+      "annual_fees": "For an insurer carrying on business other than domestic business, US$2,000, due on or before 31 March. The licensing guidelines use captives as the example for that non-domestic row. A domestic insurer's annual fee is US$5,000 in Schedule 1 and on the current fee-schedule page. The older guideline text still printed in the 2014 edition says US$2,500 for a domestic insurer. That guideline figure is not the Schedule 1 figure. For a PARC, Legal Notice 113 of 2020 sets the annual fee at US$200 from March 2021, US$250 from March 2022, and US$300 from March 2023. The fee-schedule page does not show the US$300 row. The first-year annual fee is pro-rated from the month the licence is granted to the following 31 March.",
+      "premium_tax_rate": "2.5 percent insurance premium sales tax on premiums for domestic business, other than life and health. Reinsurance is outside the Insurance Ordinance definition of domestic business, and the tax ordinance uses that definition. No income tax or corporation tax is listed among the Revenue Department's revenue streams."
+    },
+    "annual_filing_requirements": "In the 2014 revised edition, section 12 requires every licensed insurer to file annual returns within three months after the end of its financial year. The Commission may allow up to three further months on a written request. The returns include the auditor's confirmation, a certificate of compliance, an audited financial statement for general business, and an actuarial valuation for long-term business. A late return draws a penalty of US$5,000, and further delay can stop the insurer accepting new business. The insurance FAQ still cites section 10, and regulation 14, for the same three-month package, and it lists the audited statements, solvency forms and, for a company that holds a restricted deposit, a bank confirmation that the deposit is held to the Commission's order. The FAQ says a solvency assessment is not required if the company is an ordinary Turks and Caicos limited company and does not carry on business in the Islands. Domestic insurers also file quarterly supervisory returns within one month after each calendar quarter. The FAQ says external insurers report their Turks and Caicos operations. The section-number difference between the FAQ and the 2014 edition is unresolved on the face of the two texts.",
+    "captive_administrator": {
+      "name": "Turks and Caicos Islands Financial Services Commission",
+      "email": "fsc@tcifsc.tc",
+      "phone": "(649) 946-2550",
+      "fax": null
+    },
+    "licensing_speed": "No published standard timeline. The FAQ says a complete application, with the fee paid, is reviewed and sent to the Licensing Committee. Legal Notice 113 of 2020 prices an optional fast-track service on the section 9 undertaking application. That service is not the ordinary captive timetable. An incorporation timetable was not found in the insurance materials.",
+    "regulator": {
+      "name": "Turks and Caicos Islands Financial Services Commission",
+      "address": "P.O. Box 79, Waterloo Plaza, Grand Turk, Turks and Caicos Islands. Providenciales office: P.O. Box 140, 930 Leeward Highway, Venetian Road Settlement, Providenciales",
+      "website": "https://www.tcifsc.tc/insurance-faq"
+    }
   },
   {
     "name": "US Virgin Islands",
-    "summary": "The US Virgin Islands is an emerging market positioned to capture small and medium-sized captives by offering the lowest minimum capital and surplus requirements in the industry. Its legislation covers varied structures, including industrial insured and special purpose financial captives. It also features the lowest registration fees, set at 5% of qualified manager net revenues.",
-    "jurisdiction": "Onshore (USA Territory)",
-    "legislation": "Title 22, Chapters 55 and 66, Virgin Islands Code",
-    "min_capital": {
-      "Requirement": "Industry-lowest capital/surplus minimums"
-    },
-    "tax_notes": "5% of qualified manager net revenues for registration/annual fees",
     "slug": "us-virgin-islands",
-    "contact_name": null,
+    "jurisdiction": "Onshore (USA Territory)",
+    "summary": "The United States Virgin Islands licenses captives under Title 22, Chapter 55 of the Virgin Islands Code, the Virgin Islands International Insurers Act. The Division of Banking, Insurance and Financial Regulation, in the Office of the Lieutenant Governor, calls the programme the Captive Insurance Program and labels the licensees exempt international insurers (captives). The Lieutenant Governor is Commissioner of Insurance. The 2019 code text, which Justia's 2025 chapter heading still carries under the same Act title, sets minimum paid-in capital of $75,000 for a single-parent company, $100,000 for a stock industrial insured company, and $125,000 for a stock association company. Free surplus is $100,000, $125,000 and $250,000 for those three stock forms. Mutual industrial insured and association companies have surplus floors and no separate paid-in capital row. The statute sets a minimum application fee of $5,000 and a minimum annual licence fee of $5,000. The Division's fee table sets both the initial and the renewal fee for an exempt international insurer (captive) at $6,100, plus a $1,100 processing fee. An international insurance company that makes the exempt-company election is exempt from Virgin Islands premium tax, gross-receipts tax and excise tax, and it can receive a 100 percent reduction of income tax on qualifying Virgin Islands-source income. No current captive count is published. Bill No. 34-0191, which would have renamed the chapter the Virgin Islands Captive Insurers Act, was forwarded by committee in March 2022. Justia's 2025 heading still uses the International Insurers Act title, and no enacted act number for that bill was found.",
+    "legislation": "Virgin Islands International Insurers Act, Title 22, Chapter 55, Virgin Islands Code",
+    "legislation_year": null,
+    "applicable_legislation": "Title 22, Chapter 55, Virgin Islands Code, Subchapter I, Virgin Islands International Insurers Act, and Subchapter II, Protected Cell Exempt International Insurance Company. The section text below is the 2019 code as reproduced by Justia. Justia's 2025 chapter page keeps the same Act title and the same two subchapters. Sections used are 1403 (licence and business limits), 1404 (fees), 1405 (capital), 1406 (surplus), 1409A (branch), 1410 (financial reporting) and 1415 (tax). The Division's fee table is the Division Fees PDF posted by the Office of the Lieutenant Governor. The Virgin Islands do not publish a free official code on the legislature or Lieutenant Governor sites that were reviewed. The Division's list of Acts names Act No. 7147, Alternative Market Act, and Act No. 7569, Alternative Market and Reinsurance Act, without a chapter number. A Chapter 66 citation was not confirmed.",
+    "min_capital": {
+      "Single-parent international insurance company": "Unimpaired paid-in capital of not less than $75,000 (22 V.I.C. section 1405(a)(1)) and free surplus of not less than $100,000 (section 1406(1)).",
+      "Industrial insured international insurance company, stock": "Unimpaired paid-in capital of not less than $100,000 (section 1405(a)(2)) and free surplus of not less than $125,000 (section 1406(2)).",
+      "Association international insurance company, stock": "Unimpaired paid-in capital of not less than $125,000 (section 1405(a)(3)) and free surplus of not less than $250,000 (section 1406(3)).",
+      "Industrial insured international insurance company, mutual": "Section 1405 states a paid-in capital floor for the stock form. Free surplus of not less than $200,000 (section 1406(4)). A separate mutual paid-in capital dollar amount was not in section 1405.",
+      "Association international insurance company, mutual": "Free surplus of not less than $325,000 (section 1406(5)). A separate mutual paid-in capital dollar amount was not in section 1405.",
+      "Additional capital and form": "The SAM may require a larger amount that is reasonably necessary to maintain the business (sections 1405(a)(4) and 1406(6)). Capital and surplus may be cash or an irrevocable letter of credit from a bank chartered by the Virgin Islands, a local bank, a foreign bank, or a Federal Reserve member bank qualified to do business and having a branch in the Territory, or a similar institution in the Territory.",
+      "Branch exempt international insurer": "Section 1409A lets the SAM take account of security already posted in the home domicile. If the SAM does not do that, sections 1405 and 1406 apply.",
+      "Protected cell": "Subchapter II provides for a protected cell exempt international insurance company. A cell-specific dollar floor was not extracted from that subchapter, so the cell figure is unverified."
+    },
+    "tax_notes": "Section 1415(c) exempts an international insurance company from any other taxes imposed by the Virgin Islands, including real property used in the business, gross-receipts taxes, excise taxes, and premium tax. There is no premium-tax rate. Subsection (a) allows an exempt-company election under Title 13, Chapter 14, and then a 100 percent reduction of the income-tax liability shown on the return for income that meets Internal Revenue Code sections 934 and 937(b), as applicable in the Virgin Islands. Subsection (b) exempts stated payments from the company from the corresponding withholding and income taxes. The Lieutenant Governor is directed to offer, within 60 days of a request, a contract locking those section 1415 benefits for 20 years if the company stays in compliance and current on taxes and fees. The older description of a fee equal to 5 percent of a qualified manager's net revenues was not found in sections 1404 or 1415 or in the Division fee table.",
+    "contact_name": "Division of Banking, Insurance and Financial Regulation, Office of the Lieutenant Governor",
     "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "last_verified": "2026-12-15",
+    "source_urls": [
+      "https://ltg.gov.vi/departments/banking-insurance-and-financial-regulation/",
+      "https://ltg.gov.vi/wp-content/uploads/2019/01/Division_Fees.pdf",
+      "https://ltg.gov.vi/contact-us/",
+      "https://law.justia.com/codes/virgin-islands/title-22/chapter-55/",
+      "https://law.justia.com/codes/virgin-islands/2019/title-22/chapter-55/subchapter-i/1403/",
+      "https://law.justia.com/codes/virgin-islands/2019/title-22/chapter-55/subchapter-i/1404/",
+      "https://law.justia.com/codes/virgin-islands/2019/title-22/chapter-55/subchapter-i/1405/",
+      "https://law.justia.com/codes/virgin-islands/2019/title-22/chapter-55/subchapter-i/1406/",
+      "https://law.justia.com/codes/virgin-islands/2019/title-22/chapter-55/subchapter-i/1410/",
+      "https://law.justia.com/codes/virgin-islands/2019/title-22/chapter-55/subchapter-i/1415/",
+      "https://legvi.org/committee-on-finance-hears-insurance-bills/"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Single-parent international insurance companies",
+      "Industrial insured international insurance companies, stock or mutual",
+      "Association international insurance companies, stock or mutual",
+      "Branch exempt international insurers",
+      "Protected cell exempt international insurance companies"
+    ],
+    "regulator_staff_count": "unverified. The Division does not publish a captive-unit headcount.",
+    "fees": {
+      "licensing_incorporation": "22 V.I.C. section 1404 sets a nonrefundable application fee of a minimum of $5,000, and it allows the SAM to change the fees by regulation. The Division fee table lists an exempt international insurer (captive) initial fee of $6,100 and a processing fee of $1,100. An exempt support business (captive) is listed at $1,100 initial. The reasonable cost of outside legal, financial and examination services may be charged to the applicant. An actuarial review of the application is not required if an independent actuary's certification is filed, unless the SAM has reasonable cause to require one. Corporate formation fees are not set in section 1404.",
+      "annual_fees": "Section 1404 sets a minimum annual licence fee of $5,000, payable in full within 30 days of the licence and on or before 30 January each year the licence remains in effect. A pro-rata fee may be considered for a licence issued in the last quarter. The Division fee table lists the captive renewal at $6,100 and the exempt support business renewal at $1,100. The table is the Division's published schedule. A separate regulation that adopts the $6,100 figure was not found, so the relationship between the $5,000 statutory minimum and the $6,100 table is the text of section 1404, which permits the SAM to alter the fees.",
+      "premium_tax_rate": "No premium tax. Section 1415(c) exempts an international insurance company from Virgin Islands premium tax. Qualifying Virgin Islands-source income can be relieved in full under the exempt-company election in section 1415(a)."
+    },
+    "annual_filing_requirements": "Within 180 days after the financial year-end, the company files a balance sheet, an income statement, a statement that adequate reserves are maintained, and any other financial statements the SAM requires (section 1410). The SAM may extend the date for good cause. The statements are audited by an independent auditor, who reports on financial condition and solvency. An actuary determines and certifies the adequacy of the reserves. At least two directors, one of them a resident, must certify the statements, or two nonresident directors and a resident officer of the company or of its support business. A qualified audit opinion must be notified to the SAM within 15 days. Section 1410(d) says no other financial reporting is required in the Territory except as required by the Bureau of Internal Revenue. The licence runs to 31 December and is renewed annually within 30 days after the end of the calendar year, on payment of the annual fee, if the company is in good standing (section 1403).",
+    "captive_administrator": {
+      "name": "Division of Banking, Insurance and Financial Regulation, Office of the Lieutenant Governor",
+      "email": null,
+      "phone": "(340) 774-2991, option 4 (St. Thomas/St. John); (340) 773-6449, option 4 (St. Croix)",
+      "fax": "(340) 774-9458 or (340) 774-5590 (St. Thomas); (340) 719-3801 (St. Croix)"
+    },
+    "licensing_speed": "No published standard timeline. A licence authorizes business until 31 December and is renewed after the calendar year ends, on payment of the annual fee, if the company is in good standing.",
+    "regulator": {
+      "name": "Division of Banking, Insurance and Financial Regulation, Office of the Lieutenant Governor of the United States Virgin Islands",
+      "address": "5049 Kongens Gade, St. Thomas, Virgin Islands 00802. St. Croix: 1131 King Street, Suite 101, Christiansted, St. Croix, Virgin Islands 00820. The contact page also lists Banking, Insurance and Financial Regulation at 8000 Nisky Center, St. Thomas, and at Caribe Home Center, Estate Castle Coakley, Christiansted.",
+      "website": "https://ltg.gov.vi/departments/banking-insurance-and-financial-regulation/"
+    }
   },
   {
     "name": "Utah",
@@ -4158,19 +4291,59 @@
   },
   {
     "name": "Vanuatu",
-    "summary": "Vanuatu is a full-service financial center regulated by the Reserve Bank of Vanuatu, offering easy repatriation for existing captives from other jurisdictions. The regulatory framework is flexible and mirrors other well-regulated jurisdictions in its reporting and capital systems. While directors do not need to be local, the captive must appoint a resident insurance manager and auditor.",
-    "jurisdiction": "Offshore",
-    "legislation": "Insurance Act No. 54 of 2005",
-    "min_capital": {
-      "General Classes": "$100,000",
-      "Life and Long Term": "$200,000"
-    },
-    "tax_notes": "$250 application fee; $2,000 annual license fee",
     "slug": "vanuatu",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Offshore",
+    "summary": "The Reserve Bank of Vanuatu supervises insurance, including captives. The Insurance Act No. 54 of 2005 originally gave that role to the Vanuatu Financial Services Commission. The Insurance (Amendment) Act No. 29 of 2009 repealed the definition of Commission and substituted the Board of the Reserve Bank for Commission, and the Governor for Commissioner, wherever those words occurred. It also moved the insurance-division staff to the Reserve Bank. Captive general business has a minimum paid-up capital of US$100,000, or another amount the Reserve Bank approves. Captive life business is US$200,000. Those dollar figures replaced the original vatu floors. They are in the Insurance (Amendment) Regulations Order No. 6 of 2010, which amended Insurance Regulation Order No. 16 of 2006. The Reserve Bank's current fee table matches the 2010 amendment: a captive application fee of US$250 and a licence and renewal fee of US$2,000. A captive must appoint a licensed insurance manager in Vanuatu. It is excused from the full-time executive requirement that applies to other insurers. A licence decision is due within 90 days after the supervisor has the additional information it required, and the licence document is then issued within 14 days after the supervisor is satisfied the applicant can comply. The Insurance (Amendment) Act No. 27 of 2017, in force on 5 January 2018, did not, in the text extracted from the Reserve Bank's copy, change section 31 or the captive fee rows. No current captive count was published on the pages reviewed.",
+    "legislation": "Insurance Act No. 54 of 2005, as amended by the Insurance (Amendment) Act No. 29 of 2009 and the Insurance (Amendment) Act No. 27 of 2017, and Insurance Regulation Order No. 16 of 2006, as amended by Insurance (Amendment) Regulations Order No. 6 of 2010",
+    "legislation_year": 2005,
+    "applicable_legislation": "Insurance Act No. 54 of 2005, assented to on 30 December 2005 and commenced on 5 June 2006. Insurance (Amendment) Act No. 29 of 2009, assented to on 19 October 2009, which transferred supervision to the Reserve Bank Board and the Governor and repealed the original section 31(2) capital list. Insurance (Amendment) Act No. 27 of 2017, assented to on 2 January 2018 and commenced on 5 January 2018. Insurance Regulation Order No. 16 of 2006, Schedule 1 on capital, Schedule 2 on solvency and Schedule 5 on fees. Insurance (Amendment) Regulations Order No. 6 of 2010, made on 13 February 2010, which set the captive capital and captive fees now in force. The Reserve Bank publishes all five instruments. The 2010 and 2017 copies on that site are image PDFs. The 2010 text below was read by optical character recognition of the Reserve Bank's file.",
+    "min_capital": {
+      "Captive insurer, general insurance business": "US$100,000, or such other amount as may be approved by the Reserve Bank (Insurance (Amendment) Regulations Order No. 6 of 2010, new Schedule 1 paragraph 1(1)(ba)). The original Act said VT 10 million. Section 31(2) of the Act, which contained that vatu figure, was repealed in 2009. The 2010 regulations are the current captive general floor.",
+      "Captive insurer, life insurance business": "US$200,000 (2010 regulations, substituted Schedule 1 paragraph 1(1)(c)). The original Act said VT 20 million for captive life. That subsection was repealed in 2009. The substituted paragraph replaced the former pure-reinsurer row of VT 100 million. A later pure-reinsurer floor was not found in the 2010 order, so the current pure-reinsurer figure is unverified.",
+      "Other insurers, for comparison": "An international or domestic company carrying on general insurance business: VT 30 million. An insurer other than a captive carrying on life insurance business: VT 25 million (Schedule 1, as amended in 2010). A mutual company maintains a reserve fund equal to its current liabilities plus 15 percent of its liabilities. The Reserve Bank may require a lesser or a higher amount after the 2010 change to Schedule 1 paragraph 1(2).",
+      "Currency and form": "The 2009 Act added section 31(4): the capital may be in the currency of the country where the risk is located. Section 31(3), which was not repealed, allows minimum capital in the form of an irrevocable letter of credit from a financial institution the supervisor approves. The 2010 regulations add that, for a captive, the capital may be in the currency of the country where the risk is located or as the Reserve Bank determines.",
+      "Solvency": "Assets must at least equal liabilities, and the insurer must hold the margin of solvency calculated under the regulations (Insurance Act, section 33). For a general insurer the margin is the greater of 20 percent of net premium income and 5 percent of the value of the loss reserves (2006 regulations, Schedule 2). The 2010 order defines net premium as gross premium, less returned premium, net of reinsurance premium payable. A life insurer's margin is based on the actuarial report, and the minimum is the approved capital at licensing."
+    },
+    "tax_notes": "The Insurance Act and the insurance regulations do not impose a premium tax. A corporate income tax rate was not found in those instruments. Whether Vanuatu imposes a company tax or another tax on a captive's profit, outside the Insurance Act, is unverified. The 2017 amendment deals with foreign tax-evasion offences in the supervision framework. It does not set a Vanuatu tax rate for a captive.",
+    "contact_name": "Reserve Bank of Vanuatu",
+    "contact_email": "rbvinfo@rbv.gov.vu",
+    "last_verified": "2026-12-15",
+    "source_urls": [
+      "https://rbv.gov.vu/index.php/en/financial-stability/prudential-framework/66-legislations-for-insurance",
+      "https://rbv.gov.vu/images/Legislations_for_Insurance/132_Insurance_Act_No_54_of_2005.pdf",
+      "https://rbv.gov.vu/images/Legislations_for_Insurance/Insurance_Amendment_Act_No29_of_2009.pdf",
+      "https://rbv.gov.vu/images/Legislations_for_Insurance/Insurance_Amendment_Act_No_27_of_2017.pdf",
+      "https://rbv.gov.vu/images/Legislations_for_Insurance/Insurance%20Regulation%20Order%20No16%20of%202006.pdf",
+      "https://rbv.gov.vu/images/Legislations_for_Insurance/Insurance_Amendment_Regulation_Order_No_6_of_2010.pdf",
+      "https://rbv.gov.vu/index.php/en/?catid=2&id=137:insurance-fees-and-penalties&view=article"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive insurers carrying on general insurance business",
+      "Captive insurers carrying on life insurance business",
+      "Captive insurance business may cover the parent, affiliated or associated companies, companies in a group or agency relationship, or another company the Reserve Bank approves",
+      "Protected cell companies. Each cell's ownership and business plan must be approved by the Reserve Bank",
+      "Domestic, external and international insurers, which are separate licence types and are not the captive row"
+    ],
+    "regulator_staff_count": "unverified. The Reserve Bank does not publish an insurance-supervision headcount on the pages reviewed.",
+    "fees": {
+      "licensing_incorporation": "US$250 application fee for a captive insurer. Insurance (Amendment) Regulations Order No. 6 of 2010 reduced the 2006 figure of US$500 to US$250. The Reserve Bank's current fee table states the same US$250. The application fee is paid when the application is made and is not refunded if the licence is refused. The 2010 order says captive fees may be in the currency of the country where the risk is located. Company-incorporation fees are not set in the Insurance Act.",
+      "annual_fees": "US$2,000 licence fee and US$2,000 renewal fee for a captive insurer, as substituted by the 2010 order for the 2006 figures of US$5,000. The Reserve Bank's current fee table states a captive licence fee of US$2,000. A licence remains in force for one year and is renewed on payment of the prescribed renewal fee. A certified copy of a licence is US$50 in the 2006 schedule. The 2010 order did not change that copy fee. Late payment of the licence fee is VT 1,000 for every day the failure continues, after the 2009 amendment of section 97(2). The Reserve Bank's fee page states the same VT 1,000 per day.",
+      "premium_tax_rate": "No premium tax is imposed by the Insurance Act or the insurance regulations. A corporate income tax rate for a captive is unverified."
+    },
+    "annual_filing_requirements": "A licensee keeps accounting records and brings them up to date quarterly, and it prepares annual financial statements (Insurance Act, section 45). An insurer's financial statements are audited. They are lodged not later than six months after the end of the financial year, or a longer period the supervisor permits. They follow International Accounting Standards. The statements include an audited balance sheet, income statement, and statement of source and application of funds. Every licensee also lodges the financial and non-financial returns the regulations require (section 41). A return that is late draws a penalty not exceeding VT 1,000 for every day the failure continues (section 97(1)). The Reserve Bank's fee page applies that VT 1,000 per day penalty to late quarterly and annual returns, including audited accounts. A captive must appoint a licensed insurance manager in Vanuatu (section 14(7)). A licensed insurer must have an approved auditor (section 43). At least two directors are required (section 55). The full-time qualified executive required by regulation 18 applies to an insurer other than a captive. A separate rule that the auditor must live in Vanuatu was not found.",
+    "captive_administrator": {
+      "name": "Reserve Bank of Vanuatu",
+      "email": "rbvinfo@rbv.gov.vu",
+      "phone": "(+678) 23333",
+      "fax": "(+678) 24231"
+    },
+    "licensing_speed": "The supervisor must grant or refuse the application within 90 days of receiving all additional information it required (Insurance Act, section 18(4)). After the grant, the licence document is issued within 14 days of the supervisor being satisfied that the applicant is in a position to comply (section 19(1)). No shorter standard processing time was published.",
+    "regulator": {
+      "name": "Reserve Bank of Vanuatu",
+      "address": "PMB 9062, Pierre Brunet Street, Port Vila, Vanuatu",
+      "website": "https://rbv.gov.vu/index.php/en/financial-stability/prudential-framework/66-legislations-for-insurance"
+    }
   },
   {
     "name": "Vermont",
@@ -4250,18 +4423,66 @@
   },
   {
     "name": "Virginia",
-    "summary": "Virginia law permits both stock and non-stock captive incorporations, with non-stock entities requiring a higher $4 million surplus. Association captives must demonstrate that they have been in existence for at least one year, unless each member contributes over $100,000 in gross annual premium. Pure captives are required to show aggregate annual premiums of at least $500,000.",
-    "jurisdiction": "Onshore (USA)",
-    "legislation": "Chapter 11, Title 38.2",
-    "min_capital": {
-      "Stock Company": "$1M Capital / $3M Surplus",
-      "Non-Stock Company": "$4M Surplus"
-    },
-    "tax_notes": "2.25% premium tax rate on gross written premiums",
     "slug": "virginia",
-    "contact_name": null,
-    "contact_email": null,
-    "last_verified": null,
-    "source_urls": []
+    "jurisdiction": "Onshore (USA)",
+    "summary": "Virginia has licensed captive insurers since 1980 under Chapter 11 of Title 38.2 of the Code of Virginia. The chapter applies only to pure captives and association captives domiciled in Virginia. The State Corporation Commission, through the Bureau of Insurance, issues the licence under the ordinary insurer-licensing article, Article 5 of Chapter 10. There is no reduced captive capital. A stock insurer needs at least $1,000,000 of fully paid-in capital and $3,000,000 of surplus. A mutual insurer needs at least $1,600,000 of surplus to be licensed, and at least $4,000,000 of surplus before it issues policies without contingent liability. The Bureau's captive application packet, form SCCBOI35 (5/26), states the stock deposit as $1,000,000 and the non-stock deposit as $2,000,000. That non-stock deposit is half of $4,000,000, not half of the $1,600,000 licensing surplus. A pure captive must be expected to produce at least $500,000 of aggregate gross annual premium. An association captive must be expected to produce at least $1,000,000, and the association must have existed for at least one year unless the Commission waives that year because each member would have gross annual premium above $100,000. Captives pay the ordinary Virginia insurance license tax. The general rate since 1989 is 2.25 percent of direct gross premium income, and Chapter 11 extends the tax to risks in states where the captive is not licensed and on which no other premium tax is paid. The Bureau does not publish a captive count, a captive-unit headcount, or a licensing timetable.",
+    "legislation": "Code of Virginia, Title 38.2, Chapter 11 (Captive Insurers), with licensing and capital under Title 38.2, Chapter 10, Article 5",
+    "legislation_year": 1980,
+    "applicable_legislation": "Code of Virginia sections 38.2-1100 through 38.2-1109, enacted as 1980 Acts of Assembly, chapter 665, and recodified in 1986. Capital and the licence application are Article 5 of Chapter 10, including sections 38.2-1024, 38.2-1025, 38.2-1028, 38.2-1029, 38.2-1030 and 38.2-1105. The premium tax is Title 58.1, Chapter 25, section 58.1-2501, applied to captives by section 38.2-1108. The annual statement is section 38.2-1300. The Bureau's captive instructions are form SCCBOI35 (5/26), and admission practice is Administrative Letter 2025-03 of 6 August 2025. No captive association site was found.",
+    "min_capital": {
+      "Stock captive": "Fully paid-in capital stock of at least $1,000,000 and surplus of at least $3,000,000 (section 38.2-1028). Chapter 11 has no lower captive floor. Section 38.2-1105 requires the stock captive to deposit with the State Treasurer cash, bonds or securities equal to the minimum capital, which the Bureau's packet states as $1,000,000. The Treasurer accepts an approved irrevocable letter of credit from a national or state bank instead of that deposit. Section 38.2-1106 separately allows the minimum surplus to be held, with Commission approval, in an irrevocable letter of credit.",
+      "Mutual or non-stock captive, licensing surplus": "A mutual insurer is not licensed unless it has surplus of at least $1,600,000 (section 38.2-1029). Section 38.2-1105 requires a mutual captive to deposit 50 percent of the minimum surplus required by Article 5. Fifty percent of $1,600,000 is $800,000. The statute uses the word mutual. Section 38.2-1104 allows a captive without shares to be incorporated as a nonstock corporation.",
+      "Non-stock captive, Bureau deposit figure": "The Bureau's captive packet states that a non-stock captive must deposit an amount equal to 50 percent of its minimum surplus, and it prints that deposit as $2,000,000. That figure is 50 percent of $4,000,000. Section 38.2-1030 requires at least $4,000,000 of surplus before a domestic or foreign mutual insurer issues policies without contingent liability. The packet does not mention the $1,600,000 licensing surplus. The Code and the packet are both official. They do not state one non-stock number.",
+      "Pure captive, premium threshold": "The Commission does not issue the licence until it is satisfied that the coverage would develop aggregate gross annual premiums of at least $500,000 (section 38.2-1102(B)(1)).",
+      "Association captive, premium threshold": "Aggregate gross annual premiums of at least $1,000,000, and the insurance association has existed for at least one year (section 38.2-1102(B)(2)). The Commission may waive the one-year requirement if it is satisfied that each member would have gross annual premium in excess of $100,000.",
+      "Where the office and records sit": "The principal office and the home office of every captive must be in Virginia (section 38.2-1104(E))."
+    },
+    "tax_notes": "Section 38.2-1108 says a captive transacting business in Virginia pays the taxes in Title 58.1, Chapter 25, except that the taxes are also paid on risks and property in any state where the captive is not licensed and on which no premium tax is otherwise paid or payable. Section 58.1-2501 sets the license tax, for taxable years from 1989, at two and one-fourth percent of direct gross premium income for the property, casualty, marine, surety and similar classes in sections 38.2-109 through 38.2-134, other than workers' compensation insurance taxed under section 65.2-1000. Life insurance is also two and one-fourth percent. Industrial sick benefit insurance is one percent. A due date for the captive return was not extracted from Chapter 25. The Bureau's captive packet says that, after licensure, policy rates and forms must be filed and approved before business begins. Section 38.2-1107 says a captive is not required to join a rating organization. Section 38.2-1109 says the other insurance laws apply except as Chapter 11 provides.",
+    "contact_name": "Company Licensing, Bureau of Insurance, State Corporation Commission",
+    "contact_email": "BOICOLIC@scc.virginia.gov",
+    "last_verified": "2026-12-15",
+    "source_urls": [
+      "https://law.lis.virginia.gov/vacodefull/title38.2/chapter11/",
+      "https://law.lis.virginia.gov/vacode/title38.2/chapter10/section38.2-1024/",
+      "https://law.lis.virginia.gov/vacode/title38.2/chapter10/section38.2-1028/",
+      "https://law.lis.virginia.gov/vacode/title38.2/chapter10/section38.2-1029/",
+      "https://law.lis.virginia.gov/vacode/title38.2/chapter10/section38.2-1030/",
+      "https://law.lis.virginia.gov/vacode/title38.2/chapter11/section38.2-1102/",
+      "https://law.lis.virginia.gov/vacode/title38.2/chapter11/section38.2-1105/",
+      "https://law.lis.virginia.gov/vacode/title38.2/chapter11/section38.2-1108/",
+      "https://law.lis.virginia.gov/vacode/title58.1/chapter25/section58.1-2501/",
+      "https://law.lis.virginia.gov/vacode/title38.2/chapter13/section38.2-1300/",
+      "https://www.scc.virginia.gov/regulated-industries/companies/for-insurance-companies/company-licensing-and-amendments/",
+      "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/for-companies/company-licensing-and-amendments--/captive.pdf",
+      "https://www.scc.virginia.gov/media/sccvirginiagov-home/regulated-industries/insurance/insurance-companies/administration-of-insurance-regulation-in-virginia/administrative-letters/al-2025-03.pdf",
+      "https://www.scc.virginia.gov/regulated-industries/companies/"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Pure captive insurers, insuring only the parent, the parent's subsidiaries, and associated and affiliated companies",
+      "Association captive insurers, insuring only the risks of the members of an insurance association",
+      "Stock captives and captives without shares of capital stock",
+      "Classes named in sections 38.2-110 through 38.2-120, 38.2-124 and 38.2-126, and reinsurance under section 38.2-136. The Bureau's application lists fire, miscellaneous property, ocean marine, inland marine, workers' compensation and employers' liability, other liability, automobile liability, automobile physical damage, fidelity, glass, burglary and theft, boiler and machinery, animal, and water damage",
+      "Personal lines only if the individual is a parent. Personally owned motor vehicles and homeowners insurance, and any component of them, are prohibited"
+    ],
+    "regulator_staff_count": "unverified. The Bureau does not publish a captive-staff headcount. The captive packet names a company-licensing manager. The current licensing directory gives captives the shared Company Licensing mailbox rather than that person, so no staff name is used here.",
+    "fees": {
+      "licensing_incorporation": "Nonrefundable licence application fee of $500 (section 38.2-1024). The Bureau's captive packet asks for a $500 check payable to the Treasurer of Virginia. The licence expires on the next 30 June and is renewed under section 38.2-1025. Section 38.2-1025 does not state a separate renewal dollar fee. Charter fees are paid to the Clerk of the State Corporation Commission and are not set in Chapter 11.",
+      "annual_fees": "No captive-specific annual licence fee was found in Chapter 11 or in section 38.2-1025. The annual charge Chapter 11 identifies is the Chapter 25 license tax. Administrative Letter 2025-03 does not add a captive renewal fee.",
+      "premium_tax_rate": "2.25 percent of direct gross premium income for the classes in section 58.1-2501, in effect since taxable year 1989, including life insurance. Workers' compensation is excepted where section 65.2-1000 imposes the tax. Industrial sick benefit insurance is 1 percent. Section 38.2-1108 also taxes risks and property situated in a state where the captive is not licensed and on which no premium tax is otherwise paid. A due date was not extracted."
+    },
+    "annual_filing_requirements": "On or before 1 March, every licensed insurer files an annual statement of its financial condition as at 31 December of the previous year (section 38.2-1300). The Commission prescribes the filing. Unless the Commission prescribes otherwise, the statement uses the NAIC annual-statement blank and the NAIC accounting practices and procedures. A domestic or foreign insurer's statement is signed by at least two principal officers. A copy is filed electronically with the NAIC by 1 March, together with any actuarial certification the Commission requires, unless an exemption is granted. Section 38.2-1109 makes this article applicable to captives. No captive-only statement form or fiscal-year option was found in Chapter 11. The licence expires on 30 June and is renewed annually. The Commission may refuse renewal if required capital and surplus are impaired.",
+    "captive_administrator": {
+      "name": "Company Licensing, Bureau of Insurance, State Corporation Commission",
+      "email": "BOICOLIC@scc.virginia.gov",
+      "phone": "(804) 371-9741",
+      "fax": null
+    },
+    "licensing_speed": "No published standard timeline. Neither Chapter 11 nor Administrative Letter 2025-03 nor the captive packet states a number of days. The packet says applicants should first discuss plans with Company Licensing, and that a letter of tentative approval is issued if the Bureau determines the applicant can meet its obligations.",
+    "regulator": {
+      "name": "Virginia State Corporation Commission, Bureau of Insurance",
+      "address": "1300 East Main Street, 3rd floor, Richmond, Virginia 23219. Mailing address: P.O. Box 1157, Richmond, Virginia 23218",
+      "website": "https://www.scc.virginia.gov/regulated-industries/companies/for-insurance-companies/company-licensing-and-amendments/"
+    }
   }
 ]
