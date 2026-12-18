@@ -64,7 +64,7 @@ function checkJsonLd(filePath, expectedDateModified) {
     }
 }
 
-// 1. Verify all 71 domicile pages
+// 1. Verify all 74 domicile pages
 for (const d of domiciles) {
     const fp = path.join(ROOT, 'domiciles', `${d.slug}.html`);
     if (!fs.existsSync(fp)) {

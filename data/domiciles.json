@@ -2077,6 +2077,53 @@
     }
   },
   {
+    "slug": "indiana",
+    "name": "Indiana",
+    "summary": "Indiana does not have a domestic captive insurance licensing statute. Instead, Indiana Code section 27-1-2-2.3—added by P.L.129-2014, SEC.3 (effective retroactively to 1 January 2013) and amended by P.L.242-2015, SEC.42—establishes a registration and flat-tax regime for qualifying foreign and alien captive insurers doing business in Indiana. Under section 27-1-2-2.3, a qualifying captive insurer must be supervised in its foreign or alien domicile, owned by a person conducting business in Indiana, exclusively insure property and casualty risks of its parent, affiliates, or controlled unaffiliated businesses (including risk-sharing reinsurance with other qualifying foreign or alien captives), and either be owned or controlled by an Indiana state educational institution (IC 21-7-13-32) or have an Internal Revenue Code Section 831(b) election in effect. Qualifying captives are exempt from obtaining a certificate of authority under IC 27-1-6 (domestic formation) or IC 27-1-17 (foreign admission), must register with the Indiana Department of Insurance (IDOI) through NAIC OPTins, and pay a flat annual tax of $2,500 due before 15 April of the following calendar year. IDOI does not publish a count or directory of registered captive insurers under IC 27-1-2-2.3, nor does it publish a captive-unit staff count or registration turnaround time. No Indiana captive insurance association site was found. The Captive Insurer Registration page lists Debra Graves, Premium Tax Auditor, as the non-OPTins contact and publishes a named email for her with no captive-unit inbox.",
+    "jurisdiction": "Onshore (USA)",
+    "legislation": "Indiana Code § 27-1-2-2.3 (Captive insurers)",
+    "legislation_year": 2014,
+    "applicable_legislation": "Indiana Code § 27-1-2-2.3, added by P.L.129-2014, SEC.3 (effective retroactively to 1 January 2013) and amended by P.L.242-2015, SEC.42, in Title 27, Article 1, Chapter 2 (Indiana Insurance Law). Subsection (c) states that except as provided in section 27-1-2-2.3, Article 1 of Title 27 does not apply to a qualifying captive insurer. Subsection (d)(1) exempts a qualifying captive insurer doing business in Indiana from obtaining a certificate of authority under IC 27-1-6 for domestic formation or IC 27-1-17 for foreign company admission. Indiana has no dedicated domestic captive licensing chapter in the 2026 Indiana Code; domestic risk retention groups and traditional insurers are formed separately under general Indiana Insurance Law. No state captive insurance association was found.",
+    "min_capital": {
+      "Domestic captive formation": "Not applicable under IC 27-1-2-2.3. Indiana does not license domestic captive insurers under a dedicated captive statute; IC 27-1-2-2.3 applies only to foreign and alien captive insurers supervised in their home jurisdiction.",
+      "Foreign or alien captive registration": "No Indiana statutory minimum capital or surplus amount is prescribed in IC 27-1-2-2.3. The captive insurer must be supervised in its foreign or alien domiciliary jurisdiction (IC 27-1-2-2.3(a)(1))."
+    },
+    "tax_notes": "Under IC 27-1-2-2.3(d)(3) and (e)(2), every qualifying foreign or alien captive insurer doing business in Indiana must pay into the state treasury a flat annual tax of $2,500 for each calendar year, payable before 15 April of the following calendar year. IDOI's Captive Insurer Registration page instructs that the electronic registration form and $2,500 payment must be submitted via NAIC OPTins, with an OPTins account established at least three weeks prior to the 15 April due date. Under IC 27-1-2-2.3(f), the state and its political subdivisions may not impose any other license fee, privilege tax, or other tax on a qualifying captive insurer, except the $2,500 annual tax and any applicable tax on real and tangible personal property of the captive insurer.",
+    "contact_name": "Debra Graves, Premium Tax Auditor, Financial Services Division",
+    "contact_email": null,
+    "last_verified": "2026-12-18",
+    "source_urls": [
+      "https://www.in.gov/idoi/companyentity-financial-compliance/other-entities-initial-registration-requirements/captive-insurer-registration/",
+      "https://www.in.gov/idoi/companyentity-financial-compliance/",
+      "https://www.in.gov/idoi/companyentity-financial-compliance/lists-by-type-or-category/",
+      "https://iga.in.gov/ic/2026/Title_27/Article_1/Chapter_2.pdf",
+      "https://www.in.gov/idoi/files/May-20-2025-Minutes.pdf"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Foreign or alien property and casualty captive insurers (registration only; no domestic captive charter under IC 27-1-2-2.3) that are owned by a person conducting business in Indiana, supervised in their home jurisdiction, and either owned or controlled by a state educational institution (IC 21-7-13-32) or operating under an active IRC Section 831(b) election"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "No separate application or certificate of authority fee under IC 27-1-2-2.3; qualifying foreign and alien captives are exempt from obtaining a certificate of authority under IC 27-1-6 or IC 27-1-17 and register electronically via NAIC OPTins.",
+      "annual_fees": "No separate annual license fee is permitted under IC 27-1-2-2.3(f). Qualifying registered captives pay only the $2,500 annual tax under IC 27-1-2-2.3(d)(3) (plus any applicable real and tangible personal property taxes).",
+      "premium_tax_rate": "Flat $2,500 per calendar year doing business in Indiana, due before 15 April of the following calendar year via NAIC OPTins (IC 27-1-2-2.3(d)(3), (e)(2)). No percentage premium tax rate is imposed."
+    },
+    "annual_filing_requirements": "IC 27-1-2-2.3 requires a qualifying foreign or alien captive insurer doing business in Indiana to register with the commissioner and remit the $2,500 annual tax before 15 April of the following calendar year via NAIC OPTins (with the electronic registration form available inside OPTins and an OPTins account required at least three weeks prior to 15 April). Subsection (c) exempts qualifying captives from the rest of Title 27, Article 1; no Indiana annual financial statement, CPA audit, actuarial opinion, or IDOI examination schedule is imposed by IC 27-1-2-2.3.",
+    "captive_administrator": {
+      "name": "Debra Graves, Premium Tax Auditor, Financial Services Division",
+      "email": null,
+      "phone": "(317) 232-1993",
+      "fax": null
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Indiana Department of Insurance, Financial Services Division",
+      "address": "311 W. Washington Street, Suite 103, Indianapolis, IN 46204-2787",
+      "website": "https://www.in.gov/idoi/companyentity-financial-compliance/other-entities-initial-registration-requirements/captive-insurer-registration/"
+    }
+  },
+  {
     "name": "Ireland",
     "slug": "ireland",
     "jurisdiction": "Onshore (EU)",
@@ -2594,6 +2641,83 @@
     }
   },
   {
+    "slug": "louisiana",
+    "name": "Louisiana",
+    "summary": "Louisiana licenses domestic captive insurance companies under Subpart S of Chapter 2 of the Louisiana Insurance Code (La. R.S. 22:550.1 through 22:550.32), originally enacted by Acts 2008, No. 403 (effective 1 January 2009) and comprehensively modernized as the Creating Holistic Options in Coverage for Enterprise and Self-Insurance (CHOICES) Law by Acts 2025, No. 313 (effective 1 August 2025), with further refinements enacted by Acts 2026, No. 326 (effective 22 May 2026). In 2026, the Louisiana Department of Insurance (LDI) also proceeded with rulemaking for Regulation 139 (LAC 37:XIII.Chapter 215) to implement the CHOICES Law. Recognized structures include pure captives, association captives, risk retention groups, branch captives, affiliated reinsurance companies, and dormant captives. Act 313 reduced minimum unimpaired paid-in capital and surplus to $250,000 for pure and branch captives and $500,000 for association captives, while setting minimums of $1,000,000 for risk retention groups, $5,000,000 for affiliated reinsurance companies, and $25,000 for dormant captives (if previously capitalized). Initial fees under R.S. 22:821(B)(40) are a $500 application fee and a $6,000 actuarial review fee. Act 313 replaced prior domestic-insurer taxation with a dedicated captive premium tax under R.S. 22:550.23 of 0.15% on direct premiums and tiered rates from 0.214% down to 0.024% on assumed reinsurance premiums, subject to a $7,500 annual minimum and $200,000 annual maximum. LDI's FY 2025 Annual Report (covering FY 2024-2025, prior to the CHOICES Law taking effect) reports 3 licensed captives at fiscal year-end and 0 new captive applications received or approved during that fiscal year; no breakdown by captive type or post-CHOICES 2026 count is yet published. No Louisiana captive insurance association site was found. LDI publishes both a named contact (Lorie Gasior, Captive Program Manager) and a dedicated captive-unit inbox (captives@ldi.la.gov).",
+    "jurisdiction": "Onshore (USA)",
+    "legislation": "Louisiana Revised Statutes Title 22, Chapter 2, Subpart S (R.S. 22:550.1–550.32, CHOICES Law) and R.S. 22:821(B)(40)",
+    "legislation_year": 2008,
+    "applicable_legislation": "La. R.S. 22:550.1 through 22:550.32, originally enacted by Acts 2008, No. 403 (effective 1 January 2009) and redesignated by Acts 2009, No. 503. Overhauled by Acts 2025, No. 313 (HB 635, effective 1 August 2025), designating Subpart S as the Creating Holistic Options in Coverage for Enterprise and Self-Insurance (CHOICES) Law, adding R.S. 22:821(B)(40) for captive licensing fees, and enacting provisions for branch captives (R.S. 22:550.29), affiliated reinsurance companies (R.S. 22:550.30), and dormant captives (R.S. 22:550.31). Further amended by Acts 2026, No. 326 (HB 904, effective 22 May 2026), which expanded permissible capital forms, clarified the $100,000 deposit requirement for association captives (R.S. 22:550.11), aligned domestic RRG annual statement and governance requirements with NAIC standards (R.S. 22:550.14 and 22:550.21), updated rate-filing authority (R.S. 22:550.24), and provided for LDI retention of captive premium tax revenues to fund captive regulation (R.S. 22:550.23(H)). LDI issued a Notice of Intent in the May 2026 Louisiana Register to promulgate Regulation 139 (LAC 37:XIII.Chapter 215) implementing the CHOICES Law. No state captive insurance association was found.",
+    "min_capital": {
+      "Pure captive": "Not less than $250,000 of unimpaired paid-in capital and surplus, plus any additional capital or surplus prescribed by the commissioner (R.S. 22:550.10(A), (F)).",
+      "Association captive": "Not less than $500,000 of unimpaired paid-in capital and surplus, plus any additional amount prescribed by the commissioner (R.S. 22:550.10(B), (F)). In addition, before receiving a certificate of authority, an association captive must deposit $100,000 in money or U.S., Louisiana, or Louisiana political subdivision bonds with a Louisiana-located bank or savings and loan association and submit a safekeeping or trust receipt to the commissioner (R.S. 22:550.11(A)).",
+      "Risk retention group": "Not less than $1,000,000 of unimpaired paid-in capital and surplus, plus any additional amount prescribed by the commissioner (R.S. 22:550.10(C), (F)).",
+      "Branch captive": "Not less than $250,000 of unimpaired paid-in capital and surplus (or an amount required as security under R.S. 22:550.29(B)–(C), including reserves on branch business via a U.S. trust fund or irrevocable letter of credit) (R.S. 22:550.10(D), 22:550.29).",
+      "Affiliated reinsurance company": "Not less than $5,000,000 of unimpaired paid-in capital and surplus, plus any additional amount prescribed by the commissioner (R.S. 22:550.30).",
+      "Dormant captive": "Not less than $25,000 of unimpaired paid-in capital and surplus; however, a dormant captive that had never capitalized is not required to add capital upon entering dormancy (R.S. 22:550.31(C)(1)).",
+      "Form of capital": "Cash, cash equivalents, bonds, marketable securities, surplus debentures, letters of credit, a trust approved by and pledged to the commissioner, direct general obligations of the U.S. government, or any other form of capital approved by the commissioner (R.S. 22:550.10(E), as amended by Acts 2026, No. 326)."
+    },
+    "tax_notes": "Under La. R.S. 22:550.23 (as overhauled by Acts 2025, No. 313 and amended by Acts 2026, No. 326), every captive insurance company pays an annual premium tax to the commissioner on or before 1 March on prior calendar year premiums. Direct premiums (net of return premiums and unabsorbed premium dividends) are taxed at 0.15% (R.S. 22:550.23(A)). Assumed reinsurance premiums are taxed at 0.214% on the first $20 million, 0.143% on the next $20 million, 0.048% on the next $20 million, and 0.024% on each dollar thereafter, excluding risks already taxed on a direct basis and certain loss-reserve assumption transfers (R.S. 22:550.23(B)). The annual aggregate tax is subject to a $7,500 minimum and a $200,000 maximum (R.S. 22:550.23(C)). Two or more captives under common ownership and control are taxed as a single captive subject to the minimum/maximum caps (R.S. 22:550.23(F)). The R.S. 22:832 investment tax reduction does not apply (R.S. 22:550.23(D)). Multi-year policies are prorated annually (R.S. 22:550.23(I)). Dormant captives holding a certificate of dormancy are exempt from R.S. 22:550.23 tax (R.S. 22:550.31(D)). The section 550.23 tax is in lieu of all other state, parish, city, or municipal occupation or other taxes except meals and rooms taxes, sales and use taxes, and ad valorem taxes on real and personal property used in the production of income (R.S. 22:550.23(G)). Note: LDI's January 2026 Financial Filing Instructions checklist still contained pre-Act 313 wording referencing domestic-insurer tax rates, whereas R.S. 22:550.23 governs the enacted statutory rates effective 1 August 2025.",
+    "contact_name": "Lorie Gasior, Captive Program Manager",
+    "contact_email": "captives@ldi.la.gov",
+    "last_verified": "2026-12-18",
+    "source_urls": [
+      "https://ldi.la.gov/industry/company-licensing/captive-insurers",
+      "https://ldi.la.gov/docs/default-source/documents/licensing/companies/captive-insurer.pdf?sfvrsn=8bc7c52_54",
+      "https://ldi.la.gov/docs/default-source/documents/financialsolvency/financial-filing/2026-captives.pdf?sfvrsn=520a5852_0",
+      "https://ldi.la.gov/public-hearing-and-rulemaking-notices/rulemaking-notices---regulation-139",
+      "https://ldi.la.gov/docs/default-source/documents/legaldocs/regulations/noi/noi-reg-139-(website).pdf",
+      "https://www.ldi.la.gov/docs/default-source/documents/publicaffairs/annualreports/ar_fy2025_web.pdf",
+      "https://legis.la.gov/Legis/Law.aspx?d=509483",
+      "https://legis.la.gov/Legis/Law.aspx?d=509484",
+      "https://legis.la.gov/Legis/Law.aspx?d=509492",
+      "https://legis.la.gov/Legis/Law.aspx?d=509493",
+      "https://legis.la.gov/Legis/Law.aspx?d=509495",
+      "https://legis.la.gov/Legis/Law.aspx?d=509496",
+      "https://legis.la.gov/Legis/Law.aspx?d=509503",
+      "https://legis.la.gov/Legis/Law.aspx?d=509504",
+      "https://legis.la.gov/Legis/Law.aspx?d=509505",
+      "https://legis.la.gov/Legis/Law.aspx?d=1430906",
+      "https://legis.la.gov/Legis/Law.aspx?d=1430907",
+      "https://legis.la.gov/Legis/Law.aspx?d=1430908",
+      "https://legis.la.gov/Legis/Law.aspx?d=507599",
+      "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1430198",
+      "https://legis.la.gov/LEGIS/ViewDocument.aspx?d=1472933"
+    ],
+    "stats": {
+      "reporting_year": 2025,
+      "total_captives": 3,
+      "new_captives": 0
+    },
+    "types_allowed": [
+      "Pure captive insurance companies",
+      "Association captive insurance companies",
+      "Domestic risk retention groups",
+      "Branch captive insurance companies (alien captives operating through a Louisiana branch)",
+      "Affiliated reinsurance companies",
+      "Dormant captive insurance companies (certificate of dormancy)"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "$500 initial application fee for a certificate of authority plus a $6,000 initial actuarial review fee due upon application submission (R.S. 22:821(B)(40) and LDI Captive Insurers page). Reactivation of a dormant captive certificate of authority carries a $500 application fee (R.S. 22:550.31(C)(3)).",
+      "annual_fees": "No separate annual license renewal fee is stated in R.S. 22:821(B)(40) or on LDI's Captive Insurers page. Captives pay the annual premium tax under R.S. 22:550.23 (minimum $7,500) and bear the expenses and charges of statutory examinations conducted at least once every five years (R.S. 22:550.22).",
+      "premium_tax_rate": "0.15% on direct premiums (net of return premiums) and tiered rates on assumed reinsurance premiums: 0.214% on the first $20 million, 0.143% on the next $20 million, 0.048% on the next $20 million, and 0.024% thereafter. Annual aggregate minimum $7,500; annual aggregate maximum $200,000. Due on or before 1 March (R.S. 22:550.23). Dormant captives are exempt (R.S. 22:550.31(D))."
+    },
+    "annual_filing_requirements": "Under La. R.S. 22:550.21 and LDI's 2026 Financial Filing Instructions, every licensed captive must file: (1) on or before 1 March, an annual statement of financial condition for the prior year-end (Louisiana Captive Annual Report, LCAR) and any plan-of-operation amendments, verified by oath of at least two executive officers (domestic RRGs file on the NAIC Annual Statement Blank using NAIC statutory accounting; affiliated reinsurance companies report using NAIC statutory accounting under R.S. 22:550.30); (2) on or before 1 March, an annual Statement of Actuarial Opinion certifying loss and loss-expense reserves by a commissioner-approved qualified actuary; (3) on or before 1 March, electronic premium tax filing through LDI's Industry Access Portal and annual contact certification under Regulation 117; and (4) on or before 30 June, U.S. GAAP audited financial statements prepared by an independent CPA (including CPA report, financial statements, notes, internal controls report, accountant's letter, and actuarial analysis application). Dormant captives file a verified financial condition report prior to 1 March (R.S. 22:550.31(C)(2)). LDI examines each captive at least once every five years at the captive's expense (R.S. 22:550.22). Captives must maintain a principal place of business in Louisiana, bank arrangements in Louisiana, a commissioner-approved captive manager, CPA, and actuary, a registered agent, and hold at least one annual board meeting in Louisiana (quarterly for association captives) (R.S. 22:550.14).",
+    "captive_administrator": {
+      "name": "Lorie Gasior, Captive Program Manager",
+      "email": "captives@ldi.la.gov",
+      "phone": "(225) 342-0800",
+      "fax": "(225) 342-3078"
+    },
+    "licensing_speed": "No published number of days. LDI requires a pre-application submission and evaluation meeting before filing a formal application.",
+    "regulator": {
+      "name": "Louisiana Department of Insurance, Captive Licensing",
+      "address": "Mailing: P.O. Box 94214, Baton Rouge, LA 70804-9214. Physical: 1702 N. Third Street, Baton Rouge, LA 70802.",
+      "website": "https://ldi.la.gov/industry/company-licensing/captive-insurers"
+    }
+  },
+  {
     "name": "Luxembourg",
     "slug": "luxembourg",
     "jurisdiction": "Onshore (EU)",
@@ -2648,6 +2772,72 @@
       "name": "Commissariat aux Assurances",
       "address": "11, rue Robert Stumper, L-2557 Luxembourg",
       "website": "https://www.caa.lu/en/documentation/laws"
+    }
+  },
+  {
+    "slug": "maine",
+    "name": "Maine",
+    "summary": "Maine licenses captive insurance companies under Title 24-A M.R.S. Chapter 83 (§§ 6701–6725), originally enacted by PL 1997, c. 435 and substantially modernized in 2009 (PL 2009, c. 335) and 2017 (PL 2017, c. 169, Pt. G). Permitted structures include pure captives (including pure nonprofit captives), association captives, industrial insured captives, sponsored captives with protected cells, branch captives (limited to ERISA employee benefit business), and risk retention groups. Minimum unimpaired paid-in capital and surplus is $250,000 for a pure captive, $500,000 for an industrial insured or sponsored captive, $750,000 for an association captive (with a statutory reserve exception for qualifying health-only association captives), and $1,000,000 for a risk retention group. Maine charges no premium tax on captives: Title 36 § 2513-B (the former captive premium tax) was repealed by PL 2007, c. 240, Pt. KKKK, § 2, and Title 36 § 2513 explicitly exempts captives formed or licensed under Title 24-A Chapter 83 from the state's 2% insurance premium tax; instead, captives with Maine net income are subject to Maine corporate income tax under Title 36 Chapter 817 (§ 5200). Statutory fees under Title 24-A § 601(1) and (3) are capped at $1,000 for initial application, $100 for issuance and each annual continuation, and $100 for annual statement filing, plus the annual Bureau maintenance assessment under Title 24-A § 237 ($100 minimum). The Maine Bureau of Insurance 2024 Annual Report (published April 2026, Table 15) reports 3 licensed captives in Maine for every year from 2020 through 2024, with no breakdown by captive type and no 2025 or 2026 count yet published. No Maine captive insurance association site was found. The Bureau's Contacts by Responsibility page lists Alex Bourne as the Captives contact with a named email and publishes a general Bureau inbox (Insurance.PFR@maine.gov) with no dedicated captive-unit inbox.",
+    "jurisdiction": "Onshore (USA)",
+    "legislation": "Maine Revised Statutes Title 24-A, Chapter 83 (§§ 6701–6725, Captive Insurance Companies) and Title 36, §§ 2513 and 5200",
+    "legislation_year": 1997,
+    "applicable_legislation": "Title 24-A M.R.S. Chapter 83 (§§ 6701–6725), enacted by PL 1997, c. 435, § 1 (An Act to Authorize Captive Insurance Companies). Major amendments include PL 2007, c. 240, Pt. KKKK (repealing the captive premium tax in Title 36 § 2513-B and exempting captives under Title 36 § 2513); PL 2009, c. 335 (adding sponsored captives in § 6724, branch captives in § 6725, controlled unaffiliated business rules in § 6721, reciprocal conversions in § 6722, and updating capital requirements); PL 2011, c. 90, Pt. I (association health captives); PL 2013, c. 238, Pt. E (RRG rulemaking); and PL 2017, c. 169, Pt. G (LLC formation, audited financial statements, and controlled unaffiliated business definitions). Under § 6719, other Maine insurance laws do not apply to captives unless referenced in Chapter 83. Under § 6720, fees, taxes, and assessments in Title 24-A §§ 237, 601, and 602 apply to captives. No state captive insurance association was found.",
+    "min_capital": {
+      "Pure captive": "Not less than $250,000 of unimpaired paid-in capital and surplus (24-A M.R.S. § 6704(1)(A)).",
+      "Association captive": "Not less than $750,000 of unimpaired paid-in capital and surplus, except for an association captive insuring only health risks that elects § 6706(2-A) coverage, maintains adequate reserves (presumed adequate if members have at least $100,000,000 aggregate net worth and funds cover at least 3 months of claims and expenses), and maintains reinsurance unless waived or modified (24-A M.R.S. § 6704(1)(B)).",
+      "Industrial insured captive": "Not less than $500,000 of unimpaired paid-in capital and surplus (24-A M.R.S. § 6704(1)(C)).",
+      "Sponsored captive": "Not less than $500,000 of unimpaired paid-in capital and surplus (24-A M.R.S. § 6704(1)(D)).",
+      "Risk retention group": "Not less than $1,000,000 of unimpaired paid-in capital and surplus (24-A M.R.S. § 6704(1)(E)).",
+      "Branch captive": "Must establish and maintain a U.S. trust fund or irrevocable letter of credit at least equal to the pure captive minimum ($250,000 under § 6704(1)(A)) plus reserves on branch policies and reinsurance contracts (24-A M.R.S. § 6725(3)).",
+      "Form and additional capital": "Cash, an irrevocable letter of credit issued by a Maine-chartered bank or Federal Reserve member bank, or any other security approved by the superintendent (24-A M.R.S. § 6704(2)). The superintendent may prescribe additional capital based on type, volume, and nature of business (§ 6704(1))."
+    },
+    "tax_notes": "Maine imposes no premium tax on captive insurance companies. The former captive premium tax (Title 36 M.R.S. § 2513-B) was repealed by PL 2007, c. 240, Pt. KKKK, § 2, and Title 36 § 2513 expressly excludes captive insurance companies formed or licensed under Title 24-A, Chapter 83 (or under the laws of another state) from Maine's 2% insurance premium tax. Captive insurance companies are instead subject to Maine corporate income tax under Title 36, Chapter 817 (§ 5200) on Maine net income. For tax years beginning on or after 1 January 2018, the corporate income tax brackets under § 5200(1-A) are 3.5% on net income up to $350,000; $12,250 plus 7.93% on excess over $350,000 up to $1,050,000; $67,760 plus 8.33% on excess over $1,050,000 up to $3,500,000; and $271,845 plus 8.93% on excess over $3,500,000. Captives with no taxable net income pay no Maine corporate income tax. Separately, under Title 24-A §§ 6720 and 237, captives are subject to the annual Bureau of Insurance maintenance assessment in proportion to direct gross premiums written on Maine risks (capped at 0.2% across any biennial period, with a $100 annual minimum).",
+    "contact_name": "Alex Bourne, Captives Contact, Maine Bureau of Insurance",
+    "contact_email": null,
+    "last_verified": "2026-12-18",
+    "source_urls": [
+      "https://www.maine.gov/pfr/insurance/licensees/insurance-companies/captives",
+      "https://www.maine.gov/pfr/insurance/about/contact",
+      "https://www.maine.gov/pfr/insurance/about/contact/contacts-by-responsibility",
+      "https://legislature.maine.gov/statutes/24-a/title24-Ach83.pdf",
+      "https://legislature.maine.gov/statutes/24-a/title24-Asec601.html",
+      "https://legislature.maine.gov/statutes/24-a/title24-Asec237.html",
+      "https://legislature.maine.gov/statutes/36/title36sec2513.html",
+      "https://legislature.maine.gov/statutes/36/title36sec2513-B.html",
+      "https://legislature.maine.gov/statutes/36/title36sec5200.html",
+      "https://lldc.mainelegislature.org/Open/Rpts/hg9386_5_m34_2024.pdf"
+    ],
+    "stats": {
+      "reporting_year": 2024,
+      "total_captives": 3
+    },
+    "types_allowed": [
+      "Pure captive insurance companies (stock corporation, nonprofit corporation, or LLC)",
+      "Pure nonprofit captive insurance companies",
+      "Association captive insurance companies (stock, mutual, reciprocal, or LLC)",
+      "Industrial insured captive insurance companies (stock, mutual, reciprocal, or LLC)",
+      "Sponsored captive insurance companies with protected cells (stock, nonprofit corporation, or LLC)",
+      "Branch captive insurance companies (alien captives writing ERISA employee benefit business in Maine)",
+      "Risk retention groups"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Pursuant to 24-A M.R.S. §§ 6702(5), 6720, and 601(1)(A)–(B), maximum statutory fees are $1,000 for filing the initial certificate of authority application and $100 for initial license issuance (reinstatement under § 415 is $350; charter document amendments or name reservation are $25 under § 601(2)).",
+      "annual_fees": "Annual certificate of authority continuation fee not exceeding $100 (24-A M.R.S. § 601(1)(B)), annual statement filing fee not exceeding $100 (§ 601(3)), and annual Bureau of Insurance maintenance assessment under § 237 (proportional to Maine direct gross premiums, capped at 0.2% per biennium, $100 minimum; billed by 1 July and payable by 10 August).",
+      "premium_tax_rate": "0% (no premium tax). Title 36 § 2513-B was repealed in 2007 and Title 36 § 2513 exempts Chapter 83 captives from Maine's 2% insurance premium tax. Captives are subject to Maine corporate income tax under Title 36 § 5200 (3.5% to 8.93% on Maine net income)."
+    },
+    "annual_filing_requirements": "Under 24-A M.R.S. § 6707, every captive must submit an annual financial statement audited by an independent CPA on or before the last day of the 6th month following its fiscal year-end (30 June for calendar-year captives), including an actuarial opinion on known and IBNR reserves by a member of the American Academy of Actuaries or qualified loss reserve specialist. Association and industrial insured captives must prepare audited statements under statutory accounting principles (SAP) and also file verified annual and quarterly statements substantially similar to NAIC statements under §§ 423 and 423-A; other captives (including pure and sponsored captives) may elect GAAP or SAP for audited statements. Branch captives must file verified copies of their home-jurisdiction reports prior to 1 March (or within 60 days of fiscal year-end with superintendent approval) (§ 6725(5)). Examinations are conducted at least once every 3 years at the captive's expense, extendable to 5 years if the captive undergoes a satisfactory comprehensive annual audit (§ 6708(3)). Captives must maintain a principal place of business and resident agent in Maine, have at least one Maine resident on the board/governing body, and hold at least one annual board meeting in Maine (pure and pure nonprofit captives may satisfy the annual meeting via teleconference or videoconference if at least one Maine resident director participates from Maine) (§§ 6702(1), 6706(6)).",
+    "captive_administrator": {
+      "name": "Alex Bourne, Captives Contact, Maine Bureau of Insurance",
+      "email": null,
+      "phone": "(207) 624-8447",
+      "fax": "(207) 624-8599"
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Maine Department of Professional and Financial Regulation, Bureau of Insurance",
+      "address": "Mailing (USPS, including overnight): 34 State House Station, Augusta, ME 04333-0034. Physical (FedEx/UPS): 76 Northern Avenue, Gardiner, ME 04345.",
+      "website": "https://www.maine.gov/pfr/insurance/licensees/insurance-companies/captives"
     }
   },
   {

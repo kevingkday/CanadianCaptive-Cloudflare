@@ -665,7 +665,7 @@ function getAdminHtml() {
                 btnP.className = 'px-4 py-2 text-sm font-medium rounded-lg text-slate-600 hover:text-slate-950 border border-transparent';
                 document.getElementById('domiciles-editor-container').classList.remove('hidden');
                 document.getElementById('providers-editor-container').classList.add('hidden');
-                document.getElementById('search-input').placeholder = 'Search 71 domiciles...';
+                document.getElementById('search-input').placeholder = 'Search 74 domiciles...';
                 renderList();
                 if (domicilesList.length > 0) selectDomicile(0);
             } else {
