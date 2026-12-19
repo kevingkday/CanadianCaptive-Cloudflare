@@ -2777,7 +2777,7 @@
   {
     "slug": "maine",
     "name": "Maine",
-    "summary": "Maine licenses captive insurance companies under Title 24-A M.R.S. Chapter 83 (§§ 6701–6725), originally enacted by PL 1997, c. 435 and substantially modernized in 2009 (PL 2009, c. 335) and 2017 (PL 2017, c. 169, Pt. G). Permitted structures include pure captives (including pure nonprofit captives), association captives, industrial insured captives, sponsored captives with protected cells, branch captives (limited to ERISA employee benefit business), and risk retention groups. Minimum unimpaired paid-in capital and surplus is $250,000 for a pure captive, $500,000 for an industrial insured or sponsored captive, $750,000 for an association captive (with a statutory reserve exception for qualifying health-only association captives), and $1,000,000 for a risk retention group. Maine charges no premium tax on captives: Title 36 § 2513-B (the former captive premium tax) was repealed by PL 2007, c. 240, Pt. KKKK, § 2, and Title 36 § 2513 explicitly exempts captives formed or licensed under Title 24-A Chapter 83 from the state's 2% insurance premium tax; instead, captives with Maine net income are subject to Maine corporate income tax under Title 36 Chapter 817 (§ 5200). Statutory fees under Title 24-A § 601(1) and (3) are capped at $1,000 for initial application, $100 for issuance and each annual continuation, and $100 for annual statement filing, plus the annual Bureau maintenance assessment under Title 24-A § 237 ($100 minimum). The Maine Bureau of Insurance 2024 Annual Report (published April 2026, Table 15) reports 3 licensed captives in Maine for every year from 2020 through 2024, with no breakdown by captive type and no 2025 or 2026 count yet published. No Maine captive insurance association site was found. The Bureau's Contacts by Responsibility page lists Alex Bourne as the Captives contact with a named email and publishes a general Bureau inbox (Insurance.PFR@maine.gov) with no dedicated captive-unit inbox.",
+    "summary": "Maine licenses captive insurance companies under Title 24-A M.R.S. Chapter 83 (§§ 6701–6725), originally enacted by PL 1997, c. 435 and substantially modernized in 2009 (PL 2009, c. 335) and 2017 (PL 2017, c. 169, Pt. G). Permitted structures include pure captives (including pure nonprofit captives), association captives, industrial insured captives, sponsored captives with protected cells, branch captives (limited to ERISA employee benefit business), and risk retention groups. Minimum unimpaired paid-in capital and surplus is $250,000 for a pure captive, $500,000 for an industrial insured or sponsored captive, $750,000 for an association captive (with a statutory reserve exception for qualifying health-only association captives), and $1,000,000 for a risk retention group. Maine charges no premium tax on captives: Title 36 § 2513-B (the former captive premium tax) was repealed by PL 2007, c. 240, Pt. KKKK, § 2, and Title 36 § 2513 explicitly exempts captives formed or licensed under Title 24-A Chapter 83 from the state's 2% insurance premium tax; instead, captives with Maine net income are subject to Maine corporate income tax under Title 36 Chapter 817 (§ 5200). Statutory fees under Title 24-A § 601(1) and (3) are capped at $1,000 for initial application, $100 for issuance and each annual continuation, and $100 for annual statement filing, plus the annual Bureau maintenance assessment under Title 24-A § 237 ($100 minimum). The Maine Bureau of Insurance 2024 Annual Report (published April 2026, Table 15) reports 3 licensed captives in Maine for every year from 2020 through 2024. The Bureau confirmed 3 active or licensed captives at year-end 2024 and 3 at year-end 2025, with no new captives licensed and no surrenders in either 2024 or 2025, no activity so far in 2026, and only domestic ownership; of the three, two are pure captives and one is a group/industrial captive (regulator correspondence, December 2026). No Maine captive insurance association site was found. The Bureau's Contacts by Responsibility page lists Alex Bourne as the Captives contact with a named email and publishes a general Bureau inbox (Insurance.PFR@maine.gov) with no dedicated captive-unit inbox.",
     "jurisdiction": "Onshore (USA)",
     "legislation": "Maine Revised Statutes Title 24-A, Chapter 83 (§§ 6701–6725, Captive Insurance Companies) and Title 36, §§ 2513 and 5200",
     "legislation_year": 1997,
@@ -2794,7 +2794,7 @@
     "tax_notes": "Maine imposes no premium tax on captive insurance companies. The former captive premium tax (Title 36 M.R.S. § 2513-B) was repealed by PL 2007, c. 240, Pt. KKKK, § 2, and Title 36 § 2513 expressly excludes captive insurance companies formed or licensed under Title 24-A, Chapter 83 (or under the laws of another state) from Maine's 2% insurance premium tax. Captive insurance companies are instead subject to Maine corporate income tax under Title 36, Chapter 817 (§ 5200) on Maine net income. For tax years beginning on or after 1 January 2018, the corporate income tax brackets under § 5200(1-A) are 3.5% on net income up to $350,000; $12,250 plus 7.93% on excess over $350,000 up to $1,050,000; $67,760 plus 8.33% on excess over $1,050,000 up to $3,500,000; and $271,845 plus 8.93% on excess over $3,500,000. Captives with no taxable net income pay no Maine corporate income tax. Separately, under Title 24-A §§ 6720 and 237, captives are subject to the annual Bureau of Insurance maintenance assessment in proportion to direct gross premiums written on Maine risks (capped at 0.2% across any biennial period, with a $100 annual minimum).",
     "contact_name": "Alex Bourne, Captives Contact, Maine Bureau of Insurance",
     "contact_email": null,
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-19",
     "source_urls": [
       "https://www.maine.gov/pfr/insurance/licensees/insurance-companies/captives",
       "https://www.maine.gov/pfr/insurance/about/contact",
@@ -2808,8 +2808,11 @@
       "https://lldc.mainelegislature.org/Open/Rpts/hg9386_5_m34_2024.pdf"
     ],
     "stats": {
-      "reporting_year": 2024,
-      "total_captives": 3
+      "reporting_year": 2025,
+      "total_captives": 3,
+      "new_captives": 0,
+      "surrendered_licenses": 0,
+      "pure_captives": 2
     },
     "types_allowed": [
       "Pure captive insurance companies (stock corporation, nonprofit corporation, or LLC)",
@@ -2820,7 +2823,7 @@
       "Branch captive insurance companies (alien captives writing ERISA employee benefit business in Maine)",
       "Risk retention groups"
     ],
-    "regulator_staff_count": null,
+    "regulator_staff_count": "Three Bureau members are assigned for captive oversight (regulator correspondence, December 2026).",
     "fees": {
       "licensing_incorporation": "Pursuant to 24-A M.R.S. §§ 6702(5), 6720, and 601(1)(A)–(B), maximum statutory fees are $1,000 for filing the initial certificate of authority application and $100 for initial license issuance (reinstatement under § 415 is $350; charter document amendments or name reservation are $25 under § 601(2)).",
       "annual_fees": "Annual certificate of authority continuation fee not exceeding $100 (24-A M.R.S. § 601(1)(B)), annual statement filing fee not exceeding $100 (§ 601(3)), and annual Bureau of Insurance maintenance assessment under § 237 (proportional to Maine direct gross premiums, capped at 0.2% per biennium, $100 minimum; billed by 1 July and payable by 10 August).",
@@ -2833,7 +2836,7 @@
       "phone": "(207) 624-8447",
       "fax": "(207) 624-8599"
     },
-    "licensing_speed": null,
+    "licensing_speed": "Licensing time depends on the complexity of the captive, but the Bureau tries to complete the review process as quickly as possible (regulator correspondence, December 2026).",
     "regulator": {
       "name": "Maine Department of Professional and Financial Regulation, Bureau of Insurance",
       "address": "Mailing (USPS, including overnight): 34 State House Station, Augusta, ME 04333-0034. Physical (FedEx/UPS): 76 Northern Avenue, Gardiner, ME 04345.",
