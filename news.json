@@ -1,6 +1,38 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-20",
   "articles": [
+    {
+      "title": "Alberta Bill 41: Captive Insurance Changes Explained",
+      "date": "2026-12-18",
+      "source": "Marsh",
+      "category": "Canadian Domiciles",
+      "summary": "Marsh details Alberta's Bill 41 captive amendments, which cut audited filing deadlines from 180 to 120 days with penalties up to C$25,000 per day, expand ownership rules, and permit contractor coverage upon proclamation.",
+      "url": "https://www.marsh.com/en/services/captive-insurance/insights/alberta-bill-41-captive-insurance-changes.html"
+    },
+    {
+      "title": "AXA XL merges single parent captives and structured risk solutions units",
+      "date": "2026-12-18",
+      "source": "Captive International",
+      "category": "Market Trends",
+      "summary": "AXA XL combined its Americas single-parent captives and structured risk solutions teams under Alonso Tello, signaling tighter integration between captive fronting and bespoke alternative risk transfer for North American corporate programs.",
+      "url": "https://www.captiveinternational.com/axa-xl-merges-single-parent-captives-and-structured-risk-solutions-units"
+    },
+    {
+      "title": "IMAC unveils 2027 executive committee",
+      "date": "2026-12-17",
+      "source": "Captive International",
+      "category": "Offshore Domiciles",
+      "summary": "Cayman's Insurance Managers Association re-elected James Trundle as 2027 chair and named Kyla MacDonald as Cayman Captive Forum chair, maintaining steady leadership for a leading offshore domicile used by Canadian parent companies.",
+      "url": "https://www.captiveinternational.com/imac-unveils-2027-executive-committee"
+    },
+    {
+      "title": "2 major growth opportunities for captives",
+      "date": "2026-12-14",
+      "source": "Canadian Underwriter",
+      "category": "Market Trends",
+      "summary": "Cayman Captive Forum panelists highlighted hardening medical stop-loss coverage—a $43B market growing 12% annually—and sexual misconduct liability as two fast-growing risks pushing North American employers toward captive structures.",
+      "url": "https://canadianunderwriter.ca/news/2-major-growth-opportunities-for-captives/"
+    },
     {
       "title": "Captive insurance going strong, but challenges remain",
       "date": "2026-12-09",
@@ -16,38 +48,6 @@
       "category": "Market Trends",
       "summary": "Milliman's Mike Meehan expects captive growth to continue in 2027 as auto, general and excess liability stay difficult, while tight fronting capacity remains a hurdle for new captive programs.",
       "url": "https://www.captive.com/news/captive-insurance-outlook-2027-growth-opportunities-and-challenges"
-    },
-    {
-      "title": "Bill 41 receives royal assent, amending Alberta's Captive Insurance Companies Act",
-      "date": "2026-12-03",
-      "source": "Legislative Assembly of Alberta",
-      "category": "Canadian Domiciles",
-      "summary": "Bill 41 received royal assent on December 3 as SA 2026, c. 19; Alberta's captive changes, including a more-than-50% parent ownership test and contractor coverage, still take effect only on proclamation.",
-      "url": "https://www.assembly.ab.ca/LAO/Bills/bsr31-2.pdf"
-    },
-    {
-      "title": "Cayman captive insurance industry celebrates record growth",
-      "date": "2026-12-03",
-      "source": "Captive International",
-      "category": "Offshore Domiciles",
-      "summary": "Cayman had 720 licensed insurers, 149 group captives and 634 segregated cells at September 2026, with 31 new insurers licensed in 11 months, on pace for a record year.",
-      "url": "https://www.captiveinternational.com/cayman-captive-insurance-industry-celebrates-record-growth"
-    },
-    {
-      "title": "Barbados At 60: From Captive Pioneer To Global Insurance Jurisdiction",
-      "date": "2026-11-23",
-      "source": "IFC Review",
-      "category": "Offshore Domiciles",
-      "summary": "Barbados had 281 insurance registrants, including 158 pure captives, at September 30, 2026, with Canada its main source market at 51%, supported by treaty access and segregated cell legislation.",
-      "url": "https://www.ifcreview.com/articles/2026/november/barbados-at-60-from-captive-pioneer-to-global-insurance-jurisdiction/"
-    },
-    {
-      "title": "Transfer pricing: can your captive show its working?",
-      "date": "2026-11-20",
-      "source": "Captive International",
-      "category": "Tax & Compliance",
-      "summary": "From UPS and DSG Retail to a September 2026 US Tax Court ruling with 40% penalties, captive tax disputes turn on arm's-length premium evidence, a documentation lesson for Canadian captive parents.",
-      "url": "https://www.captiveinternational.com/transfer-pricing-can-your-captive-show-its-working"
     }
   ]
 }
