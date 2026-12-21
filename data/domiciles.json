@@ -1125,6 +1125,54 @@
     }
   },
   {
+    "slug": "curacao",
+    "name": "Curaçao",
+    "summary": "Curaçao regulates captive insurance companies and professional reinsurers as International Insurance Companies under the supervision of the Centrale Bank van Curaçao en Sint Maarten (CBCS). The regime is established by the Special Insurance License Decree of 9 May 1992 (Landsbesluit bijzondere vergunningen verzekeringsbedrijf, PB 1992, no. 50, as amended by PB 2009, no. 16), issued pursuant to Article 7 of the Insurance Supervision Act (PB 1990, no. 77) and updated by the Harmonization Law (PB 2015, no. 67). A Curaçao captive insures risks arising exclusively or predominantly from business or professional activities outside Curaçao and Sint Maarten conducted by its shareholders, group enterprises, or co-operative participants. Under Article 14 of the Special Insurance License Decree, minimum solvency margins are XCG/NAf 300,000 (~USD 168,000) or 15% of prior-year net written premium for non-life captives (CICA notes XCG/NAf 1,000,000 for certain non-life and reinsurance captives), XCG/NAf 400,000 (~USD 223,000) or 4% of net technical provisions for life captives, and XCG/NAf 1,000,000 (~USD 559,000) or 10% of prior-year net premiums for professional reinsurers. Under Article 30, CBCS charges a special license application fee of XCG/NAf 6,000 (~USD 3,352) and an annual supervisory contribution of XCG/NAf 15,000 (~USD 8,380) after the first full financial year (note: on 31 March 2025, Curaçao replaced the Netherlands Antillean guilder NAf 1:1 with the Caribbean guilder XCG, pegged at 1.79 to USD 1). Since 1 January 2020, Curaçao operates a territorial profit tax system (22% standard rate on Curaçao-source income only; foreign-source offshore underwriting income is generally outside Curaçao profit tax, subject to substance and anti-abuse rules). Annual audited financial statements must be filed with CBCS in duplicate within 6 months of financial year-end (with actuarial certification for life captives). CICA's 2025 domicile profile reports 5 pure/single-parent captives, 8 regulatory FTEs, and licensing speed of 60 days or less.",
+    "jurisdiction": "Offshore (Caribbean)",
+    "legislation": "Insurance Supervision Act (PB 1990, no. 77); Special Insurance License Decree (PB 1992, no. 50)",
+    "legislation_year": 1992,
+    "min_capital": {
+      "Non-Life Captive (Minimum Solvency Margin)": "XCG / NAf 300,000 (~USD 168,000) or 15% of prior-year net written premium, whichever is higher (Special Insurance License Decree, Art. 14(1)(b); CICA notes XCG/NAf 1,000,000 for certain non-life/reinsurance captives)",
+      "Life Captive (Minimum Solvency Margin)": "XCG / NAf 400,000 (~USD 223,000) or 4% of prior-year net technical provisions, whichever is higher (Special Insurance License Decree, Art. 14(1)(a))",
+      "Professional Reinsurer (Minimum Solvency Margin)": "XCG / NAf 1,000,000 (~USD 559,000) or 10% of prior-year net reinsurance premiums, whichever is higher (Special Insurance License Decree, Art. 14(2))"
+    },
+    "tax_notes": "Since 1 January 2020, Curaçao operates a territorial profit tax system (22% standard rate on Curaçao-source income only; foreign-source income from insuring risks outside Curaçao is generally not subject to Curaçao profit tax, subject to substance and anti-abuse rules). No premium tax on offshore captive risks. On 31 March 2025, Curaçao replaced the Netherlands Antillean guilder (NAf/ANG) 1:1 with the Caribbean guilder (XCG), pegged at 1.79 to USD 1.",
+    "stats": {
+      "reporting_year": 2025,
+      "pure_captives": 5
+    },
+    "types_allowed": [
+      "Single-Parent (Pure) Captive",
+      "Group Captive",
+      "Risk Retention Group",
+      "Professional Reinsurance Company"
+    ],
+    "regulator_staff_count": "8 FTEs (per CICA domicile profile)",
+    "fees": {
+      "licensing_incorporation": "XCG / NAf 6,000 (~USD 3,352 at 1.79 peg) special license application fee payable to CBCS (Special Insurance License Decree, Art. 30(1))",
+      "annual_fees": "XCG / NAf 15,000 (~USD 8,380 at 1.79 peg) annual supervisory contribution payable to CBCS after the first full financial year (Special Insurance License Decree, Art. 30(2), as amended by PB 2009, no. 16)",
+      "premium_tax_rate": "None (no premium tax on offshore captive risks outside Curaçao and Sint Maarten)"
+    },
+    "annual_filing_requirements": "Annual financial statements in duplicate filed with CBCS within 6 months of financial year-end, certified by an independent auditor; life captives must also file an actuarial report and mortality comparison certified by an actuary (Special Insurance License Decree, Art. 17).",
+    "applicable_legislation": "Insurance Supervision Act (Landsverordening Toezicht Verzekeringsbedrijf, PB 1990, no. 77); Special Insurance License Decree (Landsbesluit bijzondere vergunningen verzekeringsbedrijf, PB 1992, no. 50, as amended by PB 2009, no. 16); Harmonization Law (PB 2015, no. 67); Administrative Fines Decree (PB 2023, no. 88)",
+    "captive_administrator": null,
+    "licensing_speed": "60 days or less (per CICA domicile profile)",
+    "regulator": {
+      "name": "Centrale Bank van Curaçao en Sint Maarten (CBCS)",
+      "address": "Simón Bolívar Plein 1, Willemstad, Curaçao",
+      "website": "https://centralbank.cw/functions/supervision/institutional-investors-insurance-brokers/international-insurance-companies"
+    },
+    "contact_name": null,
+    "contact_email": "info@centralbank.cw",
+    "last_verified": "2026-12-21",
+    "source_urls": [
+      "https://centralbank.cw/functions/supervision/institutional-investors-insurance-brokers/international-insurance-companies",
+      "https://centralbank.cw/legislation-guidelines/institutional-investors-insurance-brokers/legislation/international-insurance-companies",
+      "https://lokaleregelgeving.overheid.nl/CVDR16313/1",
+      "https://www.cicaworld.com/domiciles/curacao/"
+    ]
+  },
+  {
     "name": "Delaware",
     "slug": "delaware",
     "jurisdiction": "Onshore (USA)",
@@ -3957,6 +4005,106 @@
       "address": "Edificio World Plaza, 268 Ave. Muñoz Rivera, Piso 9, San Juan, PR 00918. Mailing: P.O. Box 195415, San Juan, PR 00919-5415",
       "website": "https://www.ocs.pr.gov/"
     }
+  },
+  {
+    "slug": "qatar",
+    "name": "Qatar",
+    "summary": "Qatar's captive insurance regime operates within the Qatar Financial Centre (QFC), an onshore common-law financial centre in Doha regulated by the Qatar Financial Centre Regulatory Authority (QFCRA) under the QFC Law (Law No. 7 of 2005) and the Captive Insurance Business Rules 2011 (CAPI, consolidated V9 effective 1 October 2025). A QFC captive insurer must be incorporated in the QFC (branches are not permitted) and is authorised under one of four classes: Class 1 (pure/group risks only), Class 2 (up to 20% of gross written premium from closely linked third-party risks), Class 3 (association/group captive owned by its insureds), or Class 4 (broad third-party risks or a Protected Cell Company). Base capital requirements under CAPI 2.2.2 are QAR 540,000 (~USD 148,000) for Class 1, QAR 1,400,000 (~USD 385,000) for Class 2, QAR 900,000 (~USD 247,000) for Class 3, and QAR 3,600,000 (~USD 989,000) for Class 4, subject to risk-based capital charges. Protected Cell Companies (PCCs) may be established under the QFC Companies Regulations 2005 with at least USD 50,000 in non-cellular core capital (increasing if cells have recourse to core assets), while individual cells hold risk-based capital only. Under GENE A4.1.1 and A4.4.2, both the application fee and standard annual fee are USD 5,000 for a standalone captive and USD 8,000 plus USD 1,000 per cell for a PCC (USD 1,000 for a captive manager), plus USD 500 per approved individual (waived where already approved at a QFC captive manager). QFC entities are subject to a 10% corporate tax on local-source profits, but qualifying captive insurers and reinsurers can elect a 0% concessionary tax rate, with 0% personal tax, 100% foreign ownership, 100% profit repatriation, and access to Qatar's 80+ Double Taxation Agreements. QFCRA's public register lists 10 authorised QFC insurers (including Al Awael Captive Insurance Co. LLC, QFC No. 00838), though QFCRA does not publish a separate annual captive-only census, captive-unit staff count, or fixed statutory licensing timeline.",
+    "jurisdiction": "Onshore (QFC)",
+    "legislation": "Qatar Financial Centre Law (Law No. 7 of 2005); Captive Insurance Business Rules 2011 (CAPI)",
+    "legislation_year": 2011,
+    "min_capital": {
+      "Class 1 Captive (Pure / Group Risks Only)": "QAR 540,000 (~USD 148,000) base capital requirement (CAPI 2.2.2)",
+      "Class 2 Captive (Up to 20% Related Third-Party GWP)": "QAR 1,400,000 (~USD 385,000) base capital requirement unless QFCRA determines another amount (CAPI 2.2.2)",
+      "Class 3 Captive (Association / Group Captive)": "QAR 900,000 (~USD 247,000) base capital requirement (CAPI 2.2.2)",
+      "Class 4 Captive (Broad / Commercial Captive or PCC)": "QAR 3,600,000 (~USD 989,000) base capital requirement unless QFCRA determines another amount (CAPI 2.2.2)",
+      "Protected Cell Company (Non-Cellular Core)": "USD 50,000 minimum non-cellular capital (increases if cells have recourse to core assets); individual cells meet risk-based capital only",
+      "Captive Insurance Manager": "USD 50,000 minimum paid-up share capital; net asset value at least 50% of MPSC"
+    },
+    "tax_notes": "Standard QFC corporate tax rate is 10% on local-source taxable profits, with a 0% concessionary tax rate available to QFC captive insurers and reinsurers under the QFC Tax Regulations. 0% personal income tax, no insurance premium tax, 100% foreign ownership, 100% profit repatriation, and access to Qatar's 80+ Double Taxation Agreements.",
+    "stats": null,
+    "types_allowed": [
+      "Class 1 Pure / Single-Parent Captive",
+      "Class 2 Broad / Limited Third-Party Captive (up to 20% GWP)",
+      "Class 3 Association / Group Captive",
+      "Class 4 Broad / Commercial Captive",
+      "Protected Cell Company (PCC)"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "USD 5,000 application fee for a standalone QFC captive insurer; USD 8,000 plus USD 1,000 per cell for a Protected Cell Company (PCC); USD 1,000 for captive insurance management; plus USD 500 per approved individual (waived for individuals already approved at a QFC captive manager) (GENE A4.1.1 & A4.2.1)",
+      "annual_fees": "Standard annual fee equal to the highest applicable regulated-activity base fee (USD 5,000 standalone captive; USD 8,000 + USD 1,000/cell PCC; USD 1,000 captive manager) plus USD 500 per approved individual employed as at 30 September (GENE A4.4.2)",
+      "premium_tax_rate": "None (no insurance premium tax in the QFC)"
+    },
+    "annual_filing_requirements": "Annual prudential returns as specified by QFCRA written notice under CAPI 2.3.1, audited annual financial statements, and actuarial/financial condition reporting where applicable.",
+    "applicable_legislation": "Qatar Financial Centre Law (Law No. 7 of 2005); QFC Financial Services Regulations; Captive Insurance Business Rules 2011 (CAPI, consolidated V9 effective 1 October 2025); QFC Companies Regulations 2005; Insurance Mediation Business Rules 2011 (IMEB); General Rules 2005 (GENE)",
+    "captive_administrator": null,
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Qatar Financial Centre Regulatory Authority (QFCRA)",
+      "address": "Floor 16, The Gate Tower 4, Al Shatt Street, West Bay, P.O. Box 22989, Doha, Qatar",
+      "website": "https://www.qfcra.com/"
+    },
+    "contact_name": null,
+    "contact_email": "info@qfcra.com",
+    "last_verified": "2026-12-21",
+    "source_urls": [
+      "https://www.qfcra.com/contact-us/",
+      "https://www.qfcra.com/public_registers/authorised-insurance-firms/",
+      "https://www.qfcra.com/en-us/publications/PoliciesandGuides/Guides/A%20Guide%20to%20the%20QFC%20Captive%20Insurance%20Regime.pdf",
+      "https://qfcra-en.thomsonreuters.com/rulebook/capi-121-qfc-captive-insurers-and-their-classes",
+      "https://qfcra-en.thomsonreuters.com/rulebook/capi-222-what-firms-base-capital-requirement",
+      "https://qfcra-en.thomsonreuters.com/rulebook/gene-a411-base-fees",
+      "https://qfcra-en.thomsonreuters.com/rulebook/gene-a442-subsequent-annual-fees",
+      "https://www.qfc.qa/en/setup/tax-overview/"
+    ]
+  },
+  {
+    "slug": "samoa",
+    "name": "Samoa",
+    "summary": "Samoa's offshore captive insurance regime is governed by the International Insurance Act 1988 and supervised by the Samoa International Finance Authority (SIFA) through the Registrar of International Insurance in Apia. Under the Act, captive insurance business covers risks of a parent or affiliated company or other persons authorised by SIFA, and captives may also be structured as Segregated Fund International Companies (SFICs). Minimum issued capital and unimpaired reserves are USD 100,000 for captive insurance business only (with a surplus of assets over liabilities of at least USD 100,000 potentially required, and no requirement to hold approved securities in Samoa), USD 200,000 for reinsurance business only, and USD 500,000 for general or long-term insurance business. Under SIFA's published Fee Schedule, captive-only registration requires a USD 1,000 application fee and USD 250 license issue fee (USD 1,250 initial total) and a USD 1,250 annual renewal fee; an SFIC licensed under the International Insurance Act 1988 pays USD 1,500 on registration and USD 1,000 annually plus USD 750 registration / USD 250 annual renewal per segregated fund. Under Part 5 (Sections 34–36) of the International Insurance Act 1988, registered international insurers are exempt from Samoan income tax and all other direct or indirect taxes on offshore insurance profits, premiums, claims, and dividends, as well as stamp duty and currency/exchange controls. Registered captives must appoint a registered insurance manager in Samoa (unless authorised by SIFA to maintain a permanent establishment) and file an Annual Return together with audited annual accounts and an auditor's solvency compliance report within 6 months of financial year-end (plus a biennial actuarial valuation for long-term insurers). SIFA's 2024 Annual Report records 54 total SIFA staff across all divisions and 2 licensed International Insurance Companies alongside 2 International Insurance Managers on the register, without breaking out captive-only counts separately.",
+    "jurisdiction": "Offshore",
+    "legislation": "International Insurance Act 1988",
+    "legislation_year": 1988,
+    "min_capital": {
+      "Captive Insurance Business Only": "USD 100,000 minimum issued capital and unimpaired reserves (not required to be held in approved securities in Samoa); surplus of assets over liabilities of at least USD 100,000 may be required",
+      "Reinsurance Business Only": "USD 200,000 minimum issued capital and unimpaired reserves",
+      "General Insurance Business": "USD 500,000 aggregate issued capital and unimpaired reserves; USD 150,000 solvency margin",
+      "Long-Term Insurance Business": "USD 500,000 aggregate issued capital and unimpaired reserves; USD 250,000 solvency margin (USD 400,000 for composite general & long-term)"
+    },
+    "tax_notes": "Under Part 5 (Sections 34–36) of the International Insurance Act 1988, registered international insurers are exempt from Samoan income tax and any other direct or indirect tax or impost on offshore insurance transactions, profits, gains, premiums earned, claims paid, and dividends, and are exempt from stamp duty and currency/exchange controls.",
+    "stats": null,
+    "types_allowed": [
+      "Single-Parent / Pure Captive",
+      "Affiliated / Group Captive (parent, affiliated companies, or SIFA-authorised persons)",
+      "Reinsurance Captive",
+      "Segregated Fund International Company (SFIC) Licensed Insurer"
+    ],
+    "regulator_staff_count": "54 total SIFA staff across all divisions (per SIFA 2024 Annual Report); captive-specific headcount not separately published",
+    "fees": {
+      "licensing_incorporation": "Captive insurance business only: USD 1,000 application fee + USD 250 license issue fee (USD 1,250 total); Reinsurance only: USD 1,000 application + USD 1,000 issue; SFIC licensed under the International Insurance Act 1988: USD 1,500 registration + USD 750 per segregated fund; Registered Insurance Manager: USD 100 application + USD 250 issue (SIFA Fee Schedule)",
+      "annual_fees": "Captive insurance business only: USD 1,250 annual renewal; Reinsurance only: USD 2,000 annual renewal; SFIC licensed under the International Insurance Act 1988: USD 1,000 annual renewal + USD 250 per segregated fund; Registered Insurance Manager: USD 250 annual renewal (SIFA Fee Schedule)",
+      "premium_tax_rate": "0% (exempt under Part 5, Section 34 of the International Insurance Act 1988)"
+    },
+    "annual_filing_requirements": "Annual Return filed every calendar year with the Registrar of International Insurance, plus audited annual accounts and an auditor's report confirming compliance with minimum capital and solvency margin requirements within 6 months of financial year-end; long-term insurers must also file an actuarial valuation every 2 years. Captives must appoint a registered insurance manager in Samoa unless authorised by SIFA to maintain a permanent establishment.",
+    "applicable_legislation": "International Insurance Act 1988 (as amended); Samoa International Finance Authority Act 2005; Segregated Fund International Companies Act 2000",
+    "captive_administrator": null,
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Samoa International Finance Authority (SIFA)",
+      "address": "Level 6, Development Bank of Samoa Building, Savalalo, P.O. Box 3265, Apia, Samoa",
+      "website": "https://sifa.ws/international-insurance/"
+    },
+    "contact_name": null,
+    "contact_email": "sifa@sifa.ws",
+    "last_verified": "2026-12-21",
+    "source_urls": [
+      "https://sifa.ws/international-insurance/",
+      "https://sifa.ws/fee-schedule/",
+      "https://sifa.ws/contact-us/",
+      "https://sifa.ws/wp-content/uploads/2025/01/International-Insurance-Act-1988.pdf",
+      "https://sifa.ws/wp-content/uploads/2026/03/SIFA-AR-2024-Eng.pdf"
+    ]
   },
   {
     "name": "Singapore",
