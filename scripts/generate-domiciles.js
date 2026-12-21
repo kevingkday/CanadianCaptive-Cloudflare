@@ -1250,7 +1250,7 @@ const EUROPE_UK_SLUGS = new Set([
 
 const MIDDLE_EAST_ASIA_SLUGS = new Set([
     'abu-dhabi', 'bahrain', 'china', 'dubai', 'hong-kong', 'kazakhstan',
-    'labuan', 'mauritius', 'new-zealand', 'singapore'
+    'labuan', 'mauritius', 'new-zealand', 'qatar', 'singapore'
 ]);
 
 function getScreenerRegion(domicile) {
