@@ -141,7 +141,9 @@
       "Utah",
       "South Carolina",
       "Hawaii",
-      "Guernsey"
+      "Guernsey",
+      "Isle of Man",
+      "Luxembourg"
     ],
     "headquarters": null,
     "website": "https://www.aon.com",
@@ -150,7 +152,7 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": true,
-    "description": "Aon Reed Stenhouse Inc. states that a Canadian team provides captive feasibility studies. Vermont, Utah, South Carolina, and Hawaii list Aon Insurance Managers as an approved captive manager, and the GFSC licenses Aon Insurance Managers (Guernsey) Limited.",
+    "description": "Aon Reed Stenhouse states that a Canadian team provides captive feasibility studies. IOMFSA registers Aon Insurance Managers (Isle of Man) Limited (IM004). The CAA authorises AON Insurance Managers (Luxembourg) S.A.",
     "source_urls": [
       "https://www.aon.com/getmedia/496379b2-fb62-4238-9f4a-d9856021f20e/AGRC_Alternative-Risk-Financing_2025-1.pdf",
       "https://www.aon.com/canada/products-services/risk/specialty/marine.jsp",
@@ -166,9 +168,16 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
       "https://www.gfsc.gg/commission/regulated-entities/29205",
-      "https://www.aon.com/en/capabilities/risk-retention/captive-insurance"
+      "https://www.aon.com/en/capabilities/risk-retention/captive-insurance",
+      "https://www.iomfsa.im/register-results/?BusinessType=11&entity-current=on&entity-name=",
+      "https://www.iomfsa.im/registers/insurance/?Id=db8f4aa2-b304-ea11-816a-00155d138708",
+      "https://www.aon.com/en/locations/isle-of-man",
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://www.caa.lu/en/operators/domicilaries/domicilaries",
+      "https://www.aon.com/en/locations/luxembourg"
     ],
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-22"
   },
   {
     "slug": "appleby",
@@ -177,7 +186,8 @@
     "secondary_categories": [],
     "domiciles_served": [
       "Bermuda",
-      "Cayman Islands"
+      "Cayman Islands",
+      "Isle of Man"
     ],
     "headquarters": null,
     "website": "https://www.applebyglobal.com/",
@@ -186,13 +196,35 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "description": "Appleby states that it advises on captive and rent-a-captive programmes. Its Cayman Islands note covers CIMA licensing, and a February 2026 Bermuda note covers advice through the captive lifecycle.",
+    "description": "Appleby states that it advises on captive and rent-a-captive programmes. Its insurance page names Isle of Man lawyers and records advice on the Isle of Man's first insurance SPV authorisation.",
     "source_urls": [
       "https://www.applebyglobal.com/services/corporate/insurance-reinsurance/",
       "https://www.applebyglobal.com/publications/captive-insurance-companies-in-the-cayman-islands/",
       "https://www.applebyglobal.com/publications/bermuda-monetary-authority-2026-business-plan-overview-expertise-insurance-captives/"
     ],
-    "last_verified": "2026-12-15"
+    "last_verified": "2026-12-22"
+  },
+  {
+    "secondary_categories": [],
+    "headquarters": null,
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "arendt",
+    "firm_name": "Arendt & Medernach",
+    "category": "Legal & Tax Counsel",
+    "domiciles_served": [
+      "Luxembourg"
+    ],
+    "website": "https://www.arendt.com/",
+    "captive_practice_url": "https://www.arendt.com/our-expertise/legal-tax/insurance-reinsurance-law/",
+    "description": "Arendt states that its insurance and reinsurance practice advises on licensing, governance, and regulatory matters for insurance and reinsurance undertakings before the Commissariat aux Assurances.",
+    "source_urls": [
+      "https://www.arendt.com/our-expertise/legal-tax/insurance-reinsurance-law/",
+      "https://www.arendt.com/"
+    ]
   },
   {
     "slug": "artex-risk-solutions",
@@ -399,6 +431,28 @@
     "last_verified": "2026-12-17"
   },
   {
+    "secondary_categories": [],
+    "headquarters": "Fort Anne, Douglas, Isle of Man, IM1 5PD",
+    "contact_email": "law@cains.com",
+    "phone": "+44 1624 638300",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "cains",
+    "firm_name": "Cains",
+    "category": "Legal & Tax Counsel",
+    "domiciles_served": [
+      "Isle of Man"
+    ],
+    "website": "https://cains.com/",
+    "captive_practice_url": "https://cains.com/sectors/insurance-reinsurance/",
+    "description": "Cains states that its insurance team advises on the establishment of captive and other insurance companies in the Isle of Man, and on insurance regulatory and compliance matters.",
+    "source_urls": [
+      "https://cains.com/sectors/insurance-reinsurance/",
+      "https://cains.com/"
+    ]
+  },
+  {
     "slug": "caitlin-morgan-captive-management",
     "firm_name": "Caitlin Morgan Captive Management, LLC",
     "category": "Captive Manager",
@@ -512,6 +566,29 @@
       "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf"
     ],
     "last_verified": "2026-12-15"
+  },
+  {
+    "secondary_categories": [],
+    "headquarters": "#20 Montrose Avenue, P.O. Box N-7753, Nassau, Bahamas",
+    "contact_email": null,
+    "phone": "(242) 328-1377",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "cg-captive-managers",
+    "firm_name": "CG Captive Managers Ltd.",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "The Bahamas"
+    ],
+    "website": "https://www.chandlergilbertinsurance.com/",
+    "captive_practice_url": "https://www.chandlergilbertinsurance.com/captive-management",
+    "description": "CG Captive Managers Ltd. is a wholly owned subsidiary of Chandler Gilbert Insurance. The parent site states that the subsidiary provides captive feasibility, capitalisation, registration, and management. The ICB lists the firm as an insurance manager.",
+    "source_urls": [
+      "https://www.icb.gov.bs/wp-content/uploads/2026/09/External-Intermediaires-Companies-Licensee-Registers-August-31-2026.pdf",
+      "https://www.chandlergilbertinsurance.com/captive-management",
+      "https://www.chandlergilbertinsurance.com/"
+    ]
   },
   {
     "slug": "chelsea-rhone",
@@ -688,7 +765,8 @@
       "British Columbia",
       "Vermont",
       "Utah",
-      "South Carolina"
+      "South Carolina",
+      "Luxembourg"
     ],
     "headquarters": null,
     "website": "https://www.deloitte.com/ca/en.html",
@@ -697,16 +775,19 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": true,
-    "description": "A Deloitte LLP briefing names British Columbia and Alberta and describes captive feasibility and formation support. Vermont, Utah, and South Carolina include Deloitte on their approved captive actuary or CPA lists.",
+    "description": "A Deloitte briefing names British Columbia and Alberta captive support. The CAA lists Deloitte Tax & Consulting as an actuarial-services provider. Deloitte Luxembourg describes reinsurance-captive support.",
     "source_urls": [
       "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/industries/financial-services/2026/ins-risk-and-insurance-value-optimization-through-captive-insurance.pdf",
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-actuaries-10312025.pdf",
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-cpas-10312025.pdf",
       "https://insurance.utah.gov/captive/providers/",
       "https://www.captives.sc.gov/DocumentCenter/View/667/Approved-Actuaries",
-      "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs"
+      "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs",
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://www.deloitte.com/lu/en/services/consulting/services/captive-reinsurance.html"
     ],
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-22"
   },
   {
     "slug": "dgm-captive-management-alberta",
@@ -735,6 +816,28 @@
     "last_verified": "2026-12-15"
   },
   {
+    "secondary_categories": [],
+    "headquarters": "The Chambers, 5 Mount Pleasant, Douglas, Isle of Man, IM1 2PU",
+    "contact_email": "mail@dq.im",
+    "phone": "+44 1624 626999",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "dq-advocates",
+    "firm_name": "DQ Advocates",
+    "category": "Legal & Tax Counsel",
+    "domiciles_served": [
+      "Isle of Man"
+    ],
+    "website": "https://dq.im/",
+    "captive_practice_url": "https://dq.im/insurance/",
+    "description": "DQ Advocates states that it advises on the establishment of captive and life insurance companies in the Isle of Man, and on insurance regulatory, restructuring, and reinsurance matters.",
+    "source_urls": [
+      "https://dq.im/insurance/",
+      "https://dq.im/contact/"
+    ]
+  },
+  {
     "slug": "eckler",
     "firm_name": "Eckler Ltd.",
     "category": "Actuarial & Feasibility",
@@ -758,22 +861,48 @@
     "last_verified": "2026-12-15"
   },
   {
+    "secondary_categories": [],
+    "headquarters": "2, place Winston Churchill, L-1340 Luxembourg",
+    "contact_email": null,
+    "phone": "+352 44 66 44 0",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "elvinger-hoss",
+    "firm_name": "Elvinger Hoss Prussen",
+    "category": "Legal & Tax Counsel",
+    "domiciles_served": [
+      "Luxembourg"
+    ],
+    "website": "https://elvingerhoss.lu/",
+    "captive_practice_url": "https://elvingerhoss.lu/expertise/services/insurance-reinsurance-services",
+    "description": "Elvinger Hoss Prussen states that its insurance and reinsurance team advises on licence applications and regulatory matters for insurance and reinsurance companies in Luxembourg.",
+    "source_urls": [
+      "https://elvingerhoss.lu/expertise/services/insurance-reinsurance-services"
+    ]
+  },
+  {
     "slug": "ernst-and-young",
     "firm_name": "Ernst & Young LLP",
     "category": "Independent Auditor",
     "domiciles_served": [
       "South Carolina",
       "Utah",
-      "Vermont"
+      "Vermont",
+      "Luxembourg"
     ],
     "website": "https://www.ey.com/",
     "captive_practice_url": "https://www.ey.com/en_us/industries/insurance",
-    "description": "EY publishes insurance consulting services. Vermont, Utah, and South Carolina include Ernst & Young on their approved captive CPA lists.",
+    "description": "EY publishes insurance services. The CAA lists EY PSA Solutions S.à r.l. as an authorised actuarial-services provider. EY Luxembourg states that the entity supports insurers, reinsurers, and captives.",
     "source_urls": [
       "https://www.ey.com/en_us/industries/insurance",
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-cpas-10312025.pdf",
       "https://insurance.utah.gov/captive/providers/",
-      "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs"
+      "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs",
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://www.ey.com/en_lu/newsroom/2026/06/ey-luxembourg-launches-a-new-entity-fully-dedicated-to-the-insurance-sector",
+      "https://www.ey.com/en_lu"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -781,7 +910,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-22"
   },
   {
     "slug": "first-risk-management-services",
@@ -1009,6 +1138,29 @@
     "last_verified": "2026-12-17"
   },
   {
+    "secondary_categories": [],
+    "headquarters": null,
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "higgs-johnson",
+    "firm_name": "Higgs & Johnson",
+    "category": "Legal & Tax Counsel",
+    "domiciles_served": [
+      "The Bahamas"
+    ],
+    "website": "https://higgsjohnson.com/",
+    "captive_practice_url": "https://higgsjohnson.com/a-thought-on-captives/",
+    "description": "Higgs & Johnson publishes a note on captive insurance in The Bahamas and describes the Insurance Commission of The Bahamas as the captive supervisor. The firm also publishes a financial-services and insurance-law practice.",
+    "source_urls": [
+      "https://higgsjohnson.com/a-thought-on-captives/",
+      "https://higgsjohnson.com/practice/financial-services-insurance-law-regulation/",
+      "https://higgsjohnson.com/"
+    ]
+  },
+  {
     "slug": "howden-captive-services",
     "firm_name": "Howden Captive Services (Guernsey) Limited",
     "category": "Captive Manager",
@@ -1079,6 +1231,31 @@
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
     "last_verified": "2026-12-17"
+  },
+  {
+    "secondary_categories": [],
+    "headquarters": "4, Ancienne Route d'Arlon, 8399 Windhof, Luxembourg",
+    "contact_email": "info@icms.lu",
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "independent-captive-management-services",
+    "firm_name": "Independent Captive Management Services S.A.",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "Luxembourg"
+    ],
+    "website": "https://www.icms.lu/",
+    "captive_practice_url": "https://www.icms.lu/how-set-captive",
+    "description": "Independent Captive Management Services S.A. states that it is licensed as an authorised reinsurance manager by the Commissariat aux Assurances. The CAA lists the firm as a management company of reinsurance undertakings.",
+    "source_urls": [
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://www.icms.lu/",
+      "https://www.icms.lu/how-set-captive",
+      "https://icms.lu/disclaimer"
+    ]
   },
   {
     "slug": "independent-management",
@@ -1176,6 +1353,30 @@
     "last_verified": "2026-12-17"
   },
   {
+    "secondary_categories": [],
+    "headquarters": "34 Collins Avenue, P.O. Box N-8337, Nassau, Bahamas",
+    "contact_email": "info@jsjohnson.com",
+    "phone": "(242) 397-2100",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "js-johnson",
+    "firm_name": "J.S. Johnson and Company Limited",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "The Bahamas"
+    ],
+    "website": "https://www.jsjohnson.com/",
+    "captive_practice_url": "https://www.jsjohnson.com/",
+    "description": "The Insurance Commission of The Bahamas lists J.S. Johnson and Company Limited as an insurance manager. The firm's site publishes the Nassau office, phone (242) 397-2100, and the corporate inbox info@jsjohnson.com.",
+    "source_urls": [
+      "https://www.icb.gov.bs/wp-content/uploads/2026/09/External-Intermediaires-Companies-Licensee-Registers-August-31-2026.pdf",
+      "https://www.icb.gov.bs/wp-content/uploads/2026/09/External-Companies-Licensee-Registers-August-31-2026.pdf",
+      "https://www.jsjohnson.com/",
+      "https://www.jsjohnson.com/contact"
+    ]
+  },
+  {
     "slug": "kensington-management-group",
     "firm_name": "Kensington Management Group, Ltd.",
     "category": "Captive Manager",
@@ -1232,16 +1433,19 @@
     "domiciles_served": [
       "South Carolina",
       "Utah",
-      "Vermont"
+      "Vermont",
+      "Luxembourg"
     ],
     "website": "https://kpmg.com/us/en.html",
     "captive_practice_url": "https://kpmg.com/us/en.html",
-    "description": "KPMG LLP is included on the approved captive CPA lists published by Vermont, Utah, and South Carolina.",
+    "description": "KPMG publishes insurance audit services. KPMG Luxembourg states that its insurance audit practice covers captive reinsurance companies and supports insurers and reinsurers.",
     "source_urls": [
       "https://kpmg.com/us/en.html",
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-cpas-10312025.pdf",
       "https://insurance.utah.gov/captive/providers/",
-      "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs"
+      "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs",
+      "https://kpmg.com/lu/en/industries/insurance.html",
+      "https://kpmg.com/lu/en/contacts/s/stephaniesmets.html"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -1249,7 +1453,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-22"
   },
   {
     "slug": "liberty-mutual-canada",
@@ -1294,6 +1498,28 @@
     "headquarters": null,
     "canadian_parent_experience": false,
     "last_verified": "2026-12-17"
+  },
+  {
+    "secondary_categories": [],
+    "headquarters": null,
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "loyens-loeff",
+    "firm_name": "Loyens & Loeff",
+    "category": "Legal & Tax Counsel",
+    "domiciles_served": [
+      "Luxembourg"
+    ],
+    "website": "https://www.loyensloeff.com/",
+    "captive_practice_url": "https://www.loyensloeff.com/services/expertises/banking--finance/insurance/",
+    "description": "Loyens & Loeff states that its insurance practice advises insurers, reinsurers, captives, and brokers. A November 2025 note discusses Luxembourg captive and reinsurance licensing under CAA Circular 25/9.",
+    "source_urls": [
+      "https://www.loyensloeff.com/services/expertises/banking--finance/insurance/",
+      "https://www.loyensloeff.com/insights/news--events/news/luxembourg-regulator-refines-captive-and-reinsurance-licensing-processes/"
+    ]
   },
   {
     "slug": "luzern-risk",
@@ -1358,7 +1584,9 @@
       "Utah",
       "South Carolina",
       "Hawaii",
-      "Guernsey"
+      "Guernsey",
+      "Isle of Man",
+      "Luxembourg"
     ],
     "headquarters": null,
     "website": "https://www.marsh.com",
@@ -1367,7 +1595,7 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": true,
-    "description": "Marsh's captive page describes management from feasibility through operations and identifies a US and Canada captive-solutions lead. Vermont, Utah, South Carolina, Hawaii, and the GFSC list Marsh management companies.",
+    "description": "Marsh identifies a US and Canada captive-solutions lead. IOMFSA registers Marsh Management Services Isle of Man Ltd (IM010). The CAA authorises Marsh Management Services Luxembourg S.à r.l.",
     "source_urls": [
       "https://www.marsh.com/en/services/captive-insurance.html",
       "https://www.marsh.com/en/corp/compliance2/privacy-statement/bcr-entities.html",
@@ -1379,9 +1607,15 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://www.captives.sc.gov/DocumentCenter/View/667/Approved-Actuaries",
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
-      "https://www.gfsc.gg/commission/regulated-entities/1003889"
+      "https://www.gfsc.gg/commission/regulated-entities/1003889",
+      "https://www.iomfsa.im/register-results/?BusinessType=11&entity-current=on&entity-name=",
+      "https://www.iomfsa.im/registers/insurance/?Id=b69b7ba8-b304-ea11-816a-00155d138708",
+      "https://www.marsh.com/en/corp/compliance2/privacy-statement/bcr-entities-uk.html",
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://www.caa.lu/en/operators/domicilaries/domicilaries"
     ],
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-22"
   },
   {
     "slug": "mijs",
@@ -1414,16 +1648,20 @@
     "domiciles_served": [
       "South Carolina",
       "Utah",
-      "Vermont"
+      "Vermont",
+      "Luxembourg"
     ],
     "website": "https://www.milliman.com/",
     "captive_practice_url": "https://www.milliman.com/en/services/captive-insurance-consulting",
-    "description": "Milliman publishes captive insurance consulting, including reserve opinions, feasibility studies, and funding analysis. Vermont, Utah, and South Carolina include Milliman on their approved captive-actuary lists.",
+    "description": "Milliman publishes captive actuarial consulting. The CAA lists Milliman S.A. as an authorised actuarial-services provider. Milliman Luxembourg publishes insurance actuarial services.",
     "source_urls": [
       "https://www.milliman.com/en/services/captive-insurance-consulting",
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-actuaries-10312025.pdf",
       "https://insurance.utah.gov/captive/providers/",
-      "https://www.captives.sc.gov/DocumentCenter/View/667/Approved-Actuaries"
+      "https://www.captives.sc.gov/DocumentCenter/View/667/Approved-Actuaries",
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://lu.milliman.com/en-gb/insurance"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -1431,7 +1669,31 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-22"
+  },
+  {
+    "secondary_categories": [
+      "Actuarial & Feasibility"
+    ],
+    "headquarters": "#76 and #78 Pyfrom Road, P.O. Box GT-2832, Nassau, Bahamas",
+    "contact_email": "info@nassaucaptives.com",
+    "phone": "+1 (242) 324-0014",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "nassau-captive-management",
+    "firm_name": "Nassau Captive Management Ltd.",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "The Bahamas"
+    ],
+    "website": "https://nassaucaptives.com/",
+    "captive_practice_url": "https://nassaucaptives.com/",
+    "description": "Nassau Captive Management Ltd. states that it provides captive management and feasibility work in The Bahamas. The ICB lists the firm as an insurance manager. The site publishes info@nassaucaptives.com.",
+    "source_urls": [
+      "https://www.icb.gov.bs/wp-content/uploads/2026/09/External-Intermediaires-Companies-Licensee-Registers-August-31-2026.pdf",
+      "https://nassaucaptives.com/"
+    ]
   },
   {
     "slug": "nfp-management",
@@ -1460,15 +1722,37 @@
     "last_verified": "2026-12-17"
   },
   {
+    "secondary_categories": [],
+    "headquarters": "76 & 78 Pyfrom Road, P.O. Box GT-2832, Nassau, Bahamas",
+    "contact_email": null,
+    "phone": "+1 (242) 324-0014",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "nichol-and-co",
+    "firm_name": "Nichol & Co.",
+    "category": "Actuarial & Feasibility",
+    "domiciles_served": [
+      "The Bahamas"
+    ],
+    "website": "https://nicholactuarial.com/",
+    "captive_practice_url": "https://nicholactuarial.com/",
+    "description": "Nichol & Co. states that it provides actuarial and risk services, including advice on captive insurance and other alternative risk-transfer programmes, for international and Bahamian clients.",
+    "source_urls": [
+      "https://nicholactuarial.com/"
+    ]
+  },
+  {
     "slug": "ogier",
     "firm_name": "Ogier",
     "category": "Legal & Tax Counsel",
     "domiciles_served": [
-      "Guernsey"
+      "Guernsey",
+      "Luxembourg"
     ],
     "website": "https://www.ogier.com/",
     "captive_practice_url": "https://www.ogier.com/expertise/services/legal/corporate/insurance-and-reinsurance/",
-    "description": "Ogier states that its insurance lawyers advise on captive insurance and on the regimes for insurers and insurance managers, including from Guernsey.",
+    "description": "Ogier states that its insurance lawyers advise on captive insurance and on the regimes for insurers and insurance managers, including from Luxembourg.",
     "source_urls": [
       "https://www.ogier.com/expertise/services/legal/corporate/insurance-and-reinsurance/"
     ],
@@ -1478,7 +1762,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-22"
   },
   {
     "slug": "oliver-wyman",
@@ -1653,6 +1937,77 @@
     "headquarters": null,
     "canadian_parent_experience": false,
     "last_verified": "2026-12-17"
+  },
+  {
+    "secondary_categories": [],
+    "headquarters": "2nd Floor, Charlotte House, Shirley and Charlotte Streets, P.O. Box N-65, Nassau, Bahamas",
+    "contact_email": "info@privatetrustco.com",
+    "phone": "(242) 397-8000",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "ptc-insurance-management",
+    "firm_name": "PTC (Insurance Management) Limited",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "The Bahamas"
+    ],
+    "website": "https://privatetrustco.com/",
+    "captive_practice_url": "https://privatetrustco.com/",
+    "description": "PTC states that it provides insurance administration, including resident-representative services for captives, through a wholly owned subsidiary. The ICB lists PTC (Insurance Management) Limited as an insurance manager.",
+    "source_urls": [
+      "https://www.icb.gov.bs/wp-content/uploads/2026/09/External-Intermediaires-Companies-Licensee-Registers-August-31-2026.pdf",
+      "https://privatetrustco.com/",
+      "https://privatetrustco.com/wp-content/uploads/sites/18/2026/06/PTC-Brochure-2.pdf"
+    ]
+  },
+  {
+    "secondary_categories": [],
+    "headquarters": null,
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "pwc-luxembourg",
+    "firm_name": "PwC Luxembourg",
+    "category": "Independent Auditor",
+    "domiciles_served": [
+      "Luxembourg"
+    ],
+    "website": "https://www.pwc.lu/",
+    "captive_practice_url": "https://www.pwc.lu/en/insurance/audit.html",
+    "description": "PwC Luxembourg states that it audits insurance and reinsurance companies, including captives, and prepares the regulatory reports required for Commissariat aux Assurances supervision.",
+    "source_urls": [
+      "https://www.pwc.lu/en/insurance/audit.html"
+    ]
+  },
+  {
+    "secondary_categories": [
+      "Actuarial & Feasibility"
+    ],
+    "headquarters": "2, rue Gerhard Mercator, 2182 Luxembourg",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "pwc-regulated-solutions",
+    "firm_name": "PwC Regulated Solutions",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "Luxembourg"
+    ],
+    "website": "https://www.pwc.lu/",
+    "captive_practice_url": "https://www.pwc.lu/en/insurance/managed-services-regulated-psa.html",
+    "description": "PwC Luxembourg states that PwC Regulated Solutions provides captive feasibility, licensing support, and captive management. The CAA authorises the firm as a manager of captive insurance and reinsurance undertakings and as an actuarial-services provider.",
+    "source_urls": [
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://www.caa.lu/en/operators/domicilaries/domicilaries",
+      "https://www.pwc.lu/en/insurance/managed-services-regulated-psa.html",
+      "https://www.pwc.lu/en/pwc-regulated-solutions.html"
+    ]
   },
   {
     "slug": "risk-management-advisors",
@@ -1907,6 +2262,29 @@
     "last_verified": "2026-12-15"
   },
   {
+    "secondary_categories": [],
+    "headquarters": "8c, rue Collart, 8414 Steinfort, Luxembourg",
+    "contact_email": "contact@stonefort.com",
+    "phone": "(+352) 26 10 65 1001",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "stonefort-captive-management",
+    "firm_name": "Stonefort Captive Management S.A.",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "Luxembourg"
+    ],
+    "website": "https://stonefort.com/",
+    "captive_practice_url": "https://stonefort.com/",
+    "description": "The CAA lists Stonefort Captive Management S.A. as a management company of reinsurance undertakings. The Stonefort group site states that the captive-management activity has been paused.",
+    "source_urls": [
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://stonefort.com/"
+    ]
+  },
+  {
     "slug": "strategic-risk-solutions",
     "firm_name": "Strategic Risk Solutions",
     "category": "Captive Manager",
@@ -1921,7 +2299,8 @@
       "Utah",
       "South Carolina",
       "Hawaii",
-      "Guernsey"
+      "Guernsey",
+      "Luxembourg"
     ],
     "headquarters": null,
     "website": "https://www.strategicrisks.com/",
@@ -1930,7 +2309,7 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": true,
-    "description": "Strategic Risk Solutions states that it manages captive insurers and has operations in Canada. Vermont, Utah, South Carolina, and Hawaii list the firm as an approved captive manager, and the GFSC licenses SRS Management Guernsey Limited.",
+    "description": "Strategic Risk Solutions states that it manages captive insurers and has operations in Canada. The CAA authorises SRS Luxembourg S.A. as a manager of captive insurance and reinsurance undertakings.",
     "source_urls": [
       "https://www.strategicrisks.com/wp-content/uploads/2025/05/SRS-DomicileFlyer-Canada.pdf",
       "https://www.fsc.gov.bb/viewPDF/documents/2026-12-03-14-25-22-Insurance---List-of-licensed-Entities-Database---as-at-November-30-2026.pdf",
@@ -1940,9 +2319,61 @@
       "https://insurance.utah.gov/captive/providers/",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
-      "https://www.gfsc.gg/commission/regulated-entities/2683423"
+      "https://www.gfsc.gg/commission/regulated-entities/2683423",
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://www.caa.lu/en/operators/domicilaries/domicilaries",
+      "https://www.strategicrisks.com/wp-content/uploads/2025/06/SRS-DomicileFlyer-Luxembourg.pdf"
     ],
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-22"
+  },
+  {
+    "secondary_categories": [],
+    "headquarters": "#9 Pineapple House, Western Road, Lyford Cay, P.O. Box SP-64274, Nassau, Bahamas",
+    "contact_email": "enquiries@suntera.com",
+    "phone": "(242) 702-5600",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "suntera-insurance-management-bahamas",
+    "firm_name": "Suntera Insurance Management (Bahamas) Ltd.",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "The Bahamas"
+    ],
+    "website": "https://www.suntera.com/",
+    "captive_practice_url": "https://www.suntera.com/bahamas",
+    "description": "The ICB lists Suntera Insurance Management (Bahamas) Ltd. as an insurance manager. Suntera's regulated-companies list records an Insurance Commission of The Bahamas insurance-manager licence for the Bahamas entity.",
+    "source_urls": [
+      "https://www.icb.gov.bs/wp-content/uploads/2026/09/External-Intermediaires-Companies-Licensee-Registers-August-31-2026.pdf",
+      "https://www.suntera.com/bahamas",
+      "https://www.suntera.com/contact",
+      "https://www.suntera.com/hubfs/Suntera/Documentation/2026/Regulated%20Companies%20within%20Suntera%20Global/Regulated%20companies%20within%20Suntera%20Global%20clean%2013.07.2026.pdf"
+    ]
+  },
+  {
+    "secondary_categories": [],
+    "headquarters": "Ground and Second Floor Office Suites, Evergreen House, 43 Circular Road, Douglas, Isle of Man, IM1 1AD",
+    "contact_email": "captive.management@thomasmiller.com",
+    "phone": "+44 (0)1624 645 200",
+    "regulatory_license_ref": "IM020",
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "thomas-miller-captive-management",
+    "firm_name": "Thomas Miller Captive Management Limited",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "Isle of Man"
+    ],
+    "website": "https://www.tmcaptivemanagement.com/",
+    "captive_practice_url": "https://www.tmcaptivemanagement.com/",
+    "description": "Thomas Miller Captive Management Limited states that it establishes and manages captive insurers. The IOMFSA registers the firm as an insurance manager under licence IM020 and lists the captives it manages.",
+    "source_urls": [
+      "https://www.iomfsa.im/register-results/?BusinessType=11&entity-current=on&entity-name=",
+      "https://www.iomfsa.im/registers/insurance/?Id=9e9c7ba8-b304-ea11-816a-00155d138708",
+      "https://www.tmcaptivemanagement.com/",
+      "https://www.tmcaptivemanagement.com/contact/"
+    ]
   },
   {
     "slug": "usa-risk-group",
@@ -2017,11 +2448,13 @@
       "Hawaii",
       "South Carolina",
       "Utah",
-      "Vermont"
+      "Vermont",
+      "Isle of Man",
+      "Luxembourg"
     ],
     "website": "https://www.wtwco.com/",
     "captive_practice_url": "https://www.wtwco.com/en-us/solutions/captives",
-    "description": "WTW states that it manages captives, including regulatory reporting and an actuarial function. Vermont, Utah, South Carolina, Hawaii, and the GFSC list WTW management companies.",
+    "description": "WTW states that it manages captives, including regulatory reporting and actuarial work. IOMFSA registers Willis Towers Watson Management (Isle of Man) Limited. The CAA authorises the Luxembourg manager.",
     "source_urls": [
       "https://www.wtwco.com/en-us/solutions/captives",
       "https://dfr.vermont.gov/sites/finreg/files/documents/Approved%20Management%20Companies-12012025.pdf",
@@ -2030,14 +2463,20 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://www.captives.sc.gov/DocumentCenter/View/667/Approved-Actuaries",
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
-      "https://www.gfsc.gg/commission/regulated-entities/2265"
+      "https://www.gfsc.gg/commission/regulated-entities/2265",
+      "https://www.iomfsa.im/register-results/?BusinessType=11&entity-current=on&entity-name=",
+      "https://www.iomfsa.im/registers/insurance/?Id=f59c7ba8-b304-ea11-816a-00155d138708",
+      "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
+      "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
+      "https://www.caa.lu/en/operators/domicilaries/domicilaries",
+      "https://www.wtwco.com/fr-lu/solutions/captives"
     ],
     "contact_email": null,
     "phone": null,
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-22"
   },
   {
     "slug": "windward-management",
@@ -2061,5 +2500,28 @@
       "https://www.bma.bm/regulated-entities"
     ],
     "last_verified": "2026-12-15"
+  },
+  {
+    "secondary_categories": [],
+    "headquarters": "Winterbotham Place, Marlborough and Queen Streets, P.O. Box N-3026, Nassau, Bahamas",
+    "contact_email": null,
+    "phone": "(+1 242) 356 5454",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "last_verified": "2026-12-22",
+    "slug": "winterbotham-insurance-management",
+    "firm_name": "Winterbotham Insurance Management Limited",
+    "category": "Captive Manager",
+    "domiciles_served": [
+      "The Bahamas"
+    ],
+    "website": "https://www.winterbotham.com/",
+    "captive_practice_url": "https://winterbotham.com/group-entities.html",
+    "description": "Winterbotham states that Winterbotham Insurance Management Limited is licensed as an insurance manager by the Insurance Commission of The Bahamas. The ICB register lists the firm as an insurance manager.",
+    "source_urls": [
+      "https://www.icb.gov.bs/wp-content/uploads/2026/09/External-Intermediaires-Companies-Licensee-Registers-August-31-2026.pdf",
+      "https://winterbotham.com/group-entities.html",
+      "https://www.winterbotham.com/contact-us.html"
+    ]
   }
 ]
