@@ -2172,6 +2172,84 @@
     }
   },
   {
+    "slug": "iowa",
+    "name": "Iowa",
+    "summary": "Iowa licenses captive insurance companies under Iowa Code chapter 521J, enacted by 2023 Iowa Acts chapter 107 (SF 549, signed 1 June 2023), and regulated by the Iowa Insurance Division (IID) under Iowa Administrative Code 191—Chapter 113 (effective 22 May 2024). 2026 Iowa Acts chapter 1113 (HF 2766, signed 15 May 2026, effective 1 July 2026) lowered the protected cell captive minimum capital to $100,000, added a redomestication premium-tax election (section 521J.27), and created Subchapter II (sections 521J.101–521J.121) for life captive reinsurance companies, which must hold at least $5 million of capital and surplus. Permitted types include pure, industrial insured, special purpose, protected cell, branch, and captive risk retention group captives, plus life captive reinsurance companies and dormant captives. Minimum capital and surplus is $250,000 for a pure captive and $500,000 for an industrial insured captive or captive risk retention group; captives pay a $200 application fee, a $300 annual renewal registration fee, and tiered premium tax under section 432.1A with a $5,000 minimum and $100,000 maximum. IID's list of currently licensed Iowa captive insurance companies shows 7 captive companies plus 1 protected series (listed separately) as of 23 December 2026. No Iowa captive insurance association site was found, and IID does not publish a captive-unit staff count or licensing turnaround time.",
+    "jurisdiction": "Onshore (USA)",
+    "legislation": "Iowa Code chapter 521J (Captive Companies; Subchapter I sections 521J.1–521J.27, Subchapter II sections 521J.101–521J.121) and section 432.1A",
+    "min_capital": {
+      "Pure captive company": "Not less than $250,000 of unimpaired paid-in capital and surplus (Iowa Code § 521J.4(1)(a)).",
+      "Industrial insured captive company (including a captive risk retention group)": "Not less than $500,000 of unimpaired paid-in capital and surplus (Iowa Code § 521J.4(1)(b)).",
+      "Special purpose captive company": "An amount determined by the commissioner after giving due consideration to the captive company's business plan, feasibility study, and pro forma documents, including the nature of the risks to be insured (Iowa Code § 521J.4(1)(c)).",
+      "Protected cell captive company": "Not less than $100,000 of unimpaired paid-in capital and surplus (Iowa Code § 521J.4(1)(d), as amended by 2026 Iowa Acts ch. 1113, § 13).",
+      "Branch captive company": "Not less than the amount required in § 521J.4(1)(a)–(d) based on the organizational form of the alien captive company; held jointly by the commissioner and the branch captive in a Federal Reserve System bank (Iowa Code § 521J.4(1)(e)).",
+      "Captive reinsurance company": "Not less than 50% of the capital required for that type of captive company (Iowa Code § 521J.4(1)(f)).",
+      "Life captive reinsurance company": "Not less than $5,000,000 of unimpaired paid-in capital and surplus, in cash or other securities that are investment-grade at acquisition and acceptable to the commissioner; chapter 521E (RBC) applies except as otherwise provided (Iowa Code § 521J.105).",
+      "Dormant captive company": "Not less than $25,000 of unimpaired paid-in capital and surplus (Iowa Code § 521J.22(3)(a)(1)).",
+      "Additional capital and form": "The commissioner may require additional capital and surplus based on the type, volume, and nature of business (§ 521J.4(2)). Capital and surplus must be in cash, cash equivalent, commissioner-approved marketable securities, or an irrevocable letter of credit issued by an Iowa-chartered bank, a Federal Reserve member bank, or another state-chartered bank if approved by the commissioner (§ 521J.4(3))."
+    },
+    "tax_notes": "Under Iowa Code § 432.1A, each captive company under chapter 521J pays premium tax on or before 1 March on the prior calendar year's premiums. Direct premiums (net of return premiums and dividends on unabsorbed premiums) are taxed at 0.35% (seven-twentieths of one percent) on the first $20 million and 0.25% thereafter (§ 432.1A(1)). Assumed reinsurance premiums are taxed at 0.20% on the first $20 million, 0.125% on the next $20 million, 0.045% on the next $20 million, and 0.02% thereafter, excluding risks taxed on a direct basis and certain loss-reserve assumption transfers between insurers under common ownership (§ 432.1A(2)). The aggregate tax is subject to a $5,000 annual minimum, prorated by quarter in the year a certificate of authority is first granted or surrendered (§ 432.1A(3)(a)), and a $100,000 annual maximum that does not apply to protected cell captives (§ 432.1A(4)). Each protected cell is considered separately (§ 432.1A(3)(b)); each series of a special purpose captive LLC is considered separately except that the minimum tax applies in the aggregate (§ 432.1A(3)(c)). Two or more captives under common ownership and control are taxed as one (§ 432.1A(5)); only the branch business of a branch captive is taxed (§ 432.1A(6)). A dormant captive pays a $1,000 annual dormancy tax due 1 March and is not liable for § 432.1A tax while dormant (§ 521J.22(3)). Under § 521J.27 (not applicable to tax years beginning on or after 1 January 2030), a redomesticating foreign or alien captive is taxed only on premiums paid after redomestication and may elect to forgo premium tax in the year of redomestication or the following year, subject to repayment with 10% annual interest if it leaves within five years. Premium tax receipts go to the Captive Insurance Regulatory and Supervision Fund (§ 432.1A(8), § 521J.12). IID's compliance calendar states that life captive reinsurance companies' premium tax returns are \"subject to specialized gross premium tax rates under Iowa Code,\" but § 432.1A and Subchapter II do not state separate LCRC rates; this should be confirmed with IID.",
+    "contact_name": "Jeff Wilson, Iowa Captive Insurance Director",
+    "contact_email": "captive@iid.iowa.gov",
+    "last_verified": "2026-12-23",
+    "source_urls": [
+      "https://iid.iowa.gov/regulated-entities/insurance-related/iowa-captive-insurance",
+      "https://iid.iowa.gov/regulated-entities/insurance-related/iowa-captive-insurance/how-form-captive-iowa",
+      "https://iid.iowa.gov/regulated-entities/insurance-related/iowa-captive-insurance/types-iowa-captives",
+      "https://iid.iowa.gov/regulated-entities/insurance-related/iowa-captive-insurance/captive-premium-tax-fees-and-minimum-required-capital",
+      "https://iid.iowa.gov/regulated-entities/insurance-related/iowa-captive-insurance/captive-compliance-calendar",
+      "https://iid.iowa.gov/regulated-entities/insurance-related/iowa-captive-insurance/captive-governance-residency-business-change-requirements",
+      "https://iid.iowa.gov/regulated-entities/insurance-related/iowa-captive-insurance/captive-insurance-applications-and-forms",
+      "https://iid.iowa.gov/regulated-entities/insurance-related/iowa-captive-insurance/redomesticate-captive-insurance-company-iowa",
+      "https://iid.iowa.gov/currently-licensed-iowa-captive-insurance-companies",
+      "https://iid.iowa.gov/media/4883/download?inline",
+      "https://www.legis.iowa.gov/docs/code/2027/521J.pdf",
+      "https://www.legis.iowa.gov/docs/code/2027/432.pdf",
+      "https://www.legis.iowa.gov/docs/publications/iactc/90.1/CH0107.pdf",
+      "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1113.pdf",
+      "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=SF549&ga=90",
+      "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF2766&ga=91"
+    ],
+    "legislation_year": 2023,
+    "stats": {
+      "reporting_year": 2026,
+      "total_captives": 7,
+      "individual_cells_count": 1,
+      "individual_cells_year": 2026
+    },
+    "types_allowed": [
+      "Pure captive companies",
+      "Industrial insured captive companies",
+      "Special purpose captive companies (including group and association captives, per IID)",
+      "Protected cell captive companies (protected cells may be series LLCs)",
+      "Branch captive companies (alien captives operating through an Iowa branch)",
+      "Captive risk retention groups (also subject to Iowa Code chapter 515E)",
+      "Captive reinsurance companies",
+      "Life captive reinsurance companies (Subchapter II)",
+      "Dormant captive companies (certificate of dormancy)"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "$200 nonrefundable application fee for each captive company, each individual series of members of an LLC, and each protected cell; the commissioner may charge the applicant the reasonable cost of outside legal, financial, and examination services (Iowa Code § 521J.2(5)(a)). Life captive reinsurance companies pay a $2,500 nonrefundable application fee (§ 521J.102(3)(a)(3)). The applicant also pays a Secretary of State organizational filing fee, which IID says varies by filing type; IID files the organizational documents. The applicant is invoiced for the cost of IID's independent actuarial feasibility review (IID Steps to Form a Captive page).",
+      "annual_fees": "$300 annual renewal registration fee for each captive insurance company, each individual series of members of an LLC, and each protected cell, due on or before 1 April (Iowa Code § 521J.2(5)(b); IID compliance calendar). Life captive reinsurance companies pay a $2,500 annual renewal registration fee (§ 521J.102(6)). Dormant captives are not liable for the annual renewal fee (§ 521J.22(3)(a)(3)). Examination costs are charged to the examined captive (§ 521J.8).",
+      "premium_tax_rate": "Direct: 0.35% on the first $20 million, 0.25% thereafter. Assumed reinsurance: 0.20% on the first $20 million, 0.125% on the next $20 million, 0.045% on the next $20 million, 0.02% thereafter. Minimum $5,000; maximum $100,000 (not applicable to protected cell captives). Due 1 March (Iowa Code § 432.1A). Dormant captives: $1,000 annual dormancy tax (§ 521J.22(3)(a)(3))."
+    },
+    "annual_filing_requirements": "Under Iowa Code § 521J.7, 191 IAC chapter 113, and IID's Captive Compliance Calendar: (1) premium tax return by 1 March for the prior calendar year; fiscal-year filers also file a calendar-year premium tax support report before 1 April; (2) annual financial report on the prior year's financial condition, verified by two executive officers, on or before 1 April (or within 90 days after an approved fiscal year-end), using the Iowa Captive Company Annual Statement (captive RRGs and special purpose captives use NAIC Annual and Quarterly Statements), prepared under GAAP unless the commissioner requires or accepts another basis; (3) $300 annual renewal registration fee by 1 April; (4) audited financial report by an IID-approved independent CPA by 1 June; (5) statement of actuarial opinion on loss and loss adjustment expense reserves by 30 June (within 180 days after an approved fiscal year-end); captive RRGs file the opinion by 1 March and an actuarial opinion summary by 15 March, and file reinsurers' audited statements by 1 June (191 IAC 113.7; IID calendar). Life captive reinsurance companies use SAP and file an SAP annual statement and RBC report (minimum 2.5x NAIC Life RBC) and actuarial opinion by 1 March, MD&A by 1 April, quarterly statements by 15 May, 15 August, and 15 November, audited financial report by 1 June, and internal control report by 1 August. Dormant captives file a financial condition report within 90 days of fiscal year-end (§ 521J.22(3)(a)(2)). Captives must hold at least one board meeting in Iowa each year, maintain their principal place of business and original books and records in Iowa, and keep an Iowa registered agent (§ 521J.2(2), § 521J.24; IID governance page).",
+    "applicable_legislation": "Iowa Code chapter 521J, enacted by 2023 Iowa Acts ch. 107 (SF 549, signed 1 June 2023; effective 1 July 2023, with protected cell provisions applicable from 1 January 2025), and amended by 2026 Iowa Acts ch. 1113 (HF 2766, signed 15 May 2026, effective 1 July 2026), which designated sections 521J.1–521J.27 as Subchapter I and enacted Subchapter II (sections 521J.101–521J.121, life captive reinsurance companies). Premium tax is imposed by Iowa Code § 432.1A. Implementing rules: Iowa Administrative Code 191—Chapter 113 (ARC 7869C, effective 22 May 2024). Captive risk retention groups are also subject to chapter 515E, with chapter 521J controlling in a conflict (§ 521J.5). No state captive insurance association was found.",
+    "captive_administrator": {
+      "name": "Jeff Wilson, Iowa Captive Insurance Director",
+      "email": "captive@iid.iowa.gov",
+      "phone": "(515) 654-6651",
+      "fax": null
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Iowa Insurance Division, Captive Insurance",
+      "address": "IID – Captive Insurance, 1963 Bell Avenue, Suite 100, Des Moines, IA 50315",
+      "website": "https://iid.iowa.gov/regulated-entities/insurance-related/iowa-captive-insurance"
+    }
+  },
+  {
     "name": "Ireland",
     "slug": "ireland",
     "jurisdiction": "Onshore (EU)",
@@ -3227,6 +3305,62 @@
     }
   },
   {
+    "slug": "nebraska",
+    "name": "Nebraska",
+    "summary": "Nebraska authorizes captive insurers under the Captive Insurers Act, Neb. Rev. Stat. §§ 44-8201 to 44-8218, enacted by Laws 2007, LB 117, and regulated by the Nebraska Department of Insurance. The Act defines a captive insurer as a domestic insurer that insures and reinsures only the risks of its parent and affiliated entities, and § 44-8216 provides for special purpose financial captive insurers used for insurance securitization by Nebraska-domiciled insurers. A captive insurer must maintain total capital and surplus of at least $100,000 in a form acceptable to the Director (§ 44-8209). Fees are a $500 nonrefundable application fee (§ 44-8205) and a $500 annual renewal fee, with certificates expiring each 30 June (§ 44-8207); captive insurers pay premium tax of 0.25% of gross direct written premiums (§ 77-908(2)). The Department's 2024 Summary of Insurance Business in Nebraska reports 4 Nebraska-domiciled captive companies as of 31 December 2024 (4 in 2022 and 2023). The Department does not maintain a dedicated captive web page, and no captive count by type, captive-unit staff count, licensing turnaround time, or Nebraska captive insurance association was found in official sources.",
+    "jurisdiction": "Onshore (USA)",
+    "legislation": "Captive Insurers Act, Neb. Rev. Stat. §§ 44-8201 to 44-8218, and Neb. Rev. Stat. § 77-908(2)",
+    "min_capital": {
+      "Captive insurer": "Total capital and surplus of at least $100,000, in such form as is acceptable to the Director; the Director may require additional capital or surplus, which may be tendered as an irrevocable evergreen letter of credit (Neb. Rev. Stat. § 44-8209(1)–(2)).",
+      "Special purpose financial captive insurer": "No separate minimum is stated in § 44-8216; the Captive Insurers Act, including the $100,000 minimum in § 44-8209, applies unless § 44-8216 conflicts (§ 44-8216(3)(a)). Dividends may not decrease the special purpose financial captive insurer's capital below $250,000 (§ 44-8216(11))."
+    },
+    "tax_notes": "Under Neb. Rev. Stat. § 77-908(2), a captive insurer authorized under the Captive Insurers Act that is transacting business in Nebraska pays the Director, on or before 1 March each year, a tax of one-fourth of one percent (0.25%) of the gross amount of direct writing premiums received during the preceding calendar year for business transacted in the state. The Department's Annual Filing Requirements, Premium Taxes and Fees page confirms \"0.25% for Captive Insurers\" and states that premium taxes are filed online through OPTins. Section 77-908(3) allows deduction of return premiums or dividends returned to policyholders for companies whose scheme of operation contemplates such returns. Captive insurers are not members of Nebraska guaranty associations (§ 44-8213).",
+    "contact_name": null,
+    "contact_email": "doi.companylicensing@nebraska.gov",
+    "last_verified": "2026-12-23",
+    "source_urls": [
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=44-8201",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=44-8203",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=44-8205",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=44-8207",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=44-8208",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=44-8209",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=44-8216",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=44-8218",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=77-908",
+      "https://doi.nebraska.gov/insurers/company-licensing-registration",
+      "https://doi.nebraska.gov/insurers/annual-filing-requirements-premium-taxes-and-fees",
+      "https://doi.nebraska.gov/2024-summary-insurance-business-nebraska-0",
+      "https://doi.nebraska.gov/sites/default/files/doc/2024%20Summary%20FINAL%20Website%20Version.pdf",
+      "https://doi.nebraska.gov/about-department-insurance",
+      "https://onestop.nebraska.gov/primary-application-or-expansion-application-captive-insurer"
+    ],
+    "legislation_year": 2007,
+    "stats": {
+      "reporting_year": 2024,
+      "total_captives": 4
+    },
+    "types_allowed": [
+      "Captive insurers (domestic insurers insuring and reinsuring only the risks of a parent and/or affiliated entities)",
+      "Special purpose financial captive insurers (insurance securitization; § 44-8216)"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "$500 nonrefundable application fee submitted with the plan of operation (Neb. Rev. Stat. § 44-8205(1); Department fee schedule lists \"Captive Insurer – Application/Initial Licensing fee – §44-8205 – $500.00\").",
+      "annual_fees": "$500 annual renewal fee; the certificate of authority expires 30 June each year and is renewed on payment of the renewal fee and all other required fees and filing of required reports (Neb. Rev. Stat. § 44-8207; Department fee schedule).",
+      "premium_tax_rate": "0.25% of the gross amount of direct writing premiums received during the preceding calendar year for business transacted in Nebraska, due on or before 1 March (Neb. Rev. Stat. § 77-908(2))."
+    },
+    "annual_filing_requirements": "Every captive insurer must file a report of its financial condition as of the end of each fiscal year, signed and sworn to by its chief officers, in a form prescribed by the Director, within 60 days following the end of its fiscal year; the Director may require the report to include information required by § 44-322 (§ 44-8208(1)). The Director may prescribe the format and frequency of other reports, including summary loss reports, quarterly financial statements, audited annual financial statements, holding company statements, biographical information on officers and directors, and other professional reports (§ 44-8208(2)). The $500 annual renewal fee is due for renewal of the certificate of authority, which expires 30 June (§ 44-8207). Premium tax is due on or before 1 March and filed through OPTins (§ 77-908(2); Department filing page). Captives must keep books and records in Nebraska sufficient for examination (§ 44-8205(6)) and may be examined under the Insurers Examination Act (§ 44-8210).",
+    "applicable_legislation": "Captive Insurers Act, Neb. Rev. Stat. §§ 44-8201 to 44-8218 (Laws 2007, LB 117, §§ 35–52; § 44-8216 also amended by Laws 2012, LB 887, § 30). Premium tax: Neb. Rev. Stat. § 77-908(2). Under § 44-8218, general insurance laws do not apply to captive insurers except as permitted by the Act; specified provisions, including the Insurers Examination Act, do apply. The Director may adopt rules under § 44-8217; no captive-specific rule was identified on the Department's rules index. No Nebraska captive insurance association site was found.",
+    "captive_administrator": null,
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Nebraska Department of Insurance",
+      "address": "PO Box 95087, Lincoln, Nebraska 68509-5087",
+      "website": "https://doi.nebraska.gov/"
+    }
+  },
+  {
     "name": "Netherlands",
     "slug": "netherlands",
     "jurisdiction": "Onshore (EU)",
@@ -4059,6 +4193,69 @@
       "https://qfcra-en.thomsonreuters.com/rulebook/gene-a442-subsequent-annual-fees",
       "https://www.qfc.qa/en/setup/tax-overview/"
     ]
+  },
+  {
+    "slug": "rhode-island",
+    "name": "Rhode Island",
+    "summary": "Rhode Island licenses captive insurance companies under R.I. Gen. Laws chapter 27-43 (Captive Insurance Companies), first enacted by P.L. 1988, ch. 76, and regulates them through the Captive Insurance Unit of the Insurance Division of the Department of Business Regulation (DBR), under 230-RICR-20-45-10 (Captive Insurance Financial Regulation). Chapter 27-43 defines subsidiary (pure), association, and industrial insured captive insurance companies, and includes captives organized as protected cell companies under the Protected Cell Companies Act (chapter 27-64); DBR's captive page and application form also list risk retention group, sponsored, branch, agency, and special purpose financial captives, although chapter 27-43 does not define those types. Minimum capital and surplus totals $250,000 for a subsidiary captive, $750,000 for an association captive, and $500,000 for an industrial insured captive (§§ 27-43-4, 27-43-5). Fees are a $1,000 nonrefundable application fee and a $500 annual license fee (§ 27-43-3(d)), and premium tax is tiered from 0.2% down to 0.0375% on direct premiums with a $2,500 minimum (§ 27-43-9). DBR does not publish a list or count of Rhode Island-domiciled captives, a captive-unit staff count, or licensing turnaround time, and no official Rhode Island captive insurance association site was found.",
+    "jurisdiction": "Onshore (USA)",
+    "legislation": "R.I. Gen. Laws chapter 27-43 (Captive Insurance Companies), §§ 27-43-1 to 27-43-13",
+    "min_capital": {
+      "Subsidiary (pure) captive insurance company": "Unimpaired paid-in capital of not less than $100,000 (§ 27-43-4(a)(1)) plus free surplus of not less than $150,000 (§ 27-43-5(a)(1)(i)); total $250,000.",
+      "Association captive insurance company (stock)": "Unimpaired paid-in capital of not less than $400,000 (§ 27-43-4(a)(2)) plus free surplus of not less than $350,000 (§ 27-43-5(a)(1)(ii)); total $750,000.",
+      "Association captive insurance company (mutual)": "Free surplus of not less than $750,000 (§ 27-43-5(a)(1)(iv)).",
+      "Industrial insured captive insurance company (stock)": "Unimpaired paid-in capital of not less than $200,000 (§ 27-43-4(a)(3)) plus free surplus of not less than $300,000 (§ 27-43-5(a)(1)(iii)); total $500,000.",
+      "Industrial insured captive insurance company (mutual)": "Free surplus of not less than $500,000 (§ 27-43-5(a)(1)(v)).",
+      "Form of capital and additional requirements": "Capital and surplus may be in cash or an irrevocable letter of credit issued by a Rhode Island-chartered bank or a Federal Reserve System member bank and approved by the commissioner; the commissioner may prescribe additional capital or surplus based on the type, volume, and nature of business (§§ 27-43-4, 27-43-5)."
+    },
+    "tax_notes": "Under R.I. Gen. Laws § 27-43-9, each captive insurance company pays the Division of Taxation on or before 1 March. Direct premiums (net of return premiums, including dividends on unabsorbed premiums or premium deposits) are taxed at 0.2% on the first $20 million, 0.15% on the next $20 million, 0.1% on the next $20 million, and 0.0375% thereafter (§ 27-43-9(a)). Assumed reinsurance premiums are taxed at 0.1125% on the first $20 million, 0.075% on the next $20 million, 0.025% on the next $20 million, and 0.0125% thereafter, excluding risks taxed on a direct basis and certain loss-reserve assumption transfers (§ 27-43-9(b)). If aggregate tax is less than $2,500, the captive pays $2,500 (§ 27-43-9(c)). Two or more captives under common ownership and control are taxed as a single captive (§ 27-43-9(d)–(e)). Captives are not subject to the gross premium tax under chapter 17 of title 44 (§ 27-43-9(f)). Ten percent of premiums taxed under § 27-43-9 and fees and assessments from administering chapter 27-43 are credited to the Captive Insurance Regulatory and Supervision Fund (§ 27-43-13).",
+    "contact_name": null,
+    "contact_email": "DBR.companylicensing@dbr.ri.gov",
+    "last_verified": "2026-12-23",
+    "source_urls": [
+      "https://dbr.ri.gov/insurance/insurance-companies/captive-insurance",
+      "https://dbr.ri.gov/sites/g/files/xkgbur696/files/2024-11/INS_RI%20Captive%20Insurance%20Application_10-31-2024.pdf",
+      "https://dbr.ri.gov/insurance/insurance-companies/licensed-and-approved-insurance-companies",
+      "https://webserver.rilegislature.gov/Statutes/TITLE27/27-43/INDEX.htm",
+      "https://webserver.rilegislature.gov/Statutes/TITLE27/27-43/27-43-1.htm",
+      "https://webserver.rilegislature.gov/Statutes/TITLE27/27-43/27-43-3.htm",
+      "https://webserver.rilegislature.gov/Statutes/TITLE27/27-43/27-43-4.htm",
+      "https://webserver.rilegislature.gov/Statutes/TITLE27/27-43/27-43-5.htm",
+      "https://webserver.rilegislature.gov/Statutes/TITLE27/27-43/27-43-6.htm",
+      "https://webserver.rilegislature.gov/Statutes/TITLE27/27-43/27-43-9.htm",
+      "https://webserver.rilegislature.gov/Statutes/TITLE27/27-12/27-12-1.htm",
+      "https://webserver.rilegislature.gov/Statutes/TITLE27/27-64/INDEX.htm",
+      "https://rules.sos.ri.gov/regulations/part/230-20-45-10"
+    ],
+    "legislation_year": 1988,
+    "stats": null,
+    "types_allowed": [
+      "Subsidiary captive insurance companies (pure captives)",
+      "Association captive insurance companies",
+      "Industrial insured captive insurance companies",
+      "Captive insurance companies organized as protected cell companies under chapter 27-64",
+      "Listed on DBR captive application but not defined in chapter 27-43: agency, branch, risk retention group, sponsored, and special purpose financial insurance company"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "$1,000 nonrefundable fee for examining, investigating, and processing the application for license, plus a $500 license fee for the first year of registration (R.I. Gen. Laws § 27-43-3(d); DBR Captive Insurance page). The commissioner may charge the applicant the reasonable cost of outside legal, financial, and examination services (§ 27-43-3(d)). Articles of association, the commissioner's certificate, and the organization fee are transmitted to the Secretary of State (§ 27-43-2(e)).",
+      "annual_fees": "$500 annual license fee for each year after the first year of registration (§ 27-43-3(d); DBR Captive Insurance page). Examination costs are borne by the examined captive at 150% of the total salaries of examining personnel (§ 27-43-6(b)).",
+      "premium_tax_rate": "Direct premiums: 0.2% on the first $20 million, 0.15% on the next $20 million, 0.1% on the next $20 million, 0.0375% thereafter. Assumed reinsurance: 0.1125% on the first $20 million, 0.075% on the next $20 million, 0.025% on the next $20 million, 0.0125% thereafter. Minimum $2,500 per year. Due to the Division of Taxation on or before 1 March (R.I. Gen. Laws § 27-43-9)."
+    },
+    "annual_filing_requirements": "Captive insurance companies annually file a statement of condition as provided in § 27-12-1, which requires filing on 1 January or within two months after that date (i.e., by 1 March); the commissioner may by regulation modify the required filing and content (§ 27-43-6(a)). Under 230-RICR-20-45-10.4, the commissioner may allow a pure/subsidiary or industrial insured captive to file a modified statement prepared under GAAP (unless SAP is approved) on the \"Captive Annual Statement -- Subsidiary (Pure) or Industrial Insured\" form; a pure/subsidiary captive on an approved fiscal year-end files its annual report 60 days after fiscal year-end and, before 1 March, files pages 1, 2, 3, and 5 of the captive annual statement for the calendar year-end to support the premium tax return. Premium tax is paid to the Division of Taxation on or before 1 March (§ 27-43-9). Captives must hold at least one board meeting each year in Rhode Island, maintain their principal place of business in the state, and appoint a resident registered agent (§ 27-43-3(b)).",
+    "applicable_legislation": "R.I. Gen. Laws chapter 27-43 (Captive Insurance Companies), enacted by P.L. 1988, ch. 76, and amended by P.L. 1996, ch. 232 and ch. 256, among others. Chapter 27-43 defines \"captive insurance company\" to include a captive organized as a protected cell company under the Protected Cell Companies Act, chapter 27-64 (§ 27-43-1(4)). Risk retention groups chartered in Rhode Island are governed by the Risk Retention Act, chapter 27-46. Regulation: 230-RICR-20-45-10, Captive Insurance Financial Regulation (active; periodic refile effective 4 January 2022). No official Rhode Island captive insurance association site was found.",
+    "captive_administrator": {
+      "name": "Rhode Island Department of Business Regulation, Insurance Division – Captive Insurance Unit",
+      "email": "DBR.companylicensing@dbr.ri.gov",
+      "phone": "(401) 462-9520",
+      "fax": "(401) 462-9602"
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Rhode Island Department of Business Regulation, Insurance Division, Captive Insurance Unit",
+      "address": "1511 Pontiac Avenue, Bldg. 69-2, Cranston, RI 02920",
+      "website": "https://dbr.ri.gov/insurance/insurance-companies/captive-insurance"
+    }
   },
   {
     "slug": "samoa",
