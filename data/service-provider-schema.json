@@ -64,7 +64,25 @@
       "uniqueItems": true,
       "items": { "type": "string", "format": "uri" }
     },
-    "last_verified": { "type": "string", "format": "date" }
+    "last_verified": { "type": "string", "format": "date" },
+    "offices": {
+      "type": "object",
+      "description": "Optional per-domicile office overrides keyed by exact domicile name (e.g., 'Alberta', 'Bermuda') for local contact details, local license numbers, and featured/sponsored placement.",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "contact_name": { "type": ["string", "null"] },
+          "contact_email": { "type": ["string", "null"] },
+          "phone": { "type": ["string", "null"] },
+          "address": { "type": ["string", "null"] },
+          "regulatory_license_ref": { "type": ["string", "null"] },
+          "description": { "type": ["string", "null"], "maxLength": 325 },
+          "featured": { "type": "boolean" },
+          "last_verified": { "type": "string", "format": "date" }
+        }
+      }
+    }
   },
   "$defs": {
     "category": {

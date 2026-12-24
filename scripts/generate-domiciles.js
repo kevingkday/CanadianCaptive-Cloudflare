@@ -1940,6 +1940,20 @@ function generateSitemap(domiciles) {
         };
     });
 
+    let serviceProviderDomicileEntries = [];
+    try {
+        const spModule = require('./generate-service-providers');
+        const spList = spModule.loadProviders();
+        serviceProviderDomicileEntries = spModule.getDomicileProviderEntries(spList).map(entry => ({
+            loc: `${DOMAIN}/service-providers/${entry.slug}.html`,
+            lastmod: entry.lastmod || latestVerified,
+            changefreq: 'monthly',
+            priority: '0.80'
+        }));
+    } catch (e) {
+        // Ignore if service-providers data is unavailable
+    }
+
     const legalEntries = [
         { loc: `${DOMAIN}/privacy-policy.html`, lastmod: defaultDomicileDate, changefreq: 'monthly', priority: '0.3' },
         { loc: `${DOMAIN}/terms-of-service.html`, lastmod: defaultDomicileDate, changefreq: 'monthly', priority: '0.3' },
@@ -1950,6 +1964,7 @@ function generateSitemap(domiciles) {
         ...canadianDomicileEntries,
         ...compareEntries,
         ...staticEntries.slice(3),
+        ...serviceProviderDomicileEntries,
         ...otherDomicileEntries,
         ...legalEntries
     ];

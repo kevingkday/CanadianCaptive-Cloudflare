@@ -21,6 +21,7 @@ const ROOT = path.join(__dirname, '..');
 const DATA_FILE = path.join(ROOT, 'data', 'service-providers.json');
 const DOMICILES_FILE = path.join(ROOT, 'data', 'domiciles.json');
 const OUTPUT_FILE = path.join(ROOT, 'service-providers.html');
+const SERVICE_PROVIDERS_DIR = path.join(ROOT, 'service-providers');
 const DOMICILES_DIR = path.join(ROOT, 'domiciles');
 const SITEMAP_FILE = path.join(ROOT, 'sitemap.xml');
 const SECTION_START = '<!-- service-providers:start -->';
@@ -100,8 +101,39 @@ function domicileList(provider) {
     return (provider.domiciles_served || []).slice().sort((a, b) => a.localeCompare(b));
 }
 
+function resolveOfficeView(provider, domicileName) {
+    const office = (provider.offices && domicileName && provider.offices[domicileName]) || {};
+    return {
+        ...provider,
+        office_domicile: domicileName || null,
+        contact_name: office.contact_name || null,
+        contact_email: office.contact_email !== undefined ? office.contact_email : provider.contact_email,
+        phone: office.phone !== undefined ? office.phone : provider.phone,
+        headquarters: office.address || provider.headquarters,
+        regulatory_license_ref: office.regulatory_license_ref !== undefined ? office.regulatory_license_ref : provider.regulatory_license_ref,
+        description: office.description || provider.description,
+        featured: Boolean(office.featured),
+        last_verified: office.last_verified || provider.last_verified
+    };
+}
+
+function buildClaimUrl(provider, domicileName, pathPrefix = '') {
+    const params = new URLSearchParams();
+    if (domicileName) params.set('domicile', domicileName);
+    else if (provider.domiciles_served && provider.domiciles_served.length > 0) {
+        params.set('domicile', domicileList(provider).join(', '));
+    }
+    if (provider.firm_name) params.set('firm', provider.firm_name);
+    if (provider.category) params.set('category', provider.category);
+    if (provider.website) params.set('website', provider.website);
+    return `${pathPrefix}service-providers.html?${params.toString()}#submit-provider`;
+}
+
 function contactBlock(provider) {
     const rows = [];
+    if (provider.contact_name) {
+        rows.push(`<div class="flex items-start gap-2 text-on-surface font-medium"><span class="material-symbols-outlined text-base text-primary">person</span><span>${escapeHtml(provider.contact_name)}</span></div>`);
+    }
     if (provider.headquarters) {
         rows.push(`<div class="flex items-start gap-2 text-secondary"><span class="material-symbols-outlined text-base">location_on</span><span>${escapeHtml(provider.headquarters)}</span></div>`);
     }
@@ -117,11 +149,12 @@ function contactBlock(provider) {
     return rows.join('\n');
 }
 
-function linkRow(provider) {
+function linkRow(provider, claimUrl, claimLabel) {
     const practiceDiffers = provider.captive_practice_url && provider.captive_practice_url !== provider.website;
     return `<div class="flex flex-col gap-2">
         <a href="${escapeHtml(provider.website)}" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-primary/30 text-primary px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-primary hover:text-on-primary transition-all inline-flex items-center justify-center gap-1.5">Website<span class="material-symbols-outlined text-sm">open_in_new</span></a>
         ${practiceDiffers ? `<a href="${escapeHtml(provider.captive_practice_url)}" target="_blank" rel="noopener noreferrer" class="w-full text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-semibold hover:border-primary hover:text-primary transition-all inline-flex items-center justify-center gap-1.5">Captive practice page<span class="material-symbols-outlined text-sm">open_in_new</span></a>` : ''}
+        ${claimUrl ? `<a href="${escapeHtml(claimUrl)}" class="claim-office-link w-full text-center text-xs font-semibold text-secondary hover:text-primary pt-1.5 transition-colors inline-flex items-center justify-center gap-1" data-claim-firm="${escapeHtml(provider.firm_name)}" data-claim-category="${escapeHtml(provider.category)}" data-claim-website="${escapeHtml(provider.website)}" data-claim-domicile="${escapeHtml(provider.office_domicile || domicileList(provider).join(', '))}"><span class="material-symbols-outlined text-[14px]">edit_note</span>${escapeHtml(claimLabel || 'Claim / update listing')}</a>` : ''}
     </div>`;
 }
 
@@ -133,7 +166,8 @@ function buildCard(provider) {
         `<span class="inline-block bg-slate-50 text-slate-600 border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium">${escapeHtml(category)}</span>`
     ).join(' ');
     const categories = [provider.category, ...(provider.secondary_categories || [])].join('|');
-    return `            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="${escapeHtml(categories)}" data-domiciles="${escapeHtml(domicileList(provider).join('|'))}" data-name="${escapeHtml(provider.firm_name).toLowerCase()}">
+    const claimUrl = buildClaimUrl(provider, null, '');
+    return `            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-7 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="${escapeHtml(categories)}" data-domiciles="${escapeHtml(domicileList(provider).join('|'))}" data-name="${escapeHtml(provider.firm_name).toLowerCase()}">
                 <div>
                     <div class="flex items-start justify-between gap-4 mb-4">
                         <div>
@@ -151,24 +185,354 @@ function buildCard(provider) {
                         ${contactBlock(provider)}
                     </div>
                 </div>
-                ${linkRow(provider)}
+                ${linkRow(provider, claimUrl, 'Claim / update listing')}
             </article>`;
 }
 
-function buildSection(domicileName, providers, pathPrefix) {
+function buildOfficeCard(provider, domicileName) {
+    const view = resolveOfficeView(provider, domicileName);
+    const secondary = (view.secondary_categories || []).map((category) =>
+        `<span class="inline-block bg-slate-50 text-slate-600 border border-slate-200 px-2 py-0.5 rounded text-[11px] font-medium">${escapeHtml(category)}</span>`
+    ).join(' ');
+    const categories = [view.category, ...(view.secondary_categories || [])].join('|');
+    const claimUrl = buildClaimUrl(view, domicileName, '../');
+    const cardBorder = view.featured
+        ? 'border-amber-300 ring-1 ring-amber-200/70 shadow-md'
+        : 'border-outline-variant/10 shadow-sm';
+    const featuredPill = view.featured
+        ? `<span class="inline-flex items-center gap-1 bg-amber-50 border border-amber-200 text-amber-800 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0"><span class="material-symbols-outlined text-[12px]">workspace_premium</span> Featured</span>`
+        : '';
+
+    return `            <article class="provider-card bg-surface-container-lowest border ${cardBorder} rounded-xl p-7 flex flex-col justify-between hover:shadow-md transition-all" data-category="${escapeHtml(categories)}" data-name="${escapeHtml(view.firm_name).toLowerCase()}">
+                <div>
+                    <div class="flex items-start justify-between gap-3 mb-3">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+                                <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200">${escapeHtml(view.category)}</span>
+                                ${featuredPill}
+                            </div>
+                            <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">${escapeHtml(view.firm_name)}</h3>
+                            <div class="text-xs font-semibold text-primary mt-1">${escapeHtml(domicileName)} Practice / Office</div>
+                        </div>
+                        <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
+                            <span class="material-symbols-outlined text-[12px]">verified</span> ${escapeHtml(view.last_verified)}
+                        </span>
+                    </div>
+                    ${secondary ? `<div class="flex flex-wrap gap-1.5 mb-3">${secondary}</div>` : ''}
+                    <p class="text-secondary text-sm leading-relaxed mb-5">${escapeHtml(view.description)}</p>
+                    <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-5 text-sm">
+                        ${contactBlock(view)}
+                    </div>
+                </div>
+                ${linkRow(view, claimUrl, `Claim / update ${domicileName} office`)}
+            </article>`;
+}
+
+function getDomicileProviderEntries(providers) {
+    const domiciles = loadDomiciles();
+    const byName = new Map(domiciles.map((d) => [d.name, d]));
+    const counts = new Map();
+    providers.forEach((p) => {
+        (p.domiciles_served || []).forEach((name) => {
+            if (!counts.has(name)) counts.set(name, []);
+            counts.get(name).push(p);
+        });
+    });
+
+    const entries = [];
+    counts.forEach((list, name) => {
+        const dom = byName.get(name);
+        if (!dom) return;
+        const isCanada = (dom.jurisdiction || '').toLowerCase().includes('canada');
+        entries.push({
+            name: dom.name,
+            slug: dom.slug,
+            jurisdiction: dom.jurisdiction,
+            isCanada,
+            providers: list,
+            count: list.length,
+            lastmod: latestVerified(list)
+        });
+    });
+
+    entries.sort((a, b) => {
+        if (a.isCanada !== b.isCanada) return a.isCanada ? -1 : 1;
+        if (b.count !== a.count) return b.count - a.count;
+        return a.name.localeCompare(b.name);
+    });
+    return entries;
+}
+
+function generateDomicileProviderPages(providers) {
+    const { TAILWIND_CONFIG, buildFaviconLinks, buildNav, buildFooter, socialMetaTags, jurisdictionBadgeColor, DOMAIN } = helpers();
+    const allDomiciles = loadDomiciles();
+    const totalDomicileCount = allDomiciles.length;
+    const entries = getDomicileProviderEntries(providers);
+
+    if (!fs.existsSync(SERVICE_PROVIDERS_DIR)) {
+        fs.mkdirSync(SERVICE_PROVIDERS_DIR, { recursive: true });
+    }
+
+    entries.forEach((entry) => {
+        const sortedProviders = entry.providers.slice().sort((a, b) => {
+            const af = Boolean(a.offices && a.offices[entry.name] && a.offices[entry.name].featured);
+            const bf = Boolean(b.offices && b.offices[entry.name] && b.offices[entry.name].featured);
+            if (af !== bf) return af ? -1 : 1;
+            return a.category.localeCompare(b.category) || a.firm_name.localeCompare(b.firm_name);
+        });
+
+        const badge = jurisdictionBadgeColor(entry.jurisdiction);
+        const verifiedDate = entry.lastmod;
+        const pageTitle = `${entry.name} Captive Service Providers (${entry.count}) | CanadianCaptive.com`;
+        const pageDescription = `Verified directory of ${entry.count} captive insurance service providers serving ${entry.name}: captive managers, legal & tax counsel, actuaries, auditors, and fronting carriers. Last verified ${verifiedDate}.`;
+        const pageUrl = `${DOMAIN}/service-providers/${entry.slug}.html`;
+        const cardsHtml = sortedProviders.map((p) => buildOfficeCard(p, entry.name)).join('\n');
+
+        const activeCategories = CATEGORIES.filter((cat) => sortedProviders.some((p) => providerMatchesCategory(p, cat)));
+        const categoryButtons = ['All', ...activeCategories].map((category, index) => {
+            const active = index === 0
+                ? 'bg-primary text-on-primary border-primary'
+                : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300';
+            return `                        <button type="button" onclick="selectCategory('${escapeHtml(category)}', this)" class="category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all ${active} whitespace-nowrap">${escapeHtml(category)}</button>`;
+        }).join('\n');
+
+        const jsonLd = JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+                {
+                    '@type': 'CollectionPage',
+                    '@id': `${pageUrl}#webpage`,
+                    url: pageUrl,
+                    name: pageTitle,
+                    description: pageDescription,
+                    dateModified: verifiedDate,
+                    inLanguage: 'en',
+                    isPartOf: { '@type': 'WebSite', name: 'CanadianCaptive.com', url: `${DOMAIN}/` },
+                    breadcrumb: { '@id': `${pageUrl}#breadcrumb` }
+                },
+                {
+                    '@type': 'BreadcrumbList',
+                    '@id': `${pageUrl}#breadcrumb`,
+                    itemListElement: [
+                        { '@type': 'ListItem', position: 1, name: 'Home', item: `${DOMAIN}/` },
+                        { '@type': 'ListItem', position: 2, name: 'Service Providers', item: `${DOMAIN}/service-providers.html` },
+                        { '@type': 'ListItem', position: 3, name: entry.name, item: pageUrl }
+                    ]
+                }
+            ]
+        }, null, 2).replace(/</g, '\\u003c');
+
+        const otherDomiciles = entries.filter((e) => e.slug !== entry.slug).slice(0, 8);
+        const otherDomicilesHtml = otherDomiciles.map((e) => `
+                    <a href="${e.slug}.html" class="bg-surface-container-lowest px-4 py-3 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-center justify-between gap-2 group">
+                        <span class="font-semibold text-sm text-on-surface group-hover:text-primary transition-colors truncate">${escapeHtml(e.name)}</span>
+                        <span class="text-xs font-bold text-secondary shrink-0">${e.count}</span>
+                    </a>`).join('');
+
+        const html = `<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XW6PXCXNZC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XW6PXCXNZC');
+    </script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+${buildFaviconLinks('../')}
+    <meta name="description" content="${escapeHtml(pageDescription)}" />
+    <link rel="canonical" href="${pageUrl}" />
+${socialMetaTags({ title: escapeHtml(pageTitle), description: escapeHtml(pageDescription), url: pageUrl, type: 'website' })}
+    <title>${escapeHtml(pageTitle)}</title>
+    <script type="application/ld+json">
+${jsonLd}
+    </script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script id="tailwind-config">${TAILWIND_CONFIG}</script>
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; display: inline-block; vertical-align: middle; }
+        .horizon-line { height: 2px; background: linear-gradient(90deg, #b41d25 0%, transparent 100%); width: 40%; }
+        .glass-nav { background-color: rgba(255, 255, 255, 0.8); backdrop-filter: blur(24px); }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+${buildNav('../', 'service-providers', totalDomicileCount)}
+
+    <main class="pt-24">
+        <section class="py-16 md:py-24 bg-surface relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-wrap items-center gap-2.5 mb-6 text-sm">
+                    <a href="../service-providers.html" class="text-secondary hover:text-primary transition-colors inline-flex items-center gap-1">
+                        <span class="material-symbols-outlined text-sm">arrow_back</span> All Service Providers
+                    </a>
+                    <span class="text-outline-variant">/</span>
+                    <span class="text-on-surface font-medium">${escapeHtml(entry.name)}</span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2.5 mb-5">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold uppercase tracking-wider border ${badge.bg} ${badge.text} ${badge.border}">
+                        ${escapeHtml(entry.jurisdiction)}
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold uppercase tracking-wider border bg-emerald-50 text-emerald-700 border-emerald-200">
+                        <span class="material-symbols-outlined text-sm">verified</span>
+                        ${entry.count} Verified Office Listing${entry.count === 1 ? '' : 's'} &bull; ${escapeHtml(verifiedDate)}
+                    </span>
+                </div>
+
+                <h1 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight text-on-surface leading-[1.1] mb-6">
+                    ${escapeHtml(entry.name)} <span class="text-primary">Captive Service Providers</span>
+                </h1>
+                <div class="horizon-line mb-6"></div>
+                <p class="text-lg text-secondary max-w-3xl leading-relaxed mb-8">
+                    Captive managers, legal &amp; tax counsel, actuaries, auditors, and fronting carriers active in ${escapeHtml(entry.name)}. Each office listing can be claimed and verified by its local practice leader.
+                </p>
+
+                <div class="flex flex-wrap gap-3">
+                    <a href="../service-providers.html?domicile=${encodeURIComponent(entry.name)}#submit-provider"
+                        class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-primary text-on-primary text-sm font-bold hover:opacity-90 transition-all shadow-sm">
+                        <span class="material-symbols-outlined text-base">verified</span>
+                        List or Verify Your ${escapeHtml(entry.name)} Office
+                    </a>
+                    <a href="../domiciles/${entry.slug}.html"
+                        class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-surface-container-lowest border border-outline-variant/25 text-sm font-semibold text-on-surface hover:border-primary/40 hover:text-primary transition-all">
+                        ${escapeHtml(entry.name)} Domicile Profile
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-12 md:py-16 bg-surface-container-low border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="bg-amber-50 border border-amber-200 text-amber-950 rounded-xl px-5 py-4 mb-8 text-sm leading-relaxed">
+                    ${escapeHtml(disclaimerText(verifiedDate))} Represent a firm in ${escapeHtml(entry.name)}? Click <strong>Claim / update ${escapeHtml(entry.name)} office</strong> on your card to verify local contact details or inquire about domicile sponsorship.
+                </div>
+
+                <div class="bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-outline-variant/10 mb-8 flex flex-col gap-5">
+                    <div class="flex flex-col sm:flex-row gap-4 justify-between items-center">
+                        <div class="relative w-full sm:max-w-md">
+                            <span class="material-symbols-outlined absolute left-3.5 top-3 text-slate-400">search</span>
+                            <input type="text" id="search-box" oninput="filterProviders()" placeholder="Search ${escapeHtml(entry.name)} firms by name..." class="w-full pl-10 pr-4 py-2.5 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-red-700" />
+                        </div>
+                        <div id="provider-counter" class="text-xs sm:text-sm font-medium text-secondary">
+                            Showing <span class="font-bold text-on-surface">${entry.count}</span> of ${entry.count} ${escapeHtml(entry.name)} providers
+                        </div>
+                    </div>
+                    <div class="flex gap-2 overflow-x-auto w-full pb-1">
+${categoryButtons}
+                    </div>
+                </div>
+
+                <div id="providers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+${cardsHtml}
+                </div>
+
+                <div id="empty-state" class="hidden text-center py-16 bg-white border border-outline-variant/10 rounded-2xl shadow-sm">
+                    <span class="material-symbols-outlined text-slate-300 text-5xl mb-3">person_search</span>
+                    <h3 class="font-headline font-bold text-xl mb-2 text-on-surface">No matching ${escapeHtml(entry.name)} providers</h3>
+                    <p class="text-secondary text-sm">Try another category or clear your search filter.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Domicile Directories -->
+        <section class="py-16 bg-surface border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+                    <div>
+                        <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">Browse by Domicile</span>
+                        <h2 class="text-2xl font-headline font-bold text-on-surface">Other Domicile Provider Directories</h2>
+                    </div>
+                    <a href="../service-providers.html" class="text-sm font-semibold text-primary hover:underline inline-flex items-center gap-1">
+                        View All Domiciles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">${otherDomicilesHtml}
+                </div>
+            </div>
+        </section>
+    </main>
+
+${buildFooter('../')}
+
+    <script>
+        let activeCategory = 'All';
+        const totalInDomicile = ${entry.count};
+
+        function filterProviders() {
+            const query = (document.getElementById('search-box').value || '').toLowerCase().trim();
+            const cards = document.querySelectorAll('.provider-card');
+            let visibleCount = 0;
+
+            cards.forEach(function (card) {
+                const name = card.getAttribute('data-name') || '';
+                const categories = (card.getAttribute('data-category') || '').split('|');
+                const matchesSearch = !query || name.indexOf(query) !== -1;
+                const matchesCategory = activeCategory === 'All' || categories.indexOf(activeCategory) !== -1;
+                if (matchesSearch && matchesCategory) {
+                    card.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+
+            const counter = document.getElementById('provider-counter');
+            if (counter) {
+                counter.innerHTML = 'Showing <span class="font-bold text-on-surface">' + visibleCount + '</span> of ' + totalInDomicile + ' ${escapeHtml(entry.name)} providers';
+            }
+
+            const emptyState = document.getElementById('empty-state');
+            const grid = document.getElementById('providers-grid');
+            if (visibleCount === 0) {
+                emptyState.classList.remove('hidden');
+                grid.classList.add('hidden');
+            } else {
+                emptyState.classList.add('hidden');
+                grid.classList.remove('hidden');
+            }
+        }
+
+        function selectCategory(cat, btn) {
+            activeCategory = cat;
+            document.querySelectorAll('.category-btn').forEach(function (b) {
+                b.className = 'category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap';
+            });
+            btn.className = 'category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-primary text-on-primary border-primary whitespace-nowrap';
+            filterProviders();
+        }
+    </script>
+</body>
+</html>`;
+
+        const outPath = path.join(SERVICE_PROVIDERS_DIR, `${entry.slug}.html`);
+        fs.writeFileSync(outPath, html, 'utf8');
+        console.log(`  ✓ service-providers/${entry.slug}.html (${entry.count} providers)`);
+    });
+
+    return entries;
+}
+
+function buildSection(domicileName, domicileSlug, providers, pathPrefix) {
     const verifiedDate = latestVerified(providers);
     const cards = providers
         .slice()
         .sort((a, b) => a.category.localeCompare(b.category) || a.firm_name.localeCompare(b.firm_name))
         .map((provider) => {
-            const practice = provider.captive_practice_url || provider.website;
+            const view = resolveOfficeView(provider, domicileName);
+            const practice = view.captive_practice_url || view.website;
             return `<a href="${escapeHtml(practice)}" target="_blank" rel="noopener noreferrer" class="block bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-6 hover:shadow-md transition-all">
                 <div class="flex items-start justify-between gap-3 mb-2">
-                    <h3 class="font-headline font-bold text-lg text-on-surface">${escapeHtml(provider.firm_name)}</h3>
-                    <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded shrink-0">${escapeHtml(provider.last_verified)}</span>
+                    <h3 class="font-headline font-bold text-lg text-on-surface">${escapeHtml(view.firm_name)}</h3>
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded shrink-0">${escapeHtml(view.last_verified)}</span>
                 </div>
-                <div class="text-xs font-semibold text-slate-600 mb-3">${escapeHtml(provider.category)}</div>
-                <p class="text-sm text-secondary leading-relaxed mb-4">${escapeHtml(provider.description)}</p>
+                <div class="text-xs font-semibold text-slate-600 mb-3">${escapeHtml(view.category)}</div>
+                <p class="text-sm text-secondary leading-relaxed mb-4">${escapeHtml(view.description)}</p>
                 <div class="text-sm text-primary font-semibold inline-flex items-center gap-1">Captive practice page <span class="material-symbols-outlined text-sm">open_in_new</span></div>
             </a>`;
         }).join('\n');
@@ -179,14 +543,15 @@ function buildSection(domicileName, providers, pathPrefix) {
                     <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-red-50 border border-red-200 text-red-700 mb-4">
                         <span class="material-symbols-outlined text-sm">handshake</span> Service providers
                     </span>
-                    <h2 class="text-3xl font-headline font-bold text-on-surface mb-3">Service providers</h2>
+                    <h2 class="text-3xl font-headline font-bold text-on-surface mb-3">${escapeHtml(domicileName)} Service Providers</h2>
                     <p class="text-secondary text-sm leading-relaxed">${escapeHtml(disclaimerText(verifiedDate))} A firm is listed for ${escapeHtml(domicileName)} when a regulator names it there, or when the firm's own site states captive services in ${escapeHtml(domicileName)} or in Canada.</p>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     ${cards}
                 </div>
-                <div class="mt-8">
-                    <a href="${pathPrefix}service-providers.html" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:underline">Browse the full service-provider directory <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                <div class="mt-8 flex flex-wrap items-center gap-6">
+                    <a href="${pathPrefix}service-providers/${escapeHtml(domicileSlug)}.html" class="text-primary font-semibold text-sm inline-flex items-center gap-1 hover:underline">Open dedicated ${escapeHtml(domicileName)} provider directory (${providers.length}) <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                    <a href="${pathPrefix}service-providers.html" class="text-secondary hover:text-primary font-semibold text-sm inline-flex items-center gap-1 transition-colors">Browse all domiciles <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
                 </div>
             </div>
         </section>`;
@@ -201,7 +566,7 @@ function injectDomicileSections(providers) {
         const matches = providers.filter((provider) => (provider.domiciles_served || []).includes(domicile.name));
         let html = fs.readFileSync(filePath, 'utf8');
         const block = matches.length
-            ? `\n${SECTION_START}\n${buildSection(domicile.name, matches, '../')}\n${SECTION_END}\n`
+            ? `\n${SECTION_START}\n${buildSection(domicile.name, domicile.slug, matches, '../')}\n${SECTION_END}\n`
             : '';
         const pattern = new RegExp(`${SECTION_START}[\\s\\S]*?${SECTION_END}\\n?`);
         if (pattern.test(html)) {
@@ -235,15 +600,33 @@ function updateSitemapDate(verifiedDate) {
 }
 
 function generatePage(providers) {
-    const { TAILWIND_CONFIG, buildFaviconLinks, buildNav, buildFooter, socialMetaTags } = helpers();
+    const { TAILWIND_CONFIG, buildFaviconLinks, buildNav, buildFooter, socialMetaTags, jurisdictionBadgeColor } = helpers();
     const domiciles = loadDomiciles();
     const totalCount = domiciles.length;
     const verifiedDate = latestVerified(providers);
-    const domicileNames = Array.from(new Set(providers.flatMap((provider) => provider.domiciles_served || []))).sort();
+    const domicileEntries = getDomicileProviderEntries(providers);
+    const domicileNames = domicileEntries.map((e) => e.name).sort();
     const pageTitle = 'Captive Insurance Service Providers | CanadianCaptive.com';
-    const pageDescription = `Filterable directory of captive managers, counsel, actuaries, auditors, fronting carriers, and asset managers compiled from public regulator and firm sources. Last verified ${verifiedDate}.`;
+    const pageDescription = `Domicile-organized directory of ${providers.length} captive managers, counsel, actuaries, auditors, fronting carriers, and asset managers across ${domicileEntries.length} domiciles. Last verified ${verifiedDate}.`;
     const pageUrl = 'https://canadiancaptive.com/service-providers.html';
     const cards = providers.map(buildCard).join('\n');
+    const domicileDirectoryCards = domicileEntries.map((entry) => {
+        const badge = jurisdictionBadgeColor(entry.jurisdiction);
+        return `                    <a href="service-providers/${entry.slug}.html"
+                        class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-md transition-all flex flex-col justify-between gap-3 group">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <div class="font-bold text-base text-on-surface group-hover:text-primary transition-colors">${escapeHtml(entry.name)}</div>
+                                <span class="inline-block mt-1 px-2 py-0.5 rounded text-[10px] font-semibold uppercase tracking-wider border ${badge.bg} ${badge.text} ${badge.border}">${escapeHtml(entry.jurisdiction)}</span>
+                            </div>
+                            <span class="inline-flex items-center justify-center px-2.5 py-1 rounded-lg bg-surface-container-low text-primary font-extrabold text-xs shrink-0">${entry.count}</span>
+                        </div>
+                        <div class="flex items-center justify-between text-xs text-secondary pt-2 border-t border-outline-variant/10">
+                            <span>${entry.count} office listing${entry.count === 1 ? '' : 's'}</span>
+                            <span class="inline-flex items-center gap-0.5 font-semibold text-primary group-hover:translate-x-0.5 transition-transform">View <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
+                        </div>
+                    </a>`;
+    }).join('\n');
     const categoryButtons = ['All', ...CATEGORIES].map((category, index) => {
         const active = index === 0
             ? 'bg-primary text-on-primary border-primary'
@@ -306,16 +689,36 @@ ${buildNav('', 'service-providers', totalCount)}
             </div>
         </section>
 
-        <section class="pb-24 bg-surface">
+        <!-- Browse Service Providers by Domicile -->
+        <section id="browse-by-domicile" class="py-12 md:py-16 bg-surface-container-low border-t border-outline-variant/10">
             <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+                    <div>
+                        <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">Domicile-First Directory</span>
+                        <h2 class="text-2xl md:text-3xl font-headline font-bold text-on-surface">Browse Service Providers by Domicile</h2>
+                    </div>
+                    <p class="text-xs sm:text-sm text-secondary">${providers.length} verified firms across ${domicileEntries.length} active domiciles &bull; Each domicile has its own office-level directory</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+${domicileDirectoryCards}
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 md:py-20 bg-surface border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-6">
+                    <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">Global Search</span>
+                    <h2 class="text-2xl font-headline font-bold text-on-surface">Search All Service Providers</h2>
+                </div>
                 <div class="bg-amber-50 border border-amber-200 text-amber-950 rounded-xl px-5 py-4 mb-8 text-sm leading-relaxed">
                     ${escapeHtml(disclaimerText(verifiedDate))} Blank contact fields were not confirmed in a primary source. Personal email addresses are not listed.
                 </div>
-                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-outline-variant/10 mb-10 flex flex-col gap-6">
+                <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-outline-variant/10 mb-8 flex flex-col gap-5">
                     <div class="flex flex-col md:flex-row gap-4 justify-between items-center">
                         <div class="relative w-full md:max-w-md">
                             <span class="material-symbols-outlined absolute left-3.5 top-3 text-slate-400">search</span>
-                            <input type="text" id="search-box" oninput="filterProviders()" placeholder="Search providers by name..." class="w-full pl-10 pr-4 py-2.5 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-red-700">
+                            <input type="text" id="search-box" oninput="filterProviders()" placeholder="Search providers by firm name..." class="w-full pl-10 pr-4 py-2.5 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-red-700">
                         </div>
                         <label class="flex items-center gap-2 text-sm text-slate-600 w-full md:w-auto">
                             <span class="font-semibold whitespace-nowrap">Domicile</span>
@@ -327,10 +730,21 @@ ${buildNav('', 'service-providers', totalCount)}
                     <div class="flex gap-2 overflow-x-auto w-full pb-1">
 ${categoryButtons}
                     </div>
+                    <div id="directory-counter" class="text-xs sm:text-sm text-secondary font-medium pt-3 border-t border-slate-100">
+                        Showing <span class="font-bold text-on-surface">${Math.min(12, providers.length)}</span> of ${providers.length} service providers
+                    </div>
                 </div>
 
-                <div id="providers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div id="providers-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 ${cards}
+                </div>
+
+                <div id="load-more-wrap" class="mt-10 text-center ${providers.length > 12 ? '' : 'hidden'}">
+                    <button type="button" id="load-more-btn" onclick="loadMoreProviders()"
+                        class="px-7 py-3 rounded-xl bg-inverse-surface text-inverse-on-surface text-sm font-bold hover:opacity-90 transition-all inline-flex items-center gap-2 shadow-sm">
+                        <span id="load-more-label">Show More Providers</span>
+                        <span class="material-symbols-outlined text-base">expand_more</span>
+                    </button>
                 </div>
 
                 <div id="empty-state" class="hidden text-center py-20 bg-white border border-outline-variant/10 rounded-2xl shadow-sm">
@@ -519,12 +933,16 @@ ${buildFooter('')}
 
     <script>
         let activeCategory = 'All';
+        let pageLimit = 12;
 
-        function filterProviders() {
-            const query = document.getElementById('search-box').value.toLowerCase();
+        function filterProviders(resetPage) {
+            if (resetPage !== false) pageLimit = 12;
+            const query = (document.getElementById('search-box').value || '').toLowerCase().trim();
             const domicile = document.getElementById('domicile-filter').value;
             const cards = document.querySelectorAll('.provider-card');
-            let visibleCount = 0;
+            const isFiltered = Boolean(query) || activeCategory !== 'All' || domicile !== 'All';
+            let matchedCount = 0;
+            let shownCount = 0;
 
             cards.forEach(card => {
                 const name = card.getAttribute('data-name') || '';
@@ -534,16 +952,38 @@ ${buildFooter('')}
                 const matchesCategory = activeCategory === 'All' || categories.indexOf(activeCategory) !== -1;
                 const matchesDomicile = domicile === 'All' || domiciles.indexOf(domicile) !== -1;
                 if (matchesSearch && matchesCategory && matchesDomicile) {
-                    card.classList.remove('hidden');
-                    visibleCount++;
+                    matchedCount++;
+                    if (isFiltered || matchedCount <= pageLimit) {
+                        card.classList.remove('hidden');
+                        shownCount++;
+                    } else {
+                        card.classList.add('hidden');
+                    }
                 } else {
                     card.classList.add('hidden');
                 }
             });
 
+            const counter = document.getElementById('directory-counter');
+            if (counter) {
+                counter.innerHTML = 'Showing <span class="font-bold text-on-surface">' + shownCount + '</span> of ' + matchedCount + ' matching service providers';
+            }
+
+            const loadMoreWrap = document.getElementById('load-more-wrap');
+            const loadMoreLabel = document.getElementById('load-more-label');
+            if (loadMoreWrap) {
+                const remaining = matchedCount - shownCount;
+                if (!isFiltered && remaining > 0) {
+                    loadMoreWrap.classList.remove('hidden');
+                    if (loadMoreLabel) loadMoreLabel.textContent = 'Show More Providers (' + remaining + ' remaining)';
+                } else {
+                    loadMoreWrap.classList.add('hidden');
+                }
+            }
+
             const emptyState = document.getElementById('empty-state');
             const grid = document.getElementById('providers-grid');
-            if (visibleCount === 0) {
+            if (matchedCount === 0) {
                 emptyState.classList.remove('hidden');
                 grid.classList.add('hidden');
             } else {
@@ -552,14 +992,22 @@ ${buildFooter('')}
             }
         }
 
+        function loadMoreProviders() {
+            pageLimit += 18;
+            filterProviders(false);
+        }
+
         function selectCategory(cat, btn) {
             activeCategory = cat;
             document.querySelectorAll('.category-btn').forEach(b => {
                 b.className = 'category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-white text-slate-600 border-slate-200 hover:border-slate-300 whitespace-nowrap';
             });
             btn.className = 'category-btn px-4 py-2 rounded-lg text-sm font-medium border transition-all bg-primary text-on-primary border-primary whitespace-nowrap';
-            filterProviders();
+            filterProviders(true);
         }
+
+        // Apply initial 12-card pagination on load
+        filterProviders(false);
 
         // --- Service Provider Verification Form & Domicile Pre-fill ---
         (function () {
@@ -577,20 +1025,57 @@ ${buildFooter('')}
             var confirmationSponsorship = document.getElementById('sp-confirmation-sponsorship');
             var submitAnotherBtn = document.getElementById('sp-submit-another');
 
-            // Auto-prefill Active Domiciles Served from ?domicile=...
+            // Auto-prefill from query params (?domicile=&firm=&category=&website=) or Claim button clicks
+            function applyPrefill(opts) {
+                var firmEl = document.getElementById('sp-firm-name');
+                var catEl = document.getElementById('sp-category');
+                var websiteEl = document.getElementById('sp-website');
+                var labels = [];
+                if (opts.firm && firmEl) {
+                    firmEl.value = opts.firm;
+                    labels.push(opts.firm);
+                }
+                if (opts.domicile && domicilesInput) {
+                    domicilesInput.value = opts.domicile;
+                    labels.push(opts.domicile);
+                }
+                if (opts.category && catEl) {
+                    catEl.value = opts.category;
+                }
+                if (opts.website && websiteEl) {
+                    websiteEl.value = opts.website;
+                }
+                if (labels.length > 0 && prefillBadge) {
+                    prefillBadge.textContent = 'Pre-filled: ' + labels.join(' — ');
+                    prefillBadge.classList.remove('hidden');
+                }
+            }
+
             try {
                 var params = new URLSearchParams(window.location.search);
-                var prefillDomicile = (params.get('domicile') || '').trim();
-                if (prefillDomicile && domicilesInput && !domicilesInput.value) {
-                    domicilesInput.value = prefillDomicile;
-                    if (prefillBadge) {
-                        prefillBadge.textContent = 'Pre-filled: ' + prefillDomicile;
-                        prefillBadge.classList.remove('hidden');
-                    }
-                }
+                applyPrefill({
+                    domicile: (params.get('domicile') || '').trim(),
+                    firm: (params.get('firm') || '').trim(),
+                    category: (params.get('category') || '').trim(),
+                    website: (params.get('website') || '').trim()
+                });
             } catch (e) {
                 // Ignore malformed query string
             }
+
+            document.querySelectorAll('.claim-office-link').forEach(function (link) {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    applyPrefill({
+                        firm: link.getAttribute('data-claim-firm') || '',
+                        category: link.getAttribute('data-claim-category') || '',
+                        website: link.getAttribute('data-claim-website') || '',
+                        domicile: link.getAttribute('data-claim-domicile') || ''
+                    });
+                    var section = document.getElementById('submit-provider');
+                    if (section) section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+            });
 
             // Live character counter for description
             if (descInput && descCount) {
@@ -804,12 +1289,15 @@ function generateAll() {
     console.log('Reading service provider data...');
     const providers = loadProviders();
     generatePage(providers);
+    generateDomicileProviderPages(providers);
     injectDomicileSections(providers);
     updateSitemapDate(latestVerified(providers));
 }
 
 module.exports = {
     generateAll,
+    generateDomicileProviderPages,
+    getDomicileProviderEntries,
     mergeProviderRecord,
     loadProviders,
     CATEGORIES

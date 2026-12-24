@@ -261,6 +261,28 @@ if (!fs.existsSync(spPath)) {
     checkHtmlLinks(spPath);
 }
 
+// 5b. Verify per-domicile /service-providers/<slug>.html pages
+const spDir = path.join(ROOT, 'service-providers');
+let spDomicileFiles = [];
+if (!fs.existsSync(spDir)) {
+    errors.push('Missing service-providers/ directory');
+} else {
+    spDomicileFiles = fs.readdirSync(spDir).filter(f => f.endsWith('.html'));
+    if (spDomicileFiles.length === 0) {
+        errors.push('No generated HTML files in service-providers/');
+    }
+    for (const f of spDomicileFiles) {
+        const fp = path.join(spDir, f);
+        const html = fs.readFileSync(fp, 'utf8');
+        if (!html.includes('rel="canonical"')) errors.push(`Missing canonical in service-providers/${f}`);
+        if (!html.includes('property="og:title"') || !html.includes('name="twitter:card"')) {
+            errors.push(`Missing OG/X in service-providers/${f}`);
+        }
+        if (!html.includes('application/ld+json')) errors.push(`Missing JSON-LD in service-providers/${f}`);
+        checkHtmlLinks(fp);
+    }
+}
+
 // 6. Verify sitemap.xml
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 if (!sitemap.includes(`https://canadiancaptive.com/${auditFile}`)) {
@@ -271,8 +293,13 @@ for (const f of compareFiles) {
         errors.push(`sitemap.xml missing compare/${f}`);
     }
 }
+for (const f of spDomicileFiles) {
+    if (!sitemap.includes(`https://canadiancaptive.com/service-providers/${f}`)) {
+        errors.push(`sitemap.xml missing service-providers/${f}`);
+    }
+}
 
-console.log(`Checked ${domiciles.length} domicile pages, ${compareFiles.length} comparison pages, 1 audit report, domiciles.html (${rowMatches.length} static screener rows), and sitemap.xml.`);
+console.log(`Checked ${domiciles.length} domicile pages, ${compareFiles.length} comparison pages, ${spDomicileFiles.length} domicile provider pages, 1 audit report, domiciles.html (${rowMatches.length} static screener rows), service-providers.html, and sitemap.xml.`);
 console.log(`Verification errors: ${errors.length}`);
 if (errors.length > 0) {
     console.error(errors.join('\n'));
