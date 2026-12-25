@@ -4369,6 +4369,62 @@
     }
   },
   {
+    "slug": "south-africa",
+    "name": "South Africa",
+    "summary": "South Africa licenses captive insurers and cell captive insurers under the Insurance Act, 2017 (Act No. 18 of 2017), in force from 1 July 2018, supervised by the Prudential Authority within the South African Reserve Bank. The Act defines a captive insurer as an insurer that only insures first party risks, meaning the operational risks of the group of companies of which it is part, associates, or joint arrangements, and section 25(5) prohibits a captive insurer from insuring third party risks. A cell captive insurer is an insurer that only conducts insurance business through cell structures, and only a cell captive insurer may do so; a cell may not combine first party and third party risks. Financial soundness is governed by the Financial Soundness Standards for Insurers: under Prudential Standard FSI 3 the minimum capital requirement is subject to an absolute floor equal to the higher of R15 million and 25 percent of annualised operating expenses, and insurers must hold eligible own funds at least equal to the greater of the MCR and the solvency capital requirement. The Prudential Authority Fees Determination, 2026 (effective 1 April 2026) sets a fee of R208,279 for an application for licensing as an insurer. Annual levies under the Financial Sector and Deposit Insurance Levies Act, 2022, as amended in February 2026, are a base amount of R13,833 plus a premium-based variable amount for a non-life insurer and R55,332 plus a variable amount for a life insurer. Companies are taxed at 27 percent for years of assessment ending from 1 April 2023 to 31 March 2027, and short-term insurance premiums are generally subject to VAT at the standard rate of 15 percent. The Prudential Authority's insurers list, checked on 2026-12-25, classifies 6 insurers as Captive, 10 as Cell Captive and 1 as Cell Captive Microinsurer.",
+    "jurisdiction": "Onshore",
+    "legislation": "Insurance Act, 2017 (Act No. 18 of 2017), with the Financial Soundness Standards for Insurers (Prudential Standards FSI 1 to FSI 6)",
+    "legislation_year": 2017,
+    "min_capital": {
+      "Captive insurer / cell captive insurer (Minimum Capital Requirement absolute floor)": "Absolute floor (AMCR) equal to the higher of R15 million and 25% of the insurer's annualised operating expenses in the preceding 12 months; the MCR is also subject to a corridor of 25%-45% of the SCR (Prudential Standard FSI 3, paragraph 5.1)",
+      "Eligible own funds": "Eligible own funds at least equal to the minimum capital requirement or the solvency capital requirement, whichever is the greater (Insurance Act, section 36)"
+    },
+    "tax_notes": "SARS lists the company tax rate as 27% for years of assessment ending on any date from 31 March 2023 to 31 March 2027. SARS VAT 421 Guide for Short-Term Insurance states that VAT is generally payable at the standard rate on short-term insurance cover and that premiums paid to a captive insurance company set up by a company to cover its losses are an enterprise activity; SARS states the standard VAT rate is 15%. Long-term insurance premiums are generally exempt from VAT. No separate captive tax regime was identified.",
+    "contact_name": null,
+    "contact_email": "PA-Licence@resbank.co.za",
+    "last_verified": "2026-12-25",
+    "source_urls": [
+      "https://www.parliament.gov.za/storage/app/media/Acts/2017/Act_18_of_2017_Insurance_Act.pdf",
+      "https://www.gov.za/sites/default/files/gcis_document/201806/41735gon639.pdf",
+      "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-department-documents/Prudential%20Standards%20Financial%20Soundness%20Standards%20for%20Insurers.zip",
+      "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/covid-19-response/2026/prudential-communication-3-of-2026/Prudential%20Authority%20Fees%20Determination%202026%20-1%20April%202026.pdf",
+      "https://www.gov.za/sites/default/files/gcis_document/202602/54124gen3771.pdf",
+      "https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/insurers-list",
+      "https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/functions-of-the-prudential-authority",
+      "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-insurers/pa-post-insurance/act-guidance-notes/2021/Joint%20Guidance%20Notice%201%20of%202021%20-%20Foreign%20Captive.pdf",
+      "https://www.sars.gov.za/tax-rates/income-tax/companies-trusts-and-small-business-corporations-sbc/",
+      "https://www.sars.gov.za/types-of-tax/value-added-tax/",
+      "https://www.sars.gov.za/wp-content/uploads/Ops/Guides/LAPD-VAT-G10-VAT-421-Guide-for-Short-Term-Insurance.pdf"
+    ],
+    "stats": {
+      "reporting_year": 2026,
+      "total_captives": 17,
+      "pure_captives": 6,
+      "sponsored_cell_captives": 11
+    },
+    "types_allowed": [
+      "Captive insurer (first party risks only)",
+      "Cell captive insurer (first-party cells)",
+      "Cell captive insurer (third-party cells)",
+      "Cell captive microinsurer"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "R208,279 application fee for licensing as an insurer (Prudential Authority Fees Determination, 2026, effective 1 April 2026, inclusive of VAT)",
+      "annual_fees": "Annual levy under the Financial Sector and Deposit Insurance Levies Act, 2022 (Schedule 1 Table A as substituted by Notice 3771 of 2026): non-life insurer base amount R13,833 plus 0.1715% of gross written premiums below R60 million and 0.0520% above R60 million (maximum R16,599,600); life insurer base amount R55,332 plus 0.00277% of gross best estimate liabilities (maximum R33,199,200)",
+      "premium_tax_rate": "No insurance premium tax identified; short-term insurance premiums generally subject to VAT at the standard rate of 15%"
+    },
+    "annual_filing_requirements": null,
+    "applicable_legislation": "Insurance Act, 2017 (Act No. 18 of 2017), assented to 17 January 2018 and in force from 1 July 2018, including section 1 (definitions of captive insurer, cell captive insurer, cell structure, first party risks), section 5, section 23 (licensing) and section 25(5)-(6); Financial Sector Regulation Act, 2017; Financial Soundness Standards for Insurers (FSI 1, FSI 2-2.3, FSI 3, FSI 4-4.4, FSI 5, FSI 6); Governance and Operational Standards for Insurers; Prudential Authority Fees Determination, 2026; Financial Sector and Deposit Insurance Levies Act, 2022; Joint Guidance Notice 1 of 2021 on foreign entities insuring first party risks.",
+    "captive_administrator": null,
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Prudential Authority (South African Reserve Bank)",
+      "address": "370 Helen Joseph Street, Pretoria, 0002; P O Box 427, Pretoria, 0001, South Africa",
+      "website": "https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation/functions-of-the-prudential-authority"
+    }
+  },
+  {
     "name": "South Carolina",
     "summary": "South Carolina has licensed captive insurers since the enabling law of 2000, now Title 38, Chapter 90 of the Code of Laws, and supervises them through the Department of Insurance Captive Insurance Division. The South Carolina Department of Insurance confirmed 245 active captive insurance companies as of November 2026 (regulator correspondence), and the Division reported 15 new licenses in 2025. A pure captive must hold at least $250,000. An industrial insured captive or a risk retention group must hold at least $500,000, and an association captive at least $750,000. A special purpose financial captive's minimum initial capital is $250,000 in cash. Sponsored captives, and special purpose captives that are not risk retention groups, have capital set by the director. Direct premium tax is 0.4% on the first $20 million and 0.3% after that. Assumed-reinsurance tax steps from 0.225% down to 0.025%. The combined tax has a $5,000 minimum, prorated in the year a captive is first licensed, and a $100,000 maximum. After a completed application, the Division expects licensing to take 30 to 45 days, with additional time possible for a special purpose financial captive.",
     "jurisdiction": "Onshore (USA)",
@@ -4571,6 +4627,59 @@
       "name": "Financial Services Regulatory Authority of Saint Lucia",
       "address": "6th Floor, Francis Compton Building, Waterfront, Castries, Saint Lucia",
       "website": "https://fsrastlucia.org/index.php/international-sector/international-insurance/overview"
+    }
+  },
+  {
+    "slug": "sweden",
+    "name": "Sweden",
+    "summary": "Sweden has no separate captive insurance statute. Captive insurers and captive reinsurers are authorised and supervised by Finansinspektionen (FI) as insurance undertakings under the Försäkringsrörelselag (2010:2043) (Insurance Business Act) and the Solvency II framework. Chapter 8, sections 17-20 of the Act set the guarantee amount (garantibelopp), which is the absolute floor of the minimum capital requirement: at least EUR 2,700,000 for non-life insurance undertakings (EUR 4,000,000 where classes 10-15 are covered), EUR 4,000,000 for life insurance undertakings, EUR 3,900,000 for reinsurers that are not captives, and EUR 1,300,000 for a captive reinsurance undertaking as referred to in Article 13.5 of the Solvency II Directive. Small undertakings may be granted an exemption from Solvency II provisions under Chapter 1, sections 19-19c, subject to specially adapted capital and guarantee amounts. FI charges an application fee of SEK 1,500,000 for authorisation to carry on insurance business and states a target processing time of 180 days if the application is complete and the fee is paid. Insurance undertakings pay an annual supervisory fee allocated in proportion to balance-sheet size, with a minimum of SEK 150,000 unless the ordinance provides otherwise (Förordning 2007:1135). The corporate income tax rate is 20.6 percent, and a non-life insurer holding a säkerhetsreserv must recognise an annual standard income on it. FI's company register lists 34 undertakings in the category \"Riksbolag, skadecaptive\" (national non-life captive) as of 2026-12-25.",
+    "jurisdiction": "Onshore (EU)",
+    "legislation": "Försäkringsrörelselag (2010:2043) (Insurance Business Act); no separate captive statute",
+    "legislation_year": 2010,
+    "min_capital": {
+      "Non-life captive insurer": "Guarantee amount of at least EUR 2,700,000 (EUR 4,000,000 if business includes classes 10-15) (FRL Chapter 8, §17)",
+      "Life insurer": "Guarantee amount of at least EUR 4,000,000 (FRL Chapter 8, §18)",
+      "Captive reinsurance undertaking": "Guarantee amount of at least EUR 1,300,000 for a captive reinsurance undertaking as referred to in Article 13.5 of the Solvency II Directive (FRL Chapter 8, §20)",
+      "Reinsurer (non-captive)": "Guarantee amount of at least EUR 3,900,000 (FRL Chapter 8, §19)",
+      "Small undertakings exempted under Chapter 1 §§19-19c": "Specially adapted guarantee amounts and a specially adapted risk-based capital requirement (FRL Chapter 1, §19c)"
+    },
+    "tax_notes": "Skatteverket states that the corporate income tax (bolagsskatt) is 20.6 percent. A non-life insurance undertaking that holds a säkerhetsreserv (safety reserve) must recognise an annual standard income (schablonintäkt) on that reserve, calculated using the government borrowing rate, subject to a minimum of 0.5 percent. No general insurance premium tax was identified; Skatteverket levies a specific tax of 32 percent on motor third-party liability (trafikförsäkring) premiums.",
+    "contact_name": null,
+    "contact_email": "finansinspektionen@fi.se",
+    "last_verified": "2026-12-25",
+    "source_urls": [
+      "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forsakringsrorelselag-20102043_sfs-2010-2043/",
+      "https://www.fi.se/sv/sok-tillstand/hitta-tillstand/forsakring/forsakringsforetag/forsakringsrorelse/",
+      "https://www.fi.se/sv/vara-register/foretagsregistret/",
+      "https://www.fi.se/sv/vara-register/foretagsregistret/index?cat=RIKSCA",
+      "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20071135-om-arliga-avgifter-for_sfs-2007-1135/",
+      "https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/aktiebolag.4.5c13cb6b1198121ee8580002546.html",
+      "https://www.skatteverket.se/foretag/drivaforetag/foretagsformer/aktiebolag/sakerhetsreserv.4.4f45da1418092e4b19212f2.html",
+      "https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/trafikforsakringspremie.4.5910f54e1130bf014dc8000337.html",
+      "https://www.fi.se/sv/om-fi/kontakta-oss/"
+    ],
+    "stats": {
+      "reporting_year": 2026,
+      "total_captives": 34
+    },
+    "types_allowed": [
+      "Non-life captive insurance undertaking (FI register category: Riksbolag, skadecaptive)",
+      "Captive reinsurance undertaking (captivebolag för återförsäkring)"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "SEK 1,500,000 application fee for authorisation to carry on insurance business (Finansinspektionen)",
+      "annual_fees": "Annual supervisory fee under Förordning (2007:1135), allocated among insurance and occupational pension undertakings in proportion to balance-sheet total; minimum fee SEK 150,000 unless otherwise provided (lower minimums apply only to certain small local insurers and friendly societies)",
+      "premium_tax_rate": "No general insurance premium tax identified; 32% tax applies to motor third-party liability (trafikförsäkring) premiums"
+    },
+    "annual_filing_requirements": null,
+    "applicable_legislation": "Försäkringsrörelselag (2010:2043), issued 22 December 2010, including Chapter 1 §§19-19c (exemptions for small undertakings), Chapter 8 §§17-21 (guarantee amounts) and Chapter 17 §29 (fees to Finansinspektionen); Försäkringsrörelseförordning (2011:257); Förordning (2007:1135) om årliga avgifter för finansiering av Finansinspektionens verksamhet; Förordning (2001:911) om avgifter för prövning av ärenden hos Finansinspektionen; Solvency II Directive.",
+    "captive_administrator": null,
+    "licensing_speed": "FI states a target processing time (rikttid) of 180 days for an application for authorisation to carry on insurance business, provided the application is complete and the fee is paid; the time is extended if the application must be supplemented.",
+    "regulator": {
+      "name": "Finansinspektionen (Swedish Financial Supervisory Authority)",
+      "address": "Sveavägen 44, Stockholm; postal address: Finansinspektionen, Box 7821, 103 97 Stockholm, Sweden",
+      "website": "https://www.fi.se/"
     }
   },
   {
@@ -5224,6 +5333,63 @@
       "name": "Virginia State Corporation Commission, Bureau of Insurance",
       "address": "1300 East Main Street, 3rd floor, Richmond, Virginia 23219. Mailing address: P.O. Box 1157, Richmond, Virginia 23218",
       "website": "https://www.scc.virginia.gov/regulated-industries/companies/for-insurance-companies/company-licensing-and-amendments/"
+    }
+  },
+  {
+    "slug": "west-virginia",
+    "name": "West Virginia",
+    "summary": "West Virginia licenses domestic captive insurance companies under W. Va. Code Chapter 33, Article 31 (Captive Insurance), first enacted in 1987 (HB 2970) and supplemented by Article 31A (Sponsored Captive Insurance Company Formation, added in 2004). Captives are licensed by the Insurance Commissioner of West Virginia and supervised by the Financial Conditions Division of the Offices of the Insurance Commissioner. Article 31 defines pure, association, industrial insured and sponsored captive insurance companies and risk retention groups, and sections 33-31-20 to 33-31-25 provide for branch captive insurance companies of alien captives writing ERISA employee-benefit business. Under 33-31-4, minimum unimpaired paid-in capital and surplus are $100,000 and $150,000 for a pure captive, $350,000 and $350,000 for an association captive, $250,000 and $250,000 for an industrial insured captive, $500,000 and $500,000 for a risk retention group, and $250,000 and $250,000 for a sponsored captive, and may be held as cash or an approved irrevocable letter of credit; the Commissioner may prescribe additional capital and surplus. Applicants pay a $200 nonrefundable application fee plus a $300 license fee for the year of registration, and a $300 renewal fee each year thereafter (33-31-2(d)). Under 33-31-14, a pure captive that maintains its principal office and principal place of business in the state pays premium tax of 0.5 percent, while other captives pay 2 percent plus the additional premium taxes and surcharge under 33-3-14a, 33-3-14d and 33-3-33; that premium tax is in lieu of other state and local taxes except ad valorem taxes. Each captive must file a verified report of financial condition by March 1 and hold at least one board meeting a year in the state, and at least one director must be a West Virginia resident. The regulator's own website (wvinsurance.gov) could not be loaded from the research environment on 2026-12-25, and no current official captive count was found.",
+    "jurisdiction": "Onshore (USA)",
+    "legislation": "W. Va. Code Chapter 33, Article 31 (Captive Insurance) and Article 31A (Sponsored Captive Insurance Company Formation)",
+    "legislation_year": 1987,
+    "min_capital": {
+      "Pure Captive Insurance Company": "$100,000 unimpaired paid-in capital and $150,000 unimpaired paid-in surplus (W. Va. Code §33-31-4)",
+      "Association Captive Insurance Company": "$350,000 unimpaired paid-in capital and $350,000 unimpaired paid-in surplus (W. Va. Code §33-31-4)",
+      "Industrial Insured Captive Insurance Company": "$250,000 unimpaired paid-in capital and $250,000 unimpaired paid-in surplus (W. Va. Code §33-31-4)",
+      "Risk Retention Group": "$500,000 unimpaired paid-in capital and $500,000 unimpaired paid-in surplus (W. Va. Code §33-31-4)",
+      "Sponsored Captive Insurance Company": "$250,000 unimpaired paid-in capital and $250,000 unimpaired paid-in surplus (W. Va. Code §33-31-4)",
+      "Branch Captive Insurance Company": "Trust fund security of no less than the pure captive minimum capital plus branch reserves (W. Va. Code §33-31-21)"
+    },
+    "tax_notes": "Under W. Va. Code §33-31-14, each pure captive insurance company that maintains its principal office and principal place of business in West Virginia pays premium tax of five-tenths of one percent (0.5%) on gross premiums collected or contracted for, paid in February each year. Every other captive insurance company pays 2% and is also subject to the additional premium taxes levied by §33-3-14a and §33-3-14d and the surcharge levied by §33-3-33. The premium tax constitutes all taxes collectible from a captive insurance company by the state or any county, city or municipality, except ad valorem taxes. For a branch captive, the tax applies only to branch business (§33-31-25).",
+    "contact_name": null,
+    "contact_email": "OICFinancialConditions@wv.gov",
+    "last_verified": "2026-12-25",
+    "source_urls": [
+      "https://code.wvlegislature.gov/33-31/",
+      "https://code.wvlegislature.gov/pdf/33-31/",
+      "https://code.wvlegislature.gov/33-31-4/",
+      "https://code.wvlegislature.gov/33-31-14/",
+      "https://code.wvlegislature.gov/33-31A/",
+      "https://www.wvlegislature.gov/legisdocs/reports/agency/I02_CY_2024_26730.pdf"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Pure Captive Insurance Company",
+      "Association Captive Insurance Company",
+      "Industrial Insured Captive Insurance Company",
+      "Sponsored Captive Insurance Company (Protected Cells)",
+      "Risk Retention Group",
+      "Branch Captive Insurance Company"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "$200 nonrefundable fee for examining, investigating and processing the license application, plus a $300 license fee for the year of registration (W. Va. Code §33-31-2(d)); outside review costs may be charged to the applicant",
+      "annual_fees": "$300 renewal fee for each year thereafter (W. Va. Code §33-31-2(d))",
+      "premium_tax_rate": "0.5% for a pure captive maintaining its principal office and principal place of business in West Virginia; 2% for other captives, plus additional premium taxes (§33-3-14a, §33-3-14d) and surcharge (§33-3-33) (W. Va. Code §33-31-14)"
+    },
+    "annual_filing_requirements": "On or before March 1 of each year, each captive insurance company must submit a report of its financial condition, verified by oath of two executive officers, using GAAP unless the Commissioner approves SAP (§33-31-7). Association captives and risk retention groups file in the form required by §33-4-14. A pure or industrial insured captive granted fiscal year-end reporting files its annual report 60 days after fiscal year-end and files specified captive annual statement pages by March 1. Premium tax is paid in February (§33-31-14). Sponsored captives must file financial reports detailing each protected cell (§33-31A-5). Examination at least once every five years (§33-31-8).",
+    "applicable_legislation": "W. Va. Code Chapter 33, Article 31 (Captive Insurance), including §33-31-2 (licensing; $200 application fee and $300 annual license fee), §33-31-4 (minimum capital and surplus), §33-31-6 (formation), §33-31-7 (reports), §33-31-14 (premium tax) and §33-31-20 to §33-31-25 (branch captives); Article 31A (Sponsored Captive Insurance Company Formation). Bill history on the Legislature's code site lists 1987 Regular Session HB 2970 as the earliest enactment of §33-31-1, §33-31-2, §33-31-4 and §33-31-14, and 2004 Regular Session SB 428 for §33-31A-1.",
+    "captive_administrator": {
+      "name": "Financial Conditions Division, West Virginia Offices of the Insurance Commissioner",
+      "email": "OICFinancialConditions@wv.gov",
+      "phone": "(304) 558-2100",
+      "fax": "(304) 558-1365"
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "West Virginia Offices of the Insurance Commissioner",
+      "address": "P.O. Box 50540, Charleston, WV 25305-0540",
+      "website": null
     }
   }
 ]
