@@ -1250,6 +1250,67 @@
     }
   },
   {
+    "slug": "denmark",
+    "name": "Denmark",
+    "summary": "Denmark has no separate captive insurance statute. Captive insurance undertakings and captive reinsurance undertakings are licensed and supervised by Finanstilsynet under the Insurance Business Act, lov om forsikringsvirksomhed, consolidated as LBK nr. 461 of 26 April 2026. Section 9, nr. 31, defines a captiveforsikringsselskab as an insurance undertaking owned by a mortgage-credit institution, bank, investment firm or investment management company, or by a Solvency II group, or by an undertaking that is not one of those financial undertakings, whose sole purpose is to insure the risks of the undertaking or undertakings to which it belongs or of the group of which it is part. Section 9, nr. 16, defines a captivegenforsikringsselskab in the same way for reinsurance. Section 37 requires a captive to use the words captiveforsikringsselskab or captivegenforsikringsselskab in its name. A captive reinsurance undertaking must be a public limited company. Insurance or reinsurance business may not start until Finanstilsynet has granted permission under section 14. For a group 1 undertaking, the absolute floor of the minimum capital requirement in section 155(5) is EUR 2.7 million for non-life classes 1-9 and 16-18, EUR 4 million for life business and for non-life classes 10-15, EUR 3.9 million for reinsurance, and EUR 1.3 million for a captive reinsurance undertaking. The same floors apply as the minimum capital base for a group 2 undertaking under section 156. The minimum capital requirement of a group 1 undertaking must also lie between 25 and 45 percent of the solvency capital requirement. The Insurance Business Act does not itself impose a premium tax. The Non-life Insurance Duty Act charges 1.1 percent of the premium on non-life insurance written in Denmark or covering a risk placed in Denmark, and exempts reinsurance contracts. Corporate income tax is 22 percent, and an insurance company or captive reinsurance company licensed under the Insurance Business Act is a financial company whose taxable income is multiplied by 26/22 before that 22 percent rate, which is equivalent to 26 percent. Finanstilsynet publishes a company register but does not publish a current captive census. The application page does not state an application fee or a number of days for a decision. The published contact email is finanstilsynet@ftnet.dk.",
+    "jurisdiction": "Onshore (EU)",
+    "legislation": "Lov om forsikringsvirksomhed (Insurance Business Act), LBK nr. 461 of 26 April 2026; no separate captive statute",
+    "legislation_year": 2023,
+    "min_capital": {
+      "How the minimum is set": "A group 1 insurance undertaking must hold a capital base covering the solvency capital requirement and a basic own-funds amount covering the minimum capital requirement (Insurance Business Act sections 154 and 155). The minimum capital requirement is the greater of the calculated amount and the absolute floor. The calculated amount may not be below 25 percent or above 45 percent of the solvency capital requirement, including any capital add-on. A group 2 undertaking must hold a minimum capital base under section 156 and must calculate an individual solvency need.",
+      "Non-life classes 1-9 and 16-18, including a captive insurer": "Absolute floor of EUR 2.7 million (section 155(5), nr. 2, for group 1; section 156(2), nr. 2, for group 2).",
+      "Life business, and non-life classes 10-15": "Absolute floor of EUR 4 million (section 155(5), nr. 1 and nr. 3). Section 156(2), nr. 1, states EUR 4 million for a group 2 undertaking carrying on business covered by Annex 2.",
+      "Reinsurance undertaking other than a captive reinsurance undertaking": "Absolute floor of EUR 3.9 million (section 155(5), nr. 4, and section 156(2), nr. 3).",
+      "Captive reinsurance undertaking": "Absolute floor of EUR 1.3 million (section 155(5), nr. 5, and section 156(2), nr. 4).",
+      "Group 2 mutual undertakings": "A mutual group 2 undertaking whose articles allow supplementary contributions or a reduction of benefits has a lower minimum capital base of EUR 0.225 million for classes 1-8, 16 and 18, and EUR 0.15 million for classes 9 and 17 (section 156(3)). The Act does not state that this lower floor applies to a captive."
+    },
+    "tax_notes": "The Insurance Business Act does not impose a premium tax. Skattestyrelsen states that corporate income tax is 22 percent of taxable income under selskabsskatteloven section 17(1). Section 17 A of the same Act, as consolidated in LBK nr. 984 of 15 October 2026, requires a financial company to multiply taxable income by 26/22 before the 22 percent rate is applied, for income years beginning on or after 1 January 2024. Section 17 A(3), nr. 4, includes insurance companies and captive reinsurance companies that are taxable and that have or must have permission under section 14 of the Insurance Business Act. The effect is an effective rate of 26 percent. The Non-life Insurance Duty Act, LBK nr. 1880 of 9 December 2020, which Retsinformation marks as gældende, charges 1.1 percent of the premium where the contract is concluded in Denmark, the risk is placed in Denmark, or the parties are resident in Denmark. The duty does not apply where the risk is placed in another EEA state. Reinsurance contracts are exempt. No captive exemption from the duty or from the financial-company tax was found.",
+    "contact_name": null,
+    "contact_email": "finanstilsynet@ftnet.dk",
+    "last_verified": "2026-12-28",
+    "source_urls": [
+      "https://www.retsinformation.dk/eli/lta/2026/461",
+      "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/forsikringsomraadet",
+      "https://www.retsinformation.dk/eli/lta/2024/1516",
+      "https://www.finanstilsynet.dk/ansoeg-og-indberet/ansoegningsskemaer/ansoegning-om-tilladelse-til-at-udoeve-forsikringsvirksomhed-og-genforsikringsvirksomhed",
+      "https://www.retsinformation.dk/eli/lta/2026/432",
+      "https://www.retsinformation.dk/eli/lta/2026/984",
+      "https://info.skat.dk/data.aspx?oid=2049049",
+      "https://info.skat.dk/data.aspx?oid=2366645",
+      "https://www.retsinformation.dk/eli/lta/2020/1880",
+      "https://www.dfsa.dk/contact",
+      "https://www.finanstilsynet.dk/kontakt",
+      "https://virksomhedsregister.finanstilsynet.dk/index-en.html"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive insurance undertaking (captiveforsikringsselskab), licensed as an insurance undertaking and limited to the risks of the owner or of its group",
+      "Captive reinsurance undertaking (captivegenforsikringsselskab), which must be a public limited company",
+      "Group 1 and group 2 insurance undertakings, depending on cross-border activity, classes 10-15, premium, technical provisions and reinsurance thresholds in section 9",
+      "No protected-cell or sponsored-captive regime is stated in the Insurance Business Act provisions reviewed"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "The Finanstilsynet application page for permission to carry on insurance and reinsurance business does not state an application fee. Company-formation fees at the Danish Business Authority are not set in the Insurance Business Act.",
+      "annual_fees": "Financial Business Act LBK nr. 432 of 16 April 2026, section 366: an insurance company that does not carry on life insurance pays an annual fee of 14.7 percent of the difference between Finanstilsynet's expenses and the fees paid under sections 361 and 362, allocated by the company's share of direct and indirect gross premium income plus gross claims, with a minimum fee of DKK 2,000. Section 365 sets a life-insurance fee of 18.3 percent of that difference, with a minimum of DKK 2,000. Finanstilsynet states that 2026 fees are adjusted by an index of 1.892 against the 2016 statutory amounts, and that the 2026 invoice is expected on 13 December 2026.",
+      "premium_tax_rate": "No premium tax in the Insurance Business Act. Non-life insurance duty of 1.1 percent of the premium under the Non-life Insurance Duty Act, with reinsurance contracts exempt and with an exclusion where the risk is placed in another EEA state. Corporate tax is effectively 26 percent for an insurance company or captive reinsurance company covered by selskabsskatteloven section 17 A."
+    },
+    "annual_filing_requirements": "A group 1 insurance undertaking must calculate the solvency capital requirement at least once a year and report the result to Finanstilsynet, and must recalculate and report immediately after a material change (section 154(5)). It must calculate the minimum capital requirement at least at the end of each quarter and report the result (section 155(6)). A group 2 undertaking must calculate its individual solvency need (section 156(4)). The executive order on permission for non-life insurance companies and captive reinsurance companies, BEK nr. 1516 of 5 December 2024, sets the contents of a permission application, including a scheme of operations. A standard number of weeks for the solvency and financial condition report was not extracted in this review.",
+    "applicable_legislation": "Lov om forsikringsvirksomhed, LBK nr. 461 of 26 April 2026, including section 9 definitions of captive insurance undertaking and captive reinsurance undertaking, section 14 on permission, section 37 on the captive name, section 39 on legal form, and sections 154 to 156 on capital. The current Insurance Business Act was enacted as Act no. 718 of 13 June 2023. BEK nr. 1516 of 5 December 2024 governs permission for non-life insurance companies and captive reinsurance companies. Supervisory fees are Financial Business Act LBK nr. 432 of 16 April 2026, sections 365 and 366. Corporate tax is selskabsskatteloven LBK nr. 984 of 15 October 2026, sections 17 and 17 A. Non-life insurance duty is LBK nr. 1880 of 9 December 2020.",
+    "captive_administrator": {
+      "name": "Finanstilsynet",
+      "email": "finanstilsynet@ftnet.dk",
+      "phone": "+45 33 55 82 82",
+      "fax": null
+    },
+    "licensing_speed": "No published application review time. The permission application page does not state a number of days.",
+    "regulator": {
+      "name": "Finanstilsynet (Danish Financial Supervisory Authority)",
+      "address": "Strandgade 29, 1401 København K, Denmark",
+      "website": "https://www.finanstilsynet.dk/lovgivning/dansk-lovsamling/forsikringsomraadet"
+    }
+  },
+  {
     "name": "District of Columbia",
     "summary": "The District of Columbia licenses captives under the Captive Insurance Company Act of 2004, Chapter 39A of Title 31 of the D.C. Code, administered by the Department of Insurance, Securities and Banking Risk Finance Bureau. The 2000 captive law was repealed and replaced by that Act. The first captive was licensed in 2001. A captive may be a pure, association, agency, rental, branch, or protected-cell captive, and a risk retention group may be licensed as a captive. Any type of captive may form protected cells, including incorporated cells that are separate legal entities. Special purpose financial captives are authorized in Subchapter II. A wildcard provision lets the Commissioner authorize a qualified captive to engage in any activity permitted for a captive in any other jurisdiction. On 30 October 2025 the Bureau reported 215 active risk-bearing entities: 49 pure, including 6 protected-cell-captive cores; 10 association captives that are not risk retention groups, including 3 protected-cell-captive cores; 1 agency protected-cell captive; 4 branch captives; 16 rental captives, all protected-cell captives; 29 risk retention groups; and 106 protected cells, of which 78 were unincorporated and 28 were incorporated. Through that date in 2025 the Bureau had licensed 23 entities: 1 incorporated cell, 20 unincorporated protected cells, and 2 risk retention groups. It also said 413 captives had been licensed since 2001. The same presentation reported 2024 captive assets of $11,396,881,785 and 2024 gross written premium of $2,954,868,515. DISB also posts a licensed-captives roster dated 14 July 2026. That roster does not state a total, so the 30 October 2025 census is the figure stored here. A captive other than a protected-cell captive maintains at least $100,000 of unimpaired capital. Unencumbered surplus is at least $150,000 for a pure captive, $300,000 for an agency captive, a rental captive, or a stock association captive, and $500,000 for a mutual or reciprocal association captive. The Commissioner sets cell capital and surplus, and the Bureau's 30 October 2025 presentation states that the minimum is $0 for a protected-cell captive and $0 for cells, including incorporated cells. Non-risk-retention-group direct premium tax starts at 0.25 percent on the first $25 million, with a $7,500 minimum and a $100,000 maximum. The application review fee is $500 and the certificate-of-authority fee is $300, renewed annually by 30 April. Properly documented applications are processed within 30 days. The Bureau page still displays Dana Sheppard as Associate Commissioner for Risk Finance. The 30 October 2025 presentation lists her as Deputy Commissioner for Market Operations and lists Sean O'Donnell as Associate Commissioner, and the Bureau's 7 November 2025 and 17 December 2025 notices are issued by Sean O'Donnell in that office. No dormant-captive statute is in force. The October 2025 presentation said a proposal to add one had been submitted and that no significant captive law had passed in 2025.",
     "jurisdiction": "Onshore (USA)",
@@ -3822,6 +3883,64 @@
     }
   },
   {
+    "slug": "norway",
+    "name": "Norway",
+    "summary": "Norway has no separate captive insurance statute. A captive is licensed as an insurance undertaking under the Financial Institutions Act, finansforetaksloven, LOV-2015-04-10-17, in force from 1 January 2016, and supervised by Finanstilsynet. Applications are sent to Finanstilsynet, and the licence is granted by the Ministry. Section 8-8 of the Insurance Activities Act, forsikringsvirksomhetsloven, allows the King, by regulation or individual decision, to exempt an insurance undertaking whose articles limit it to direct insurance for a specified circle of policyholders, and possibly reinsurance. The Ministry has described that exemption as applying to egenforsikringsforetak, and a 2016 delegation authorised Finanstilsynet to grant it. That 2016 delegation was later repealed; the current instrument that replaced it was not extracted. The Act's start-capital floors in section 3-4 are EUR 3.7 million for life insurance, EUR 2.5 million for other insurance, or EUR 3.7 million where motor, aircraft, ship or other liability, credit or suretyship is written, EUR 3.6 million for reinsurance, and EUR 1.2 million for a reinsurer whose articles limit it to a specified circle of policyholders. Solvency II regulation section 22a, in force from 19 October 2022, sets the minimum capital requirement floor at EUR 4 million, EUR 2.7 million or EUR 4 million, EUR 3.9 million, and EUR 1.3 million for those same categories. Finanstilsynet's non-life licensing page, published 19 January 2026, still quotes the Act figures of EUR 2.5 million and EUR 3.7 million and says the amounts are adjusted for price developments. The decision on a licence application must be communicated within six months after the application is received. Ordinary company tax is 22 percent. A financial-tax company pays 25 percent, and a financial-tax employer pays an additional 5 percent of the payroll base. Skatteetaten states that undertakings without employees are outside the financial tax. Finanstilsynet's register does not publish a separate captive category or a current captive count. The published contact email is post@finanstilsynet.no.",
+    "jurisdiction": "Onshore (EEA)",
+    "legislation": "Lov om finansforetak og finanskonsern (finansforetaksloven), LOV-2015-04-10-17, and lov om forsikringsvirksomhet (forsikringsvirksomhetsloven), LOV-2005-06-10-44, section 8-8; no separate captive statute",
+    "legislation_year": 2015,
+    "min_capital": {
+      "Start capital, life insurance undertaking": "Aggregate start capital in Norwegian kroner at least equal to EUR 3.7 million (Financial Institutions Act section 3-4(3)(a)). Finanstilsynet's life-insurance licensing page states the same figure.",
+      "Start capital, other insurance undertaking, including a non-life captive": "Aggregate start capital at least equal to EUR 2.5 million, or EUR 3.7 million if the undertaking has assumed motor, aircraft or ship liability insurance, other liability insurance, or credit or suretyship insurance (section 3-4(3)(b)). Finanstilsynet's non-life licensing page of 19 January 2026 states the same figures and says they are adjusted for price developments.",
+      "Start capital, reinsurance undertaking": "Aggregate start capital at least equal to EUR 3.6 million, or EUR 1.2 million for a reinsurance undertaking whose articles limit it to reinsurance for a specified circle of policyholders (section 3-4(3)(c)).",
+      "Minimum capital requirement floor": "Solvency II regulation section 22a, added by regulation of 17 October 2022 and in force from 19 October 2022, provides that the minimum capital requirement may not be less than start capital corresponding to EUR 4 million for life insurance, EUR 2.7 million for other insurance or EUR 4 million where the higher liability, credit or suretyship classes are written, EUR 3.9 million for reinsurance, and EUR 1.3 million for a reinsurer limited by its articles to a specified circle of policyholders. Financial Institutions Act section 14-11 requires the minimum capital requirement to be at least the start-capital amount and to lie between 25 and 45 percent of the solvency capital requirement.",
+      "Solvency capital requirement": "An insurance undertaking must hold own funds at least sufficient to cover a solvency capital requirement and a minimum capital requirement (section 14-9). The solvency capital requirement is calibrated so that the probability is 99.5 percent that total loss over 12 months does not exceed it (section 14-10)."
+    },
+    "tax_notes": "Skatteetaten states that the rate on ordinary income for companies is 22.0 percent. The financial tax applies to employers carrying on financing and insurance activity. Skatteetaten states that the income-tax rate for a financial-tax company is 25 percent, and that financial-sector employers pay an additional 5 percent of the payroll base. An undertaking without employees is outside the financial tax, both on payroll and on profit. There is an exception where wage costs of financial activity do not exceed 30 percent of total reportable wage costs, and a further exception tied to VAT-liable financial activity. Whether a particular Norwegian captive has employees, and whether it is inside the financial tax, is determined under those rules. No general insurance premium tax was identified in the official sources reviewed.",
+    "contact_name": null,
+    "contact_email": "post@finanstilsynet.no",
+    "last_verified": "2026-12-28",
+    "source_urls": [
+      "https://lovdata.no/dokument/NL/lov/2015-04-10-17/KAPITTEL_3",
+      "https://lovdata.no/dokument/NL/lov/2015-04-10-17/KAPITTEL_14-2",
+      "https://lovdata.no/dokument/SF/forskrift/2015-08-25-999",
+      "https://lovdata.no/dokument/NL/lov/2005-06-10-44",
+      "https://lovdata.no/nav/lov/2005-06-10-44/kap8",
+      "https://www.finanstilsynet.no/tillatelser/skadeforsikringsforetak/",
+      "https://www.finanstilsynet.no/en/contact/",
+      "https://www.finanstilsynet.no/virksomhetsregisteret",
+      "https://www.skatteetaten.no/satser/alminnelig-inntekt/",
+      "https://www.skatteetaten.no/bedrift-og-organisasjon/rapportering-og-bransjer/finansskatt/"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Non-life insurance undertaking, including an undertaking whose articles limit direct insurance to a specified circle of policyholders",
+      "Life insurance undertaking",
+      "Reinsurance undertaking, including a reinsurer whose articles limit it to a specified circle of policyholders",
+      "No protected-cell or sponsored-captive regime is stated in the Financial Institutions Act provisions reviewed"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "The Finanstilsynet non-life licensing page does not state an application fee. It links to a financing page for the supervisory levy. No captive-specific application fee was published on the licensing page.",
+      "annual_fees": "The non-life licensing page refers to a supervisory levy (tilsynsavgift) and does not state a flat annual amount for a captive or an insurance undertaking.",
+      "premium_tax_rate": "No general insurance premium tax identified in the official sources reviewed. Ordinary company tax is 22 percent. A company subject to financial tax pays 25 percent, and a financial-tax employer pays 5 percent of the payroll base. An undertaking without employees is outside the financial tax."
+    },
+    "annual_filing_requirements": "The Financial Institutions Act requires an insurance undertaking to hold own funds covering the solvency capital requirement and the minimum capital requirement. A standard annual-return deadline for a Norwegian captive was not extracted from the licensing page or the Act chapters reviewed.",
+    "applicable_legislation": "Financial Institutions Act, LOV-2015-04-10-17, in force 1 January 2016, including section 2-14 on a non-life insurance licence, section 3-1 on applications, section 3-4 on start capital, and sections 14-9 to 14-11 on own funds, the solvency capital requirement and the minimum capital requirement. Solvency II regulation, forskrift 25 August 2015 nr. 999, section 22a, in force 19 October 2022. Insurance Activities Act, LOV-2005-06-10-44, section 8-8, on exemption for an undertaking limited to a specified circle of policyholders. Delegation of 9 June 2016 nr. 608 authorised Finanstilsynet to decide exemptions for egenforsikringsforetak under section 8-8; Lovdata records that delegation as repealed by a decision of 29 March 2022 nr. 484. The replacement delegation was not extracted.",
+    "captive_administrator": {
+      "name": "Finanstilsynet (Financial Supervisory Authority of Norway)",
+      "email": "post@finanstilsynet.no",
+      "phone": "+47 22 93 98 00",
+      "fax": null
+    },
+    "licensing_speed": "Finanstilsynet states that the decision on an application for permission to carry on insurance business must be communicated to the applicant within six months after the application is received.",
+    "regulator": {
+      "name": "Finanstilsynet (Financial Supervisory Authority of Norway)",
+      "address": "Revierstredet 3, 0151 Oslo, Norway. Postal address: Postboks 1187 Sentrum, 0107 Oslo",
+      "website": "https://www.finanstilsynet.no/tillatelser/skadeforsikringsforetak/"
+    }
+  },
+  {
     "name": "Ohio",
     "summary": "Ohio licenses captive insurers under Ohio Revised Code Chapter 3964, enacted by House Bill 117 of the 130th General Assembly and effective 17 September 2014. The Department of Insurance Office of Captive Insurance administers the chapter. The Department's questions page says pure, protected cell, and special purpose financial captives may be formed, and that group or association captives may not domicile in Ohio. A captive maintains at least $250,000 of unimpaired paid-in total capital and surplus. A protected cell captive maintains at least $500,000. The nonrefundable application fee and the annual renewal fee are each $500. The premium-based fee is 0.35 percent of net direct premiums and 0.15 percent of assumed-reinsurance revenue, with a $7,500 minimum and a $250,000 maximum, due by 2 March. The statute leaves the extra annual protected-cell fee to the superintendent. The Department's fees page sets that fee at $50 for each additional cell. The questions page and the how-to-form page both describe licensing as about 30 days after a completed application. The Department's 2026 annual report says ten captive insurance companies are currently licensed, that two new captives were reviewed and approved, and that Ohio-licensed captives wrote $535.6 million of premium. The 2025 annual report said eight were then licensed. Its body states $384.4 million of premium, and a following heading states $484.4 million. No captive staff count was published. Tracy Snow is named Chief of Captive Insurance. Applications go to the Office inbox. The how-to-form page also lists a named email for her, which is not repeated here. No current Ohio captive association site was found on the Department's captive pages.",
     "jurisdiction": "Onshore (USA)",
@@ -4629,6 +4748,64 @@
       "name": "Financial Services Regulatory Authority of Saint Lucia",
       "address": "6th Floor, Francis Compton Building, Waterfront, Castries, Saint Lucia",
       "website": "https://fsrastlucia.org/index.php/international-sector/international-insurance/overview"
+    }
+  },
+  {
+    "slug": "st-vincent-and-the-grenadines",
+    "name": "St. Vincent and the Grenadines",
+    "summary": "St. Vincent and the Grenadines licenses international insurers under the International Insurance (Amendment and Consolidation) Act, Chapter 307, which is Act No. 13 of 1998, in force from 29 January 1999 and amended by SRO 11 of 2003 and SRO 37 of 2004. The Financial Services Authority publishes the Act and supervises international insurance. The Authority's international-insurance page describes five classes. Class IV, Group, may carry on general or long-term international insurance with one owner, its affiliates and employees. Class V, Single, may carry on international insurance with the sole owner of a company, or with the beneficial owners of a trust. Class III, Association, requires at least 70 percent of net premiums to be written for the owners or their affiliates and allows no more than 30 percent with other persons. Dollars in the Act are United States dollars. Section 13 requires net worth of at least US$25,000 for Class IV and at least US$10,000 for Class V, and at least US$200,000, US$100,000 and US$50,000 for Classes I, II and III. Classes I to III must also meet the minimum margin of solvency in the regulations. The regulations' section 7 states solvency margins for Classes I, II and III and does not state a separate margin for Class IV or Class V. The current fee schedule, both on the Authority's fees page and in the Scale of Fees replaced by SRO 37 of 2004, is an application fee of US$500 and an annual fee of US$2,000 for Class IV or Class V, and US$3,000 for Classes I, II and III. Application forms printed inside the same PDF still show older application and annual amounts; the Scale of Fees and the Authority's current fee page are the figures used here. Section 48 exempts a licensed international insurer from corporate tax, income tax, withholding tax, capital gains tax and similar taxes on assets or income originating outside the State, and the Commissioner may issue a certificate guaranteeing that exemption for at least 25 years. The Authority states that a complete application takes 4 to 6 weeks and that applications must be made through a licensed registered agent. The Authority's 2026 list of international insurance companies names two companies, Pavilion Life Insurance Company and Rochester Indemnity Insurance Company Ltd, both Class II. The list does not name a Class IV or Class V company. Class IV and Class V licensees are not required by section 24(4) to prepare audited financial statements or to deliver annual information except as the Act or regulations otherwise require. The published contact email is info@svgfsa.com.",
+    "jurisdiction": "Offshore",
+    "legislation": "International Insurance (Amendment and Consolidation) Act, Chapter 307 (Act No. 13 of 1998), and the International Insurance Regulations",
+    "legislation_year": 1998,
+    "min_capital": {
+      "Class IV Group": "Net worth of at least US$25,000 before international insurance business begins (International Insurance Act, section 13(4)). The company must be constituted under the International Business Companies Act, 1996, and owned by a single company, trust or partnership, or directly by fifteen or fewer natural persons associated in a common business. Business is limited to insuring the risks of the owners or writing annuities for the owners. The Act's definition section provides that dollars means United States dollars.",
+      "Class V Single": "Net worth of at least US$10,000 (section 13(5)). The insurer is a company registered under the International Business Companies Act, 1996, or a trust registered under the International Trusts Act, 1996, with a single owner or no more than five beneficiaries, and business is limited to the risks of that owner or those beneficiaries, or annuities for them.",
+      "Class III Association": "Net worth of at least US$50,000 and the minimum margin of solvency prescribed in the regulations (section 13(3)). At least 70 percent of net premiums must be written for the owners or their affiliates, or for risks arising out of their business.",
+      "Class I Unrestricted and Class II General": "Net worth of at least US$200,000 for Class I and US$100,000 for Class II, and the minimum margin of solvency prescribed in the regulations (section 13(1) and (2)).",
+      "Minimum margin of solvency": "Regulation 7 requires allowable assets to exceed liabilities by a prescribed amount. For Class I or Class II general business the amount is US$150,000 where net retained annual premiums do not exceed US$1 million, 20 percent of those premiums between US$1 million and US$5 million, and US$1 million plus 10 percent of the excess over US$5 million. For long-term business only, the amount is US$250,000 for Class I and US$150,000 for Class III. Regulation 7 does not state a separate margin for Class IV or Class V. Section 17 of the Act requires the applicable margin to be maintained for renewal."
+    },
+    "tax_notes": "Section 48 of the International Insurance Act provides that an insurer holding a valid licence in any class is not subject, while the licence is in effect, to corporate tax, income tax, withholding tax, capital gains tax or other like taxes based on assets or income originating outside the State, or in connection with administration or management performed in or from the State. Instruments relating to a licensed insurer are exempt from stamp duty. Premiums, policy benefits, dividends or distributions to persons not ordinarily resident in the State are exempt from tax or withholding that would otherwise apply. The insurer is not subject to the Exchange Control Act. The Commissioner may issue a certificate of tax exemption guaranteeing that section 48 applies for a minimum of 25 years. The Act does not impose a premium tax. The Financial Services Authority legislation list includes the International Tax Co-operation (Economic Substance) Act 2020. The text of that Act was not extracted in this review, so no economic-substance filing rule is stated here.",
+    "contact_name": null,
+    "contact_email": "info@svgfsa.com",
+    "last_verified": "2026-12-28",
+    "source_urls": [
+      "https://fsasvg.com/international-insurance-act-cap-307-2/",
+      "https://fsasvg.com/wp-content/uploads/2024/11/International-Insurance-Act-Cap-307-1.pdf",
+      "https://fsasvg.com/international-insurance/",
+      "https://fsasvg.com/fees/",
+      "https://fsasvg.com/international-financial-services/",
+      "https://fsasvg.com/licensed-insurance-and-pension-plans-2/",
+      "https://fsasvg.com/docs/legislation/",
+      "https://fsasvg.com/contact-us/"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Class I Unrestricted international insurance licence, including long-term business",
+      "Class II General international insurance licence, general business only",
+      "Class III Association international insurance licence, with at least 70 percent of net premiums written for the owners or their affiliates",
+      "Class IV Group international insurance licence, limited to one owner, its affiliates and employees",
+      "Class V Single international insurance licence, limited to the sole owner or the beneficial owners of a trust",
+      "International insurance managers, agents and brokers, licensed separately"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Application fee of US$500 for an international insurance company, including Class IV and Class V (Financial Services Authority fees page, and the Scale of Fees in the International Insurance Regulations as replaced by SRO 37 of 2004). Due diligence is charged at cost plus US$50. Any other application is US$50. Business-company registration is listed separately at US$125. Application forms printed in the same Act PDF still show older amounts, including US$250 for a Class V application; those form amounts are not the current Scale of Fees.",
+      "annual_fees": "Annual fee of US$2,000 for a Class IV or Class V licence, and US$3,000 for Classes I, II and III (Authority fees page and the Scale of Fees replaced by SRO 37 of 2004). A licence expires on 31 December and is renewable. The Act provides that failure to pay the prescribed annual fee makes the licence subject to revocation. The older renewal form in the PDF states Class IV US$1,500 and Class V US$1,000; those form amounts are not the current Scale of Fees.",
+      "premium_tax_rate": "No premium tax is imposed by the International Insurance Act. Section 48 exempts a licensed international insurer from corporate and income tax on assets or income originating outside the State, subject to the conditions in that section."
+    },
+    "annual_filing_requirements": "A Class I or Class II licensee files an annual return within six months of the end of its financial year, including an independent auditor's report and, for Class I long-term business, an actuarial valuation (section 24). A Class III licensee files an annual return within six months with written confirmation from an independent auditor. Section 24(4) provides that a Class IV or Class V licensee is not obligated to prepare audited financial statements or to deliver financial statements or other information to the Commissioner annually, except as the Act or regulations otherwise require. Every licensee must pay the prescribed annual fees. Applications must be made through a licensed registered agent. A Class IV or Class V applicant must appoint and maintain a registered agent.",
+    "applicable_legislation": "International Insurance (Amendment and Consolidation) Act, Chapter 307, Act No. 13 of 1998, commencing 29 January 1999, amended by SRO 11 of 2003 and SRO 37 of 2004. Classes are section 12. Eligibility and net worth are section 13. Annual returns are section 24. Tax exemption is section 48. The International Insurance Regulations, including regulation 7 on the minimum margin of solvency and the Scale of Fees replaced by SRO 37 of 2004, are published with the Act by the Financial Services Authority. The domestic Insurance Act, Chapter 306, does not regulate exclusively international insurance business (section 3 of Chapter 307). International Business Companies Act, Chapter 149, is the formation statute for a Class IV company. The Authority's legislation list also includes the International Tax Co-operation (Economic Substance) Act 2020; that Act was not extracted in this review.",
+    "captive_administrator": {
+      "name": "Financial Services Authority of St. Vincent and the Grenadines",
+      "email": "info@svgfsa.com",
+      "phone": "+1 (784) 456-2577",
+      "fax": null
+    },
+    "licensing_speed": "The Financial Services Authority states that the application process takes 4 to 6 weeks, provided all relevant documents are submitted at the time of application. Section 18 of the Act provides that the Commissioner may grant a complete Class IV or Class V application; it does not state a number of weeks.",
+    "regulator": {
+      "name": "Financial Services Authority of St. Vincent and the Grenadines",
+      "address": "2nd Floor, Inland Revenue Building, Grenville Street, P.O. Box 356, Kingstown, St. Vincent and the Grenadines",
+      "website": "https://fsasvg.com/international-insurance/"
     }
   },
   {
