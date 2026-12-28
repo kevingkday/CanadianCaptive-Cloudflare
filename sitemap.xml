@@ -49,8 +49,26 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://canadiancaptive.com/compare/bermuda-vs-cayman.html</loc>
+    <loc>https://canadiancaptive.com/compare/alberta-vs-vermont.html</loc>
+    <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/bc-vs-cayman.html</loc>
+    <lastmod>2026-11-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/alberta-vs-bermuda.html</loc>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/bc-vs-vermont.html</loc>
+    <lastmod>2026-11-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -61,8 +79,98 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://canadiancaptive.com/compare/vermont-vs-delaware.html</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/vermont-vs-south-carolina.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/utah-vs-montana.html</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/hawaii-vs-vermont.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/delaware-vs-south-carolina.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/arizona-vs-utah.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/tennessee-vs-north-carolina.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/texas-vs-delaware.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/bermuda-vs-cayman.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://canadiancaptive.com/compare/guernsey-vs-cayman.html</loc>
     <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/barbados-vs-cayman.html</loc>
+    <lastmod>2026-11-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/bermuda-vs-barbados.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/cayman-vs-bahamas.html</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/guernsey-vs-isle-of-man.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/guernsey-vs-luxembourg.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://canadiancaptive.com/compare/bermuda-vs-guernsey.html</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>

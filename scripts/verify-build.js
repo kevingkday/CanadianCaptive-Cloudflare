@@ -10,14 +10,8 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const domiciles = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'domiciles.json'), 'utf8'));
-const compareFiles = [
-    'bc-vs-alberta.html',
-    'alberta-vs-barbados.html',
-    'bc-vs-barbados.html',
-    'bermuda-vs-cayman.html',
-    'vermont-vs-utah.html',
-    'guernsey-vs-cayman.html'
-];
+const { COMPARISONS } = require('./generate-comparisons');
+const compareFiles = COMPARISONS.map(c => `${c.slug}.html`);
 
 const errors = [];
 
@@ -93,17 +87,25 @@ for (const d of domiciles) {
     checkHtmlLinks(fp);
 }
 
-// 2. Verify all 6 comparison pages
-for (const f of compareFiles) {
+// 2. Verify all 24 comparison pages
+for (const pair of COMPARISONS) {
+    const f = `${pair.slug}.html`;
     const fp = path.join(ROOT, 'compare', f);
     if (!fs.existsSync(fp)) {
         errors.push(`Missing compare page: ${f}`);
         continue;
     }
     const html = fs.readFileSync(fp, 'utf8');
-    if (!html.includes('rel="canonical"')) errors.push(`Missing canonical: ${f}`);
+    if (!html.includes(`rel="canonical" href="https://canadiancaptive.com/compare/${f}"`)) {
+        errors.push(`Missing apex canonical URL: ${f}`);
+    }
     if (!html.includes('property="og:title"') || !html.includes('name="twitter:card"')) errors.push(`Missing OG/X: ${f}`);
-    if (!html.includes('Key Takeaways for Canadian Parents')) errors.push(`Missing Takeaways: ${f}`);
+    if (pair.group === 'canada-cross-border') {
+        if (!html.includes('Key Takeaways for Canadian Parents')) errors.push(`Missing Canadian Takeaways heading: ${f}`);
+    } else {
+        if (!html.includes('>Key Takeaways<')) errors.push(`Missing global Key Takeaways heading: ${f}`);
+        if (!html.includes('Notes for Canadian Parents')) errors.push(`Missing secondary Notes for Canadian Parents callout: ${f}`);
+    }
     if (!html.includes('../index.html#project-brief')) errors.push(`Missing Project Brief CTA: ${f}`);
     const m = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
     if (!m) {
@@ -113,6 +115,9 @@ for (const f of compareFiles) {
             const parsed = JSON.parse(m[1]);
             const wp = (parsed['@graph'] || [parsed]).find(n => n['@type'] === 'WebPage');
             if (!wp || !wp.dateModified) errors.push(`Missing WebPage dateModified: ${f}`);
+            if (wp && !String(wp.url).startsWith('https://canadiancaptive.com/')) {
+                errors.push(`Non-apex JSON-LD URL in ${f}: ${wp.url}`);
+            }
         } catch (e) {
             errors.push(`Invalid JSON-LD in ${f}: ${e.message}`);
         }

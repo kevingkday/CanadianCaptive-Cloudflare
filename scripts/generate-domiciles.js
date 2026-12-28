@@ -19,6 +19,7 @@ const fs = require('fs');
 const path = require('path');
 const {
     COMPARISONS,
+    COMPARISON_GROUPS,
     generateComparisons,
     getComparisonsForDomicile,
     getLatestVerifiedDate
@@ -1452,15 +1453,25 @@ function generateDirectoryPage(domiciles) {
     const pageDescription = `Filter and compare ${totalCount} global captive insurance domiciles (${verifiedCount} regulator-verified) by region, active captives, minimum pure capital, and licensing timeline.`;
     const pageUrl = `${DOMAIN}/domiciles.html`;
 
-    const comparisonCardsHTML = COMPARISONS.map(c => `
-                    <a href="compare/${c.slug}.html"
-                        class="bg-surface-container-lowest px-5 py-4 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-center justify-between gap-3 group">
-                        <div class="min-w-0">
-                            <div class="text-[0.65rem] font-label uppercase tracking-widest text-primary font-semibold mb-0.5">Head-to-Head</div>
-                            <div class="font-bold text-sm text-on-surface group-hover:text-primary transition-colors truncate">${escapeTemplateValue(c.shortTitle)}</div>
+    const comparisonGroupsHTML = COMPARISON_GROUPS.map(group => {
+        const groupItems = COMPARISONS.filter(c => c.group === group.id);
+        const cards = groupItems.map(c => `
+                        <a href="compare/${c.slug}.html"
+                            class="bg-surface-container-lowest px-4 py-3.5 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-center justify-between gap-2 group">
+                            <span class="font-semibold text-sm text-on-surface group-hover:text-primary transition-colors truncate">${escapeTemplateValue(c.shortTitle)}</span>
+                            <span class="material-symbols-outlined text-sm text-secondary group-hover:text-primary group-hover:translate-x-0.5 transition-all shrink-0">arrow_forward</span>
+                        </a>`).join('');
+        return `
+                    <div>
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="material-symbols-outlined text-primary text-base">${group.icon}</span>
+                            <h3 class="text-sm font-label font-bold uppercase tracking-wider text-on-surface">${escapeTemplateValue(group.label)}</h3>
+                            <span class="text-xs text-secondary">(${groupItems.length})</span>
                         </div>
-                        <span class="material-symbols-outlined text-sm text-secondary group-hover:text-primary group-hover:translate-x-0.5 transition-all shrink-0">arrow_forward</span>
-                    </a>`).join('');
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">${cards}
+                        </div>
+                    </div>`;
+    }).join('');
 
     return `<!DOCTYPE html>
 <html class="scroll-smooth light" lang="en">
@@ -1622,14 +1633,14 @@ ${buildNav('', 'domiciles', totalCount)}
         <!-- Popular Domicile Comparisons -->
         <section id="popular-comparisons" class="py-16 bg-surface border-t border-outline-variant/10">
             <div class="max-w-7xl mx-auto px-6">
-                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-8">
                     <div>
-                        <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">Side-by-Side Guides</span>
-                        <h2 class="text-2xl font-headline font-bold text-on-surface">Popular Domicile Comparisons</h2>
+                        <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">Side-by-Side Guides &bull; ${COMPARISONS.length} Matchups</span>
+                        <h2 class="text-2xl md:text-3xl font-headline font-bold text-on-surface">Popular Domicile Comparisons</h2>
                     </div>
                     <p class="text-xs text-secondary">Built directly from regulator-verified domicile records</p>
                 </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">${comparisonCardsHTML}
+                <div class="space-y-8">${comparisonGroupsHTML}
                 </div>
             </div>
         </section>

@@ -1,8 +1,14 @@
 /**
  * generate-comparisons.js
  *
- * Programmatically generates static head-to-head domicile comparison pages
+ * Programmatically generates 24 static head-to-head domicile comparison pages
  * under /compare/ directly from regulator-verified records in data/domiciles.json.
+ *
+ * - Non-Canadian matchups (US Onshore, Offshore & Europe) use global-first framing
+ *   in the hero, side-by-side table, and primary Key Takeaways, with a secondary
+ *   "Notes for Canadian Parents" callout box near the bottom.
+ * - Canada & Cross-Border matchups highlight Canadian onshore vs. cross-border
+ *   implications directly.
  *
  * Can be run standalone (`node scripts/generate-comparisons.js`) or imported
  * and invoked by `scripts/generate-domiciles.js`.
@@ -15,10 +21,18 @@ const ROOT = path.join(__dirname, '..');
 const DATA_FILE = path.join(ROOT, 'data', 'domiciles.json');
 const COMPARE_DIR = path.join(ROOT, 'compare');
 
-// High-intent head-to-head pairings
+const COMPARISON_GROUPS = [
+    { id: 'canada-cross-border', label: 'Canada & Cross-Border', icon: 'flag' },
+    { id: 'us-onshore', label: 'US Onshore', icon: 'account_balance' },
+    { id: 'offshore-europe', label: 'Offshore & Europe', icon: 'public' }
+];
+
+// 24 high-intent head-to-head pairings grounded strictly in data/domiciles.json
 const COMPARISONS = [
+    // ── Canada & Cross-Border (7) ────────────────────────────────────────────
     {
         slug: 'bc-vs-alberta',
+        group: 'canada-cross-border',
         leftSlug: 'british-columbia',
         rightSlug: 'alberta',
         shortTitle: 'British Columbia vs. Alberta',
@@ -41,6 +55,7 @@ const COMPARISONS = [
     },
     {
         slug: 'alberta-vs-barbados',
+        group: 'canada-cross-border',
         leftSlug: 'alberta',
         rightSlug: 'barbados',
         shortTitle: 'Alberta vs. Barbados',
@@ -63,6 +78,7 @@ const COMPARISONS = [
     },
     {
         slug: 'bc-vs-barbados',
+        group: 'canada-cross-border',
         leftSlug: 'british-columbia',
         rightSlug: 'barbados',
         shortTitle: 'British Columbia vs. Barbados',
@@ -84,7 +100,320 @@ const COMPARISONS = [
         ]
     },
     {
+        slug: 'alberta-vs-vermont',
+        group: 'canada-cross-border',
+        leftSlug: 'alberta',
+        rightSlug: 'vermont',
+        shortTitle: 'Alberta vs. Vermont',
+        seoTitle: 'Alberta vs. Vermont Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing Canada\'s growing onshore captive province against the largest U.S. onshore captive domicile.',
+        takeaways: [
+            {
+                title: 'Domestic Canadian Risks vs. U.S. Operations',
+                body: 'Alberta (37 active captives in 2025) is an onshore Canadian domicile tailored to Canadian-situs risks without cross-border unlicensed insurer excise taxes. Vermont (707 active captives in 2025; statute enacted 1981) is the premier U.S. onshore domicile for groups with substantial U.S. operating subsidiaries.'
+            },
+            {
+                title: 'Capital Floors & Licensing Speed',
+                body: 'Alberta requires a CAD 250,000 pure captive base capital floor and targets 6 weeks for 90% of complete applications. Vermont requires USD $250,000 for a pure captive ($100,000 for a sponsored captive) and publishes a 30-day licensing turnaround.'
+            },
+            {
+                title: 'Tax & Regulatory Cost Profile',
+                body: 'Alberta levies federal and provincial (8%) corporate income tax plus 3%–4% Alberta premium tax on Alberta risks, with low class-based licence fees. Vermont charges no state corporate income tax on captives and applies a graduated premium tax ($7,500 minimum, $200,000 cap, with a $5,000 credit in each of the first 2 years) plus $500 annual renewal.'
+            }
+        ]
+    },
+    {
+        slug: 'bc-vs-cayman',
+        group: 'canada-cross-border',
+        leftSlug: 'british-columbia',
+        rightSlug: 'cayman-islands',
+        shortTitle: 'British Columbia vs. Cayman Islands',
+        seoTitle: 'BC vs. Cayman Islands Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Weighing Canada\'s original onshore captive province against one of the world\'s largest offshore captive and SPC hubs.',
+        takeaways: [
+            {
+                title: 'Onshore Canadian Licensing vs. Offshore Tax Neutrality',
+                body: 'British Columbia (20 active captives in 2026) keeps Canadian risks onshore, avoiding non-resident insurer excise tax friction while applying federal (15%) and BC (12%) corporate tax and BC premium taxes (2%–4.4%). Cayman Islands (486 active captives plus 634 individual cells in 2026) levies no corporate income tax and no premium tax.'
+            },
+            {
+                title: 'Capital, Annual Fees & Timeline',
+                body: 'BC requires CAD 300,000 combined minimum capital, a CAD 10,000 initial application fee, asset/premium-tiered annual fees starting at CAD 5,000 + 0.019% of written premiums, and a 120-day target guideline. Cayman\'s Class B(i) general captive has a US$100,000 capital floor, CI$1,000 application fee plus CI$10,450 (US$12,743.90) annual CIMA fee, and a 6-to-8-week licensing timeline.'
+            },
+            {
+                title: 'Structuring Considerations for Canadian Parents',
+                body: 'Canadian parents considering Cayman for Canadian risks must factor in fronting carrier costs, federal/provincial unlicensed insurance excise taxes, and Canadian FAPI rules, whereas Cayman is frequently selected for international, U.S., or segregated portfolio cell programs.'
+            }
+        ]
+    },
+    {
+        slug: 'alberta-vs-bermuda',
+        group: 'canada-cross-border',
+        leftSlug: 'alberta',
+        rightSlug: 'bermuda',
+        shortTitle: 'Alberta vs. Bermuda',
+        seoTitle: 'Alberta vs. Bermuda Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing Canada\'s modern onshore provincial domicile against the world\'s largest institutional offshore captive hub.',
+        takeaways: [
+            {
+                title: 'Domestic Canadian Simplicity vs. Global Reinsurance Scale',
+                body: 'Alberta (37 active captives in 2025; statute in force July 2022) enables Canadian parents to insure domestic risks directly inside Canada. Bermuda (608 active captives in 2025) offers unmatched global reinsurance market access and deep institutional service infrastructure.'
+            },
+            {
+                title: 'Capital Floors, Fees & Timelines',
+                body: 'Alberta\'s pure captive base capital is CAD 250,000 with class-based licence fees (CAD 600 per major class) and a published 6-week target licensing timeline. Bermuda\'s Class 1 single-parent general captive carries a $120,000 solvency floor and a $2,250 BMA registration/annual fee (2026 schedule); no standard licensing timeline is published.'
+            },
+            {
+                title: 'Tax & Pillar II Considerations',
+                body: 'Alberta levies federal and 8% provincial corporate income tax plus 3%–4% Alberta premium tax on Alberta risks. Bermuda imposes no premium tax, while its Corporate Income Tax Act 2023 (effective 2025) applies the OECD Pillar II 15% minimum tax only to constituent entities of multinational groups with EUR 750M+ annual revenue. Canadian parents placing Canadian risks into Bermuda must still plan around Canadian excise tax and FAPI rules.'
+            }
+        ]
+    },
+    {
+        slug: 'bc-vs-vermont',
+        group: 'canada-cross-border',
+        leftSlug: 'british-columbia',
+        rightSlug: 'vermont',
+        shortTitle: 'British Columbia vs. Vermont',
+        seoTitle: 'BC vs. Vermont Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing Canada\'s longest-standing onshore captive province with the flagship U.S. onshore captive jurisdiction.',
+        takeaways: [
+            {
+                title: 'Two Veteran North American Onshore Statutes',
+                body: 'British Columbia (enacted 1987; 20 active captives in 2026) and Vermont (enacted 1981; 707 active captives in 2025) are among North America\'s earliest dedicated captive statutes, each backed by experienced regulatory teams.'
+            },
+            {
+                title: 'Licensing Speed, Capital & Fees',
+                body: 'BC requires CAD 300,000 combined minimum capital, a CAD 10,000 application fee, and a 120-day target guideline. Vermont requires USD $250,000 for a pure captive, a $500 initial licensure fee plus $6,000 actuarial review fee ($500 annual renewal), and publishes a 30-day licensing turnaround.'
+            },
+            {
+                title: 'Matching Domicile to Risk Geography',
+                body: 'BC is ideal for Canadian-domiciled risks seeking domestic onshore compliance without cross-border excise tax complexity. Vermont is a leading choice for Canadian corporate groups with substantial U.S. operating subsidiaries or U.S.-situs exposures, subject to cross-border Canada–U.S. tax coordination.'
+            }
+        ]
+    },
+
+    // ── US Onshore (9) — Global-First Framing ────────────────────────────────
+    {
+        slug: 'vermont-vs-utah',
+        group: 'us-onshore',
+        leftSlug: 'vermont',
+        rightSlug: 'utah',
+        shortTitle: 'Vermont vs. Utah',
+        seoTitle: 'Vermont vs. Utah Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing two of the largest U.S. onshore captive domiciles on graduated premium tax vs. flat annual fee models, capital, and market scale.',
+        takeaways: [
+            {
+                title: 'Two Top-Tier U.S. Onshore Markets',
+                body: 'Vermont (707 active captives in 2025; statute enacted 1981) and Utah (605 total risk-bearing entities in 2025, with 172 new formations) are two of the largest U.S. onshore captive domiciles, both supporting pure, association, agency, and cell structures.'
+            },
+            {
+                title: 'Graduated Premium Tax vs. Flat Annual Fee',
+                body: 'Vermont levies a graduated direct premium tax (0.38% on the first $20M, $7,500 minimum, $200,000 annual cap, with a $5,000 credit in each of the first 2 years) plus a $500 annual renewal fee. Utah charges no state premium tax, collecting a flat USD $7,500 annual fee ($7,250 renewal + $250 e-commerce fee; $1,000 per cell).'
+            },
+            {
+                title: 'Capital Floor & Published Licensing Speed',
+                body: 'Both jurisdictions set a USD $250,000 default pure captive capital floor. Vermont publishes a 30-day licensing turnaround (14 days for qualifying RRGs), whereas Utah does not publish a standard licensing timeline.'
+            }
+        ],
+        canadianNote: 'For Canadian parent companies with significant U.S. operating subsidiaries or U.S.-situs risks, a U.S. onshore captive in Vermont or Utah can simplify U.S. state compliance and U.S. federal excise tax (FET) compared to offshore structures, while requiring cross-border Canada–U.S. tax coordination. Direct coverage of Canadian-situs risks from a U.S. captive still requires evaluating Canadian unlicensed insurance excise tax.'
+    },
+    {
+        slug: 'vermont-vs-delaware',
+        group: 'us-onshore',
+        leftSlug: 'vermont',
+        rightSlug: 'delaware',
+        shortTitle: 'Vermont vs. Delaware',
+        seoTitle: 'Vermont vs. Delaware Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Head-to-head comparison of the two largest U.S. onshore captive domiciles by active licences, premium tax caps, and licensing speed.',
+        takeaways: [
+            {
+                title: 'The #1 and #2 U.S. Onshore Domiciles',
+                body: 'Vermont (707 active captives, 51 new licences in 2025) and Delaware (638 active captives, 51 new licences in 2025) lead the U.S. onshore captive market, both offering broad statutory menus including pure, sponsored/series, agency, branch, and RRG structures.'
+            },
+            {
+                title: 'Premium Tax Rates & Annual Minimums',
+                body: 'Both set a $200,000 maximum annual direct premium tax cap. Vermont taxes direct premiums on a graduated scale starting at 0.38% ($7,500 minimum, with a $5,000 credit in years 1 and 2). Delaware taxes direct premiums at a flat 0.2% (0.1% on assumed reinsurance, capped at $110,000) with a $5,000 minimum annual tax.'
+            },
+            {
+                title: 'Licensing Turnaround & Conditional Certificates',
+                body: 'Both require USD $250,000 pure captive minimum capital. Vermont publishes a 30-day standard licensing turnaround ($500 licensure + $6,000 actuarial review fee). Delaware offers a conditional certificate dated on the day an eligible manager\'s emailed application is received ($300 application + $3,200 processing fee; $400 annual renewal).'
+            }
+        ],
+        canadianNote: 'Canadian corporate groups with U.S. subsidiaries frequently compare Vermont and Delaware for U.S.-situs risks. Placing Canadian risks directly into a U.S. captive triggers Canadian non-resident insurer excise tax considerations unless fronted or placed in an onshore Canadian domicile such as Alberta or British Columbia.'
+    },
+    {
+        slug: 'vermont-vs-south-carolina',
+        group: 'us-onshore',
+        leftSlug: 'vermont',
+        rightSlug: 'south-carolina',
+        shortTitle: 'Vermont vs. South Carolina',
+        seoTitle: 'Vermont vs. South Carolina Captive (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing two premier East Coast U.S. captive domiciles on market scale, graduated premium taxes, fees, and licensing timelines.',
+        takeaways: [
+            {
+                title: 'East Coast Captive Leaders',
+                body: 'Vermont (707 active captives in 2025) is the largest U.S. domicile overall, while South Carolina (245 active captives as of November 2026) is a major Southeast hub with strong pure, association, sponsored, and special purpose financial captive activity.'
+            },
+            {
+                title: 'Capital Floor & Licensing Timeline',
+                body: 'Both require USD $250,000 minimum unimpaired capital and surplus for a pure captive. Vermont publishes a 30-day licensing turnaround (14 days for qualifying RRGs), while South Carolina publishes a 30-to-45-day review timeline after receipt of a completed application.'
+            },
+            {
+                title: 'Tax & Fee Structure',
+                body: 'Both charge a $500 annual renewal fee and a $7,500 minimum annual premium tax. Vermont\'s direct premium tax starts at 0.38% (capped at $200,000, with a $5,000 credit in years 1 and 2), whereas South Carolina\'s direct premium tax starts at 0.4% on the first $20M and 0.3% on the next $20M, with a $200 statutory application fee.'
+            }
+        ],
+        canadianNote: 'Canadian parents with East Coast U.S. operating subsidiaries often evaluate Vermont and South Carolina for U.S. casualty and property programs. Any Canadian-situs exposure should be structured with attention to Canadian federal and provincial non-resident insurer excise taxes.'
+    },
+    {
+        slug: 'utah-vs-montana',
+        group: 'us-onshore',
+        leftSlug: 'utah',
+        rightSlug: 'montana',
+        shortTitle: 'Utah vs. Montana',
+        seoTitle: 'Utah vs. Montana Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing two leading Mountain West U.S. onshore captive domiciles on flat-fee vs. premium-tax economics and market volume.',
+        takeaways: [
+            {
+                title: 'Mountain West Market Scale',
+                body: 'Utah reports 605 total risk-bearing entities (2025, including 352 pure captives and 222 series/cell captives), while Montana reports 279 active captives (2025). Both set a USD $250,000 default minimum capital floor for a pure captive.'
+            },
+            {
+                title: 'Flat Annual Fee vs. Premium Tax',
+                body: 'Utah charges no state premium tax, instead collecting a flat USD $7,500 annual fee ($7,250 renewal + $250 e-commerce fee; $1,000 per cell). Montana levies a direct premium tax (0.4% on the first $20M, $5,000 minimum, $100,000 maximum annual cap) alongside a $200 application fee and $300 annual renewal fee.'
+            },
+            {
+                title: 'Licensing Timelines',
+                body: 'Neither Utah nor Montana publishes a fixed statutory day-count for standard captive licensing in primary regulator pages, making early pre-application engagement with the captive division and local captive manager essential.'
+            }
+        ],
+        canadianNote: 'Both Mountain West domiciles are geographically close to Western Canadian corporate groups with U.S. subsidiaries. While well suited for U.S.-situs risks, Canadian parents insuring Canadian risks should compare onshore Alberta or BC to avoid Canadian non-resident insurer excise tax.'
+    },
+    {
+        slug: 'hawaii-vs-vermont',
+        group: 'us-onshore',
+        leftSlug: 'hawaii',
+        rightSlug: 'vermont',
+        shortTitle: 'Hawaii vs. Vermont',
+        seoTitle: 'Hawaii vs. Vermont Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing the premier Pacific U.S. onshore domicile with the largest East Coast U.S. domicile on capital tiers, tax rates, and speed.',
+        takeaways: [
+            {
+                title: 'Pacific & Asia-Pacific vs. East Coast Reach',
+                body: 'Hawaii (276 active captives as of September 2026, including 222 Class 1 and Class 2 pure captives) is the leading U.S. domicile for West Coast and Asia-Pacific parent groups. Vermont (707 active captives in 2025) anchors the East Coast and North American market.'
+            },
+            {
+                title: 'Pure Captive Capital & 30-Day Speed',
+                body: 'Both deliver an approximately 30-day licensing turnaround for complete applications. Hawaii offers a USD $100,000 minimum capital floor for a Class 1 pure captive reinsurer ($250,000 for Class 2 direct pure), while Vermont sets a USD $250,000 floor for pure captives ($100,000 for sponsored captives).'
+            },
+            {
+                title: 'Premium Tax & Annual Renewal Fees',
+                body: 'Hawaii charges a $1,000 application fee and $300 Class 1/2 annual renewal, with tiered gross premium tax starting at 0.25% on the first $25M (no minimum tax stated for pure captives; $200,000 annual cap). Vermont charges a graduated direct premium tax starting at 0.38% ($7,500 minimum, $200,000 cap, $5,000 credit in years 1–2) and $500 annual renewal.'
+            }
+        ],
+        canadianNote: 'Western Canadian groups with U.S. West Coast or Pacific Rim operations occasionally evaluate Hawaii alongside Vermont for U.S. risks. For purely Canadian exposures, domestic licensing in BC or Alberta avoids non-resident insurer excise tax.'
+    },
+    {
+        slug: 'delaware-vs-south-carolina',
+        group: 'us-onshore',
+        leftSlug: 'delaware',
+        rightSlug: 'south-carolina',
+        shortTitle: 'Delaware vs. South Carolina',
+        seoTitle: 'Delaware vs. South Carolina Captive (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing two major U.S. East Coast captive domiciles on tax rates, conditional licensing, and regulatory fees.',
+        takeaways: [
+            {
+                title: 'Market Size & Corporate Ecosystem',
+                body: 'Delaware (638 active captives in 2025) pairs large captive volume with its broader U.S. corporate law infrastructure. South Carolina (245 active captives as of November 2026) is an established Southeast captive hub with dedicated regulatory oversight.'
+            },
+            {
+                title: 'Direct Premium Tax & Fee Comparison',
+                body: 'Delaware applies a flat 0.2% direct premium tax ($5,000 minimum, $200,000 cap; 0.1% on assumed reinsurance capped at $110,000) with $3,500 in combined initial fees ($300 + $3,200) and a $400 annual renewal. South Carolina taxes direct premiums starting at 0.4% on the first $20M ($7,500 minimum) with a $200 application fee and $500 annual renewal.'
+            },
+            {
+                title: 'Capital Floor & Licensing Turnaround',
+                body: 'Both require USD $250,000 minimum capital for a pure captive. Delaware provides a same-day conditional certificate option for eligible captive managers, whereas South Carolina publishes a 30-to-45-day licensing timeline for completed applications.'
+            }
+        ],
+        canadianNote: 'Canadian parent groups with U.S. Delaware-incorporated subsidiaries often find Delaware administratively convenient for U.S. risks. Any Canadian risks placed into a U.S. captive remain subject to Canadian cross-border excise tax and fronting rules.'
+    },
+    {
+        slug: 'arizona-vs-utah',
+        group: 'us-onshore',
+        leftSlug: 'arizona',
+        rightSlug: 'utah',
+        shortTitle: 'Arizona vs. Utah',
+        seoTitle: 'Arizona vs. Utah Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing two Western U.S. flat-fee captive domiciles with zero state premium tax on fees, statutory speed, and market scale.',
+        takeaways: [
+            {
+                title: 'Two Zero-Premium-Tax Western U.S. Domiciles',
+                body: 'Neither Arizona nor Utah levies a state premium tax on captives—both charge fixed annual regulatory fees in lieu of state premium tax, making annual state cost highly predictable as premium volume grows.'
+            },
+            {
+                title: 'Annual Fee & Capital Comparison',
+                body: 'Both require USD $250,000 default minimum capital for a pure captive. Arizona charges a $1,175 original insurer application fee and a $5,500 annual renewal fee ($2,500 per protected cell). Utah charges $7,700 initially ($200 application + $7,250 licence + $250 e-commerce) and $7,500 annually ($1,000 per cell).'
+            },
+            {
+                title: 'Published Statutory Timeline & Scale',
+                body: 'Arizona (209 active captives as of June 2026, 181 pure) enforces a statutory 30-day approval/denial window once an application is deemed complete (A.R.S. § 20-1098.01(L)). Utah (605 total RBEs in 2025, 352 pure and 222 cells) is nearly three times larger by total entity count but does not publish a standard licensing day-count.'
+            }
+        ],
+        canadianNote: 'Canadian parents with U.S. Southwest or Mountain West subsidiaries often weigh Arizona and Utah for high-premium U.S. programs where flat-fee models outperform percentage-based premium taxes, while coordinating Canada–U.S. cross-border tax compliance.'
+    },
+    {
+        slug: 'tennessee-vs-north-carolina',
+        group: 'us-onshore',
+        leftSlug: 'tennessee',
+        rightSlug: 'north-carolina',
+        shortTitle: 'Tennessee vs. North Carolina',
+        seoTitle: 'Tennessee vs. North Carolina Captive (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing two fast-growing Southeast U.S. captive domiciles on cell ecosystems, regulatory fees, and licensing speed.',
+        takeaways: [
+            {
+                title: 'Strong Protected Cell & Pure Captive Ecosystems',
+                body: 'North Carolina reports 263 active captives plus 746 individual protected cells (2025), while Tennessee reports 194 companies on its statistics list (2026, including 111 pure and 79 protected cell companies). Both require USD $250,000 minimum capital for a pure captive.'
+            },
+            {
+                title: 'Licensing Fees vs. Zero-Fee Regulatory Model',
+                body: 'North Carolina charges no captive application or annual license renewal fees (except special purpose financial captive review). Tennessee charges a $675 application fee and a $515 annual statement filing fee.'
+            },
+            {
+                title: 'Published Licensing Speed & Premium Tax',
+                body: 'Tennessee publishes an approximately 30-day turnaround from a complete application package and taxes direct premiums starting at 0.4% ($5,000 minimum, $100,000 cap). North Carolina does not publish a standard day-count (allowing up to 90-day provisional approval) and applies a graduated direct premium tax starting at 0.4% ($5,000 minimum, $100,000 cap).'
+            }
+        ],
+        canadianNote: 'Canadian parents with U.S. Southeast operations or protected-cell participation evaluate Tennessee and North Carolina for competitive $100,000 U.S. premium tax caps and low state fees, while keeping Canadian-situs risks structured separately to manage Canadian excise tax.'
+    },
+    {
+        slug: 'texas-vs-delaware',
+        group: 'us-onshore',
+        leftSlug: 'texas',
+        rightSlug: 'delaware',
+        shortTitle: 'Texas vs. Delaware',
+        seoTitle: 'Texas vs. Delaware Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing Texas\'s pure/exchange captive statute against Delaware\'s broad multi-structure U.S. captive framework.',
+        takeaways: [
+            {
+                title: 'Focused Pure Captive Statute vs. Full Structure Menu',
+                body: 'Texas (101 state-domiciled captives in 2026) authorizes pure captives and captive exchanges under Chapter 964—group, association, and cell captives are not authorized. Delaware (638 active captives in 2025) authorizes pure, association, sponsored, series, agency, branch, special purpose, and RRG structures.'
+            },
+            {
+                title: 'Capital, Fees & Premium Tax',
+                body: 'Texas sets capital by commissioner determination (minimum $250,000 for pure captives under Chapter 964) with a $1,500 application fee and a 0.5% annual premium tax ($7,500 minimum, $200,000 cap). Delaware requires USD $250,000 pure capital, $3,500 in initial fees ($400 annual renewal), and a 0.2% direct premium tax ($5,000 minimum, $200,000 cap).'
+            },
+            {
+                title: 'Licensing Timeline & Parent Nexus',
+                body: 'Texas does not publish a standard licensing day-count and is primarily used by Texas-headquartered or Texas-connected parent groups. Delaware offers a same-day conditional certificate process for eligible managers and serves national and multinational parents.'
+            }
+        ],
+        canadianNote: 'Canadian energy and industrial groups with major Texas operations sometimes weigh Texas against Delaware for U.S. subsidiary risks. Neither eliminates Canadian non-resident insurer excise tax if used to insure Canadian-situs exposures directly.'
+    },
+
+    // ── Offshore & Europe (8) — Global-First Framing ─────────────────────────
+    {
         slug: 'bermuda-vs-cayman',
+        group: 'offshore-europe',
         leftSlug: 'bermuda',
         rightSlug: 'cayman-islands',
         shortTitle: 'Bermuda vs. Cayman Islands',
@@ -92,43 +421,23 @@ const COMPARISONS = [
         subtitle: 'Comparing the world\'s two premier offshore captive insurance domiciles across capital, fees, tax, and market depth.',
         takeaways: [
             {
-                title: 'Market Scale & Structure Strengths',
-                body: 'Bermuda (608 active captives in 2025) is anchored by institutional single-parent captives and global reinsurance capacity. Cayman Islands (486 active captives plus 634 individual cells in 2026) is a leading hub for pure captives, group captives, and segregated portfolio companies (SPCs).'
+                title: 'Offshore Scale & Specialization',
+                body: 'Bermuda (608 active captives in 2025) is anchored by institutional single-parent captives and global reinsurance capacity. Cayman Islands (486 active captives plus 634 individual segregated portfolio cells in 2026) is a leading hub for pure captives, group captives, healthcare, and SPC structures.'
             },
             {
                 title: 'Tax & OECD Pillar II Divergence',
                 body: 'Neither domicile imposes a captive premium tax. Cayman remains a tax-free jurisdiction with no corporate income tax. Bermuda\'s Corporate Income Tax Act 2023 (effective 2025) implements the OECD Pillar II 15% minimum tax for constituent entities of multinational groups with EUR 750M+ annual revenue; smaller groups remain outside that tax.'
             },
             {
-                title: 'Upfront Capital, Annual Fees & Canadian Compliance',
-                body: 'Bermuda\'s Class 1 general captive carries a $120,000 capital floor and $2,250 annual BMA fee (2026), whereas Cayman\'s Class B(i) general captive has a US$100,000 capital floor and CI$10,450 (US$12,743.90) annual CIMA fee with a 6-to-8-week licensing target. Canadian parents placing Canadian risks offshore must still plan for Canadian non-resident insurance excise tax and FAPI rules.'
+                title: 'Minimum Capital, Annual Fees & Timeline',
+                body: 'Bermuda\'s Class 1 single-parent general captive carries a $120,000 solvency floor and a $2,250 annual BMA licence fee (2026), with no published standard timeline. Cayman\'s Class B(i) general captive has a US$100,000 capital floor, CI$1,000 application fee plus CI$10,450 (US$12,743.90) annual CIMA fee, and a published 6-to-8-week licensing timeline.'
             }
-        ]
-    },
-    {
-        slug: 'vermont-vs-utah',
-        leftSlug: 'vermont',
-        rightSlug: 'utah',
-        shortTitle: 'Vermont vs. Utah',
-        seoTitle: 'Vermont vs. Utah Captive Domicile (2026) | CanadianCaptive.com',
-        subtitle: 'Comparing two of the largest U.S. onshore captive domiciles on premium tax vs. flat fee models, capital, and market scale.',
-        takeaways: [
-            {
-                title: 'Graduated Premium Tax vs. Flat Annual Fee',
-                body: 'Vermont imposes a graduated direct premium tax (starting at 0.38% on the first $20M, $7,500 minimum, $200,000 cap, with a $5,000 credit in years 1 and 2) plus a $500 annual renewal fee. Utah charges no state premium tax, collecting a flat USD $7,500 annual fee ($7,250 renewal + $250 e-commerce fee; $1,000 per cell).'
-            },
-            {
-                title: 'Licensing Timeline & Market Depth',
-                body: 'Both jurisdictions set a USD $250,000 default pure captive capital floor and host over 600 active risk-bearing entities (Vermont: 707 in 2025; Utah: 605 in 2025). Vermont publishes a 30-day licensing turnaround, whereas Utah does not publish a standard licensing timeline.'
-            },
-            {
-                title: 'Relevance for Canadian Parents with U.S. Operations',
-                body: 'Canadian corporate groups with substantial U.S. operating subsidiaries or U.S.-situs risks often evaluate U.S. onshore domiciles like Vermont or Utah to streamline U.S. regulatory compliance and U.S. federal excise tax exposure, while coordinating cross-border Canada–U.S. tax treatment.'
-            }
-        ]
+        ],
+        canadianNote: 'Canadian parents placing Canadian-situs risks into either Bermuda or Cayman Islands must structure around Canadian federal and provincial unlicensed insurance excise taxes, fronting arrangements, and Foreign Accrual Property Income (FAPI) rules.'
     },
     {
         slug: 'guernsey-vs-cayman',
+        group: 'offshore-europe',
         leftSlug: 'guernsey',
         rightSlug: 'cayman-islands',
         shortTitle: 'Guernsey vs. Cayman Islands',
@@ -136,18 +445,163 @@ const COMPARISONS = [
         subtitle: 'Comparing Europe\'s leading offshore captive and PCC hub against the Americas\' premier segregated portfolio and captive domicile.',
         takeaways: [
             {
-                title: 'Regional Alignment & Cell Ecosystems',
-                body: 'Guernsey (196 non-cellular captives plus 126 captive cells in 2025) pioneered Protected Cell Companies (PCCs) and Incorporated Cell Companies (ICCs) and aligns closely with UK/European markets. Cayman Islands (486 captives plus 634 individual cells in 2026) offers deep North American service-provider and SPC infrastructure.'
+                title: 'European vs. Americas Offshore Hubs',
+                body: 'Guernsey (196 non-cellular captives plus 126 captive cells in 2025) pioneered Protected Cell Companies (PCCs) and Incorporated Cell Companies (ICCs) and aligns closely with UK and European markets. Cayman Islands (486 active captives plus 634 individual cells in 2026) offers deep North American service-provider and SPC infrastructure.'
             },
             {
                 title: 'Capital Floors, Annual Fees & Timelines',
                 body: 'Guernsey\'s Category 5 general-business captive has a £100,000 capital floor and £7,850 application/annual fee (£2,520 per cell) with no published standard timeline. Cayman\'s Class B(i) general captive requires US$100,000 minimum capital, CI$1,000 application fee plus CI$10,450 (US$12,743.90) annual fee (CI$1,000 per cell), and a 6-to-8-week licensing timeline.'
             },
             {
-                title: 'Tax Neutrality & Canadian Parent Considerations',
-                body: 'Both domiciles apply 0% corporate income tax to non-domestic/international captive insurance income with no separate premium tax. Canadian parents with UK or European risks often weigh Guernsey\'s European alignment against Cayman\'s North American time zone, while factoring in Canadian excise tax and FAPI rules for any Canadian risks.'
+                title: 'Tax Neutrality & Economic Substance',
+                body: 'Both domiciles apply 0% corporate income tax to non-domestic/international captive insurance income with no separate premium tax, alongside local economic substance and corporate governance standards.'
             }
-        ]
+        ],
+        canadianNote: 'Canadian multinationals with UK or European risks often weigh Guernsey\'s European alignment against Cayman\'s North American time zone and USD/CAD familiarity, while factoring in Canadian excise tax and FAPI rules for any Canadian-situs exposures.'
+    },
+    {
+        slug: 'barbados-vs-cayman',
+        group: 'offshore-europe',
+        leftSlug: 'barbados',
+        rightSlug: 'cayman-islands',
+        shortTitle: 'Barbados vs. Cayman Islands',
+        seoTitle: 'Barbados vs. Cayman Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing two leading Caribbean captive domiciles on treaty network, capital, fee transparency, and cell ecosystems.',
+        takeaways: [
+            {
+                title: 'Double-Taxation Treaty Hub vs. Tax-Free SPC Powerhouse',
+                body: 'Barbados (176 active captives in 2025) applies 0% corporate income tax to Class 1 and 2% to Class 2/3 insurers and is widely used by multinationals leveraging its tax-treaty network. Cayman Islands (486 captives plus 634 cells in 2026) is a zero-tax domicile with deep segregated portfolio company (SPC) and group captive infrastructure.'
+            },
+            {
+                title: 'Capital Floors & Fee Transparency',
+                body: 'Barbados requires BDS $250,000 paid-up cash capital for Class 1/2 external-risk captives, though FSC fee dollar amounts are not published in machine-readable form. Cayman\'s Class B(i) general captive has a US$100,000 capital floor and published 2026 fees (CI$1,000 application + CI$10,450 / US$12,743.90 annual).'
+            },
+            {
+                title: 'Published Licensing Timelines',
+                body: 'Cayman Islands publishes a 6-to-8-week licensing target for complete Class B or Class C applications. Barbados does not publish a standard licensing turnaround on FSC pages.'
+            }
+        ],
+        canadianNote: 'Barbados has historically been a cornerstone offshore domicile for Canadian multinationals due to the Canada–Barbados tax treaty and exempt-surplus treatment for qualifying foreign risks, whereas Cayman is often evaluated for international group/SPC programs. Direct Canadian risks in either domicile require careful Canadian excise tax and FAPI analysis.'
+    },
+    {
+        slug: 'bermuda-vs-barbados',
+        group: 'offshore-europe',
+        leftSlug: 'bermuda',
+        rightSlug: 'barbados',
+        shortTitle: 'Bermuda vs. Barbados',
+        seoTitle: 'Bermuda vs. Barbados Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing Bermuda\'s institutional reinsurance ecosystem with Barbados\'s treaty-based Caribbean captive framework.',
+        takeaways: [
+            {
+                title: 'Market Scale & Institutional Access',
+                body: 'Bermuda reports 608 active captives (2025) alongside the world\'s deepest global reinsurance market. Barbados reports 176 active captives (2025) with a strong concentration of North American and international corporate captives.'
+            },
+            {
+                title: 'Tax Regimes & Pillar II Scope',
+                body: 'Neither imposes a captive premium tax. Bermuda\'s Corporate Income Tax Act 2023 (effective 2025) applies a 15% OECD Pillar II minimum tax only to in-scope multinational groups with EUR 750M+ annual revenue. Barbados levies 0% corporate income tax on Class 1 and 2% on Class 2/3 insurers.'
+            },
+            {
+                title: 'Capital & Published Fee Schedules',
+                body: 'Bermuda\'s Class 1 general captive requires a $120,000 solvency floor and a published $2,250 BMA registration and annual fee (2026). Barbados requires BDS $250,000 paid-up cash capital for Class 1/2 external-risk captives; FSC fee dollar amounts and standard licensing timelines are not published in machine-readable form.'
+            }
+        ],
+        canadianNote: 'Canadian multinationals with international subsidiaries frequently compare Bermuda\'s global reinsurance access against Barbados\'s Canada–Barbados tax treaty advantages. For domestic Canadian risks, onshore Alberta or British Columbia avoids offshore excise tax friction.'
+    },
+    {
+        slug: 'cayman-vs-bahamas',
+        group: 'offshore-europe',
+        leftSlug: 'cayman-islands',
+        rightSlug: 'bahamas',
+        shortTitle: 'Cayman Islands vs. The Bahamas',
+        seoTitle: 'Cayman vs. Bahamas Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing Cayman\'s large-scale captive & SPC market with The Bahamas\' low-fee external insurance regime.',
+        takeaways: [
+            {
+                title: 'Scale & Published Census Data',
+                body: 'Cayman Islands publishes a comprehensive census showing 486 active captives and 634 individual segregated portfolio cells (2026). The Bahamas does not publish a current active captive census in primary regulator pages.'
+            },
+            {
+                title: 'Capital & Annual Regulatory Fees',
+                body: 'Cayman\'s Class B(i) general captive requires US$100,000 minimum capital, CI$1,000 application fee, and CI$10,450 (US$12,743.90) annual fee (from Jan 2026). The Bahamas sets restricted external insurer capital by Commission approval with markedly lower statutory fees (B$250 application; B$2,500 annual restricted external insurer fee).'
+            },
+            {
+                title: 'Tax Exemption & Licensing Timeline',
+                body: 'Both impose no captive premium tax; The Bahamas provides a statutory 20-year tax exemption under section 52 of the External Insurance Act, while Cayman is a zero-tax domicile. Cayman publishes a 6-to-8-week licensing timeline; The Bahamas does not publish a standard timeline.'
+            }
+        ],
+        canadianNote: 'Canadian parents evaluating Caribbean offshore domiciles for international or reinsured risks typically weigh Cayman\'s deep service-provider ecosystem against The Bahamas\' lower annual regulatory fees, while ensuring compliance with Canadian excise tax and FAPI rules for any Canadian risks.'
+    },
+    {
+        slug: 'guernsey-vs-isle-of-man',
+        group: 'offshore-europe',
+        leftSlug: 'guernsey',
+        rightSlug: 'isle-of-man',
+        shortTitle: 'Guernsey vs. Isle of Man',
+        seoTitle: 'Guernsey vs. Isle of Man Captive (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing the two premier British Crown Dependency captive domiciles on capital floors, 2026 fees, and cell structures.',
+        takeaways: [
+            {
+                title: 'Two Leading Crown Dependency Captive Hubs',
+                body: 'Guernsey (196 non-cellular captives plus 126 captive cells in 2025) and Isle of Man (81 active captives in 2025) are both non-EU, non-Solvency II Crown Dependencies with proportionate risk-based captive supervision and mature PCC/ICC cell legislation.'
+            },
+            {
+                title: 'Capital Floors & 2026 Annual Fees',
+                body: 'Both set a £100,000 capital floor for general-business pure captives (Guernsey Category 5; Isle of Man Class 12 non-life, subject to 75% SCR). Guernsey\'s Category 5 annual fee is £7,850 (£2,520 per cell); Isle of Man\'s Class 12 annual fee from April 2026 is £8,565 (£4,283 per cell).'
+            },
+            {
+                title: 'Tax Treatment & Licensing Speed',
+                body: 'Both offer a 0% standard corporate income tax rate on international captive business with no separate captive premium tax. Neither publishes a fixed standard day-count for licensing, though both offer streamlined pathways (pre-authorised PCC cells in Guernsey; fast-track authorisation option in Isle of Man).'
+            }
+        ],
+        canadianNote: 'Canadian parent groups with UK or European operating subsidiaries occasionally use Guernsey or the Isle of Man for European/UK risk programs. Neither is a domestic Canadian domicile, so any Canadian-situs exposure requires Canadian excise tax and FAPI structuring.'
+    },
+    {
+        slug: 'guernsey-vs-luxembourg',
+        group: 'offshore-europe',
+        leftSlug: 'guernsey',
+        rightSlug: 'luxembourg',
+        shortTitle: 'Guernsey vs. Luxembourg',
+        seoTitle: 'Guernsey vs. Luxembourg Captive (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing Europe\'s leading non-EU offshore captive hub against the EU\'s premier onshore Solvency II captive domicile.',
+        takeaways: [
+            {
+                title: 'Offshore Proportionate Regime vs. EU Solvency II Passporting',
+                body: 'Guernsey (196 non-cellular captives plus 126 cells in 2025) sits outside the EU and Solvency II, offering proportionate capital and PCC/ICC flexibility. Luxembourg is an onshore EU/EEA domicile under Solvency II, providing direct EU freedom-of-services passporting across Member States.'
+            },
+            {
+                title: 'Minimum Capital Divergence',
+                body: 'Guernsey\'s Category 5 general-business captive has a £100,000 capital floor. Under Solvency II in Luxembourg, a captive reinsurance undertaking carries an absolute MCR floor of EUR 1,300,000 (with higher floors for direct non-life/life insurers).'
+            },
+            {
+                title: 'Tax & Regulatory Cost Model',
+                body: 'Guernsey applies 0% corporate income tax to non-domestic captive income and charges fixed GFSC fees (£7,850 application/annual). Luxembourg taxes captives as regular companies (with statutory equalisation/catastrophe reserve mechanics under CAA/tax rules) and funds supervision via annual CAA cost-recovery contributions; neither publishes a standard licensing day-count.'
+            }
+        ],
+        canadianNote: 'Canadian multinationals with extensive continental European operations often compare Luxembourg (for direct EU passporting without fronting) against Guernsey (for lower capital floors and PCC flexibility), while keeping Canadian risks in an onshore Canadian domicile or fronted structure.'
+    },
+    {
+        slug: 'bermuda-vs-guernsey',
+        group: 'offshore-europe',
+        leftSlug: 'bermuda',
+        rightSlug: 'guernsey',
+        shortTitle: 'Bermuda vs. Guernsey',
+        seoTitle: 'Bermuda vs. Guernsey Captive Domicile (2026) | CanadianCaptive.com',
+        subtitle: 'Comparing the Americas\' largest offshore captive & reinsurance hub with Europe\'s flagship offshore captive & PCC domicile.',
+        takeaways: [
+            {
+                title: 'Global Market Scale & Time-Zone Alignment',
+                body: 'Bermuda (608 active captives in 2025) is the world\'s largest offshore captive and institutional reinsurance hub, aligned with North American markets. Guernsey (196 non-cellular captives plus 126 captive cells in 2025) is Europe\'s leading offshore captive and PCC/ICC domicile.'
+            },
+            {
+                title: 'Capital Floors & 2026 Regulatory Fees',
+                body: 'Bermuda\'s Class 1 general captive has a $120,000 solvency floor and a $2,250 annual BMA licence fee (2026). Guernsey\'s Category 5 general captive has a £100,000 capital floor and a £7,850 application and annual GFSC fee (£2,520 per PCC/ICC cell). Neither publishes a standard licensing day-count.'
+            },
+            {
+                title: 'Corporate Tax & Pillar II Landscape',
+                body: 'Neither imposes a captive premium tax. Guernsey applies 0% corporate income tax to non-domestic captive income (with economic substance rules). Bermuda\'s Corporate Income Tax Act 2023 (effective 2025) applies a 15% OECD Pillar II minimum tax to constituent entities of multinational groups with EUR 750M+ annual revenue; smaller groups remain outside that tax.'
+            }
+        ],
+        canadianNote: 'Canadian multinationals with both North American and European exposures often weigh Bermuda\'s institutional reinsurance depth against Guernsey\'s UK/European alignment and PCC ecosystem, while factoring in Canadian excise tax and FAPI compliance for any Canadian risks.'
     }
 ];
 
@@ -160,7 +614,18 @@ const PURE_CAPITAL_KEY_MAP = {
     'cayman-islands': 'Class B(i) General',
     'vermont': 'Pure',
     'utah': 'Pure captive',
-    'guernsey': 'Category 5 captive, general business'
+    'guernsey': 'Category 5 captive, general business',
+    'delaware': 'Pure captive',
+    'south-carolina': 'Pure',
+    'montana': 'Pure captive',
+    'hawaii': 'Class 1',
+    'arizona': 'Pure',
+    'tennessee': 'Pure',
+    'north-carolina': 'Pure',
+    'texas': 'Captive insurance company',
+    'bahamas': 'Restricted external insurer (captive)',
+    'isle-of-man': 'Class 12, non-life, other than a PCC cell',
+    'luxembourg': 'Captive reinsurance undertaking'
 };
 
 function getComparisonsForDomicile(domicileSlug) {
@@ -215,13 +680,16 @@ function formatPureCapital(domicile, escapeTemplateValue) {
         `<div class="text-sm text-on-surface leading-relaxed">${escapeTemplateValue(domicile.min_capital[key])}</div>`;
 }
 
-function formatTaxTreatment(domicile, escapeTemplateValue) {
+function formatTaxTreatment(domicile, isCanadaCrossBorder, escapeTemplateValue) {
     const taxNotes = domicile.tax_notes;
     const premiumTax = domicile.fees?.premium_tax_rate;
     if (!taxNotes && !premiumTax) {
         return `<span class="text-slate-400 italic">Not published</span>`;
     }
     const primaryText = taxNotes || premiumTax;
+    if (!isCanadaCrossBorder) {
+        return `<div class="text-sm text-on-surface leading-relaxed">${escapeTemplateValue(primaryText)}</div>`;
+    }
     const isOffshore = (domicile.jurisdiction || '').toLowerCase().includes('offshore');
     const isCanada = (domicile.jurisdiction || '').toLowerCase().includes('canada');
     const exciseNote = isOffshore
@@ -334,6 +802,19 @@ function buildComparisonJsonLd({ pair, left, right, pageUrl, pageTitle, pageDesc
     return `    <script type="application/ld+json">\n${json}\n    </script>`;
 }
 
+function selectRelatedComparisons(pair) {
+    const others = COMPARISONS.filter(c => c.slug !== pair.slug);
+    const sharedDomicile = others.filter(c =>
+        c.leftSlug === pair.leftSlug ||
+        c.rightSlug === pair.leftSlug ||
+        c.leftSlug === pair.rightSlug ||
+        c.rightSlug === pair.rightSlug
+    );
+    const sameGroup = others.filter(c => c.group === pair.group && !sharedDomicile.includes(c));
+    const rest = others.filter(c => !sharedDomicile.includes(c) && !sameGroup.includes(c));
+    return [...sharedDomicile, ...sameGroup, ...rest].slice(0, 6);
+}
+
 function generateComparisonPage(pair, left, right, allDomiciles, helpers) {
     const {
         TAILWIND_CONFIG,
@@ -351,9 +832,12 @@ function generateComparisonPage(pair, left, right, allDomiciles, helpers) {
     const leftBadge = jurisdictionBadgeColor(left.jurisdiction);
     const rightBadge = jurisdictionBadgeColor(right.jurisdiction);
     const latestVerified = getLatestVerifiedDate(left, right);
+    const isCanadaCrossBorder = pair.group === 'canada-cross-border';
 
     const pageTitle = pair.seoTitle;
-    const pageDescription = `Side-by-side comparison of ${left.name} vs. ${right.name} as captive insurance domiciles (2026): verified capital, fees, tax treatment, active captives, and licensing timelines for Canadian parents.`;
+    const pageDescription = isCanadaCrossBorder
+        ? `Side-by-side comparison of ${left.name} vs. ${right.name} as captive insurance domiciles (2026): verified capital, fees, tax treatment, active captives, and licensing timelines for Canadian parents.`
+        : `Side-by-side comparison of ${left.name} vs. ${right.name} as captive insurance domiciles (2026): regulator-verified capital floors, fees, tax treatment, active captives, and licensing timelines.`;
     const pageUrl = `${DOMAIN}/compare/${pair.slug}.html`;
     const jsonLd = buildComparisonJsonLd({ pair, left, right, pageUrl, pageTitle, pageDescription, latestVerified, DOMAIN });
 
@@ -374,9 +858,9 @@ function generateComparisonPage(pair, left, right, allDomiciles, helpers) {
             rightHtml: formatPureCapital(right, escapeTemplateValue)
         },
         {
-            label: 'Tax Treatment & Excise Tax Notes',
-            leftHtml: formatTaxTreatment(left, escapeTemplateValue),
-            rightHtml: formatTaxTreatment(right, escapeTemplateValue)
+            label: isCanadaCrossBorder ? 'Tax Treatment & Excise Tax Notes' : 'Tax Treatment & Premium Tax',
+            leftHtml: formatTaxTreatment(left, isCanadaCrossBorder, escapeTemplateValue),
+            rightHtml: formatTaxTreatment(right, isCanadaCrossBorder, escapeTemplateValue)
         },
         {
             label: 'Application & Annual Fees',
@@ -413,14 +897,29 @@ function generateComparisonPage(pair, left, right, allDomiciles, helpers) {
                                 </td>
                             </tr>`).join('');
 
+    const takeawaysHeading = isCanadaCrossBorder
+        ? 'Key Takeaways for Canadian Parents'
+        : 'Key Takeaways';
+
     const takeawaysHtml = pair.takeaways.map(item => `
                     <div class="bg-surface-container-lowest p-7 rounded-xl border border-outline-variant/15 border-l-4 border-l-primary shadow-sm">
                         <h3 class="text-lg font-bold text-on-surface mb-2">${escapeTemplateValue(item.title)}</h3>
                         <p class="text-secondary text-sm leading-relaxed">${escapeTemplateValue(item.body)}</p>
                     </div>`).join('');
 
-    const otherComparisons = COMPARISONS.filter(c => c.slug !== pair.slug);
-    const otherComparisonsHtml = otherComparisons.map(c => `
+    const canadianCalloutHtml = !isCanadaCrossBorder && pair.canadianNote ? `
+                <div class="mt-8 bg-surface-container-low rounded-2xl border border-outline-variant/20 p-6 md:p-7 flex items-start gap-4">
+                    <span class="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-red-50 text-red-700 border border-red-200 shrink-0 mt-0.5">
+                        <span class="material-symbols-outlined text-lg">flag</span>
+                    </span>
+                    <div>
+                        <h3 class="text-sm font-label uppercase tracking-wider font-bold text-on-surface mb-1.5">Notes for Canadian Parents</h3>
+                        <p class="text-sm text-secondary leading-relaxed">${escapeTemplateValue(pair.canadianNote)}</p>
+                    </div>
+                </div>` : '';
+
+    const relatedComparisons = selectRelatedComparisons(pair);
+    const otherComparisonsHtml = relatedComparisons.map(c => `
                     <a href="${c.slug}.html" class="bg-surface-container-lowest px-5 py-4 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-center justify-between group">
                         <span class="font-semibold text-sm text-on-surface group-hover:text-primary transition-colors">${escapeTemplateValue(c.shortTitle)}</span>
                         <span class="material-symbols-outlined text-sm text-secondary group-hover:text-primary group-hover:translate-x-0.5 transition-all">arrow_forward</span>
@@ -468,7 +967,7 @@ ${buildNav(pathPrefix, 'domiciles', totalCount)}
                         <span class="material-symbols-outlined text-sm">arrow_back</span> All Domiciles
                     </a>
                     <span class="text-outline-variant">/</span>
-                    <span class="text-secondary">Compare</span>
+                    <a href="${pathPrefix}domiciles.html#popular-comparisons" class="text-secondary hover:text-primary transition-colors">Compare</a>
                     <span class="text-outline-variant">/</span>
                     <span class="text-on-surface font-medium">${escapeTemplateValue(pair.shortTitle)}</span>
                 </div>
@@ -548,16 +1047,16 @@ ${buildNav(pathPrefix, 'domiciles', totalCount)}
             </div>
         </section>
 
-        <!-- Key Takeaways for Canadian Parents -->
+        <!-- Key Takeaways -->
         <section class="py-16 md:py-20 bg-surface border-t border-outline-variant/10">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="mb-10">
                     <span class="text-primary font-label text-xs tracking-widest uppercase block mb-2">Strategic Context</span>
-                    <h2 class="text-3xl md:text-4xl font-headline font-bold text-on-surface mb-4">Key Takeaways for Canadian Parents</h2>
+                    <h2 class="text-3xl md:text-4xl font-headline font-bold text-on-surface mb-4">${takeawaysHeading}</h2>
                     <div class="horizon-line"></div>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">${takeawaysHtml}
-                </div>
+                </div>${canadianCalloutHtml}
             </div>
         </section>
 
@@ -593,10 +1092,10 @@ ${buildNav(pathPrefix, 'domiciles', totalCount)}
                 <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
                     <div>
                         <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">Keep Comparing</span>
-                        <h2 class="text-2xl font-headline font-bold text-on-surface">Other Popular Domicile Comparisons</h2>
+                        <h2 class="text-2xl font-headline font-bold text-on-surface">Related Domicile Comparisons</h2>
                     </div>
-                    <a href="${pathPrefix}domiciles.html" class="text-sm font-semibold text-primary hover:underline inline-flex items-center gap-1">
-                        View All ${totalCount} Domiciles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    <a href="${pathPrefix}domiciles.html#popular-comparisons" class="text-sm font-semibold text-primary hover:underline inline-flex items-center gap-1">
+                        View All ${COMPARISONS.length} Comparisons <span class="material-symbols-outlined text-sm">arrow_forward</span>
                     </a>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">${otherComparisonsHtml}
@@ -639,6 +1138,7 @@ function generateComparisons(domiciles, helpers) {
 
 module.exports = {
     COMPARISONS,
+    COMPARISON_GROUPS,
     generateComparisons,
     getComparisonsForDomicile,
     getLatestVerifiedDate
