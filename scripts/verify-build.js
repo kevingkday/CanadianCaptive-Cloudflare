@@ -340,6 +340,50 @@ for (const f of calcFiles) {
     checkHtmlLinks(fp);
 }
 
+// 5d. Verify /guides/*.html evergreen guides
+const guideFiles = [
+    'cra-captive-tax-deductibility.html',
+    'fronting-carrier-fees-canada.html',
+    'pure-vs-cell-vs-group-captives.html',
+    'canadian-industry-captives.html'
+];
+for (const f of guideFiles) {
+    const fp = path.join(ROOT, 'guides', f);
+    if (!fs.existsSync(fp)) {
+        errors.push(`Missing guide page: guides/${f}`);
+        continue;
+    }
+    const html = fs.readFileSync(fp, 'utf8');
+    if (!html.includes(`rel="canonical" href="https://canadiancaptive.com/guides/${f}"`)) {
+        errors.push(`Missing apex canonical in guides/${f}`);
+    }
+    if (!html.includes('property="og:title"') || !html.includes('name="twitter:card"')) {
+        errors.push(`Missing OG/X in guides/${f}`);
+    }
+    const m = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    if (!m) {
+        errors.push(`Missing JSON-LD in guides/${f}`);
+    } else {
+        try {
+            const parsed = JSON.parse(m[1]);
+            const graph = parsed['@graph'] || [parsed];
+            const article = graph.find(n => n['@type'] === 'Article');
+            const faq = graph.find(n => n['@type'] === 'FAQPage');
+            const bc = graph.find(n => n['@type'] === 'BreadcrumbList');
+            if (!article || article.dateModified !== '2026-12-28') {
+                errors.push(`Missing Article JSON-LD or dateModified 2026-12-28 in guides/${f}`);
+            }
+            if (!faq || !Array.isArray(faq.mainEntity) || faq.mainEntity.length < 3) {
+                errors.push(`Missing FAQPage JSON-LD with >=3 questions in guides/${f}`);
+            }
+            if (!bc) errors.push(`Missing BreadcrumbList JSON-LD in guides/${f}`);
+        } catch (e) {
+            errors.push(`Invalid JSON-LD in guides/${f}: ${e.message}`);
+        }
+    }
+    checkHtmlLinks(fp);
+}
+
 // 6. Verify sitemap.xml
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 if (!sitemap.includes(`https://canadiancaptive.com/${auditFile}`)) {
@@ -348,6 +392,11 @@ if (!sitemap.includes(`https://canadiancaptive.com/${auditFile}`)) {
 for (const f of calcFiles) {
     if (!sitemap.includes(`https://canadiancaptive.com/calculators/${f}`)) {
         errors.push(`sitemap.xml missing calculators/${f}`);
+    }
+}
+for (const f of guideFiles) {
+    if (!sitemap.includes(`https://canadiancaptive.com/guides/${f}`)) {
+        errors.push(`sitemap.xml missing guides/${f}`);
     }
 }
 for (const f of compareFiles) {
@@ -361,7 +410,7 @@ for (const f of spDomicileFiles) {
     }
 }
 
-console.log(`Checked ${domiciles.length} domicile pages, ${compareFiles.length} comparison pages, ${spDomicileFiles.length} domicile provider pages, ${calcFiles.length} calculators, 1 audit report, domiciles.html (${rowMatches.length} static screener rows), service-providers.html, and sitemap.xml.`);
+console.log(`Checked ${domiciles.length} domicile pages, ${compareFiles.length} comparison pages, ${spDomicileFiles.length} domicile provider pages, ${calcFiles.length} calculators, ${guideFiles.length} guides, 1 audit report, domiciles.html (${rowMatches.length} static screener rows), service-providers.html, and sitemap.xml.`);
 console.log(`Verification errors: ${errors.length}`);
 if (errors.length > 0) {
     console.error(errors.join('\n'));

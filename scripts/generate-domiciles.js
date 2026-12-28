@@ -32,6 +32,11 @@ const {
     CALCULATOR_PAGES,
     generateCalculators
 } = require('./generate-calculators');
+const {
+    GUIDES_META,
+    GUIDE_DATE,
+    generateGuides
+} = require('./generate-guides');
 
 const ROOT = path.join(__dirname, '..');
 const DATA_FILE = path.join(ROOT, 'data', 'domiciles.json');
@@ -1681,6 +1686,29 @@ ${buildNav('', 'domiciles', totalCount)}
             </div>
         </section>
 
+        <!-- Guides & Resources -->
+        <section id="guides-resources" class="py-12 bg-surface border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+                    <div>
+                        <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">In-Depth Briefings</span>
+                        <h2 class="text-2xl font-headline font-bold text-on-surface">Guides &amp; Resources</h2>
+                    </div>
+                    <p class="text-xs text-secondary">Canadian tax deductibility, fronting fees, captive structures, and industry playbooks</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    ${GUIDES_META.map(g => `<a href="guides/${g.filename}"
+                        class="bg-surface-container-lowest p-5 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex flex-col justify-between gap-3 group">
+                        <div>
+                            <div class="text-[10px] font-label uppercase tracking-widest text-primary font-bold mb-1">${escapeTemplateValue(g.badge)}</div>
+                            <div class="font-bold text-sm text-on-surface group-hover:text-primary transition-colors leading-snug">${escapeTemplateValue(g.shortTitle)}</div>
+                        </div>
+                        <span class="text-xs font-semibold text-secondary group-hover:text-primary inline-flex items-center gap-1">Read Guide <span class="material-symbols-outlined text-xs">arrow_forward</span></span>
+                    </a>`).join('\n                    ')}
+                </div>
+            </div>
+        </section>
+
         <!-- Popular Domicile Comparisons -->
         <section id="popular-comparisons" class="py-16 bg-surface border-t border-outline-variant/10">
             <div class="max-w-7xl mx-auto px-6">
@@ -2022,6 +2050,13 @@ function generateSitemap(domiciles) {
         // Ignore if service-providers data is unavailable
     }
 
+    const guideEntries = GUIDES_META.map(g => ({
+        loc: `${DOMAIN}/guides/${g.filename}`,
+        lastmod: GUIDE_DATE,
+        changefreq: 'monthly',
+        priority: '0.85'
+    }));
+
     const legalEntries = [
         { loc: `${DOMAIN}/privacy-policy.html`, lastmod: defaultDomicileDate, changefreq: 'monthly', priority: '0.3' },
         { loc: `${DOMAIN}/terms-of-service.html`, lastmod: defaultDomicileDate, changefreq: 'monthly', priority: '0.3' },
@@ -2031,6 +2066,7 @@ function generateSitemap(domiciles) {
         ...staticEntries.slice(0, 3 + CALCULATOR_PAGES.length),
         ...canadianDomicileEntries,
         ...compareEntries,
+        ...guideEntries,
         ...staticEntries.slice(3 + CALCULATOR_PAGES.length),
         ...serviceProviderDomicileEntries,
         ...otherDomicileEntries,
@@ -2141,9 +2177,10 @@ if (require.main === module) {
     // Generate comparison pages
     const generatedComparisons = generateComparisons(domiciles, SHARED_HELPERS);
 
-    // Generate 2026 Audit Report & Interactive Calculators
+    // Generate 2026 Audit Report, Interactive Calculators & Evergreen Guides
     generateAuditReport(domiciles, SHARED_HELPERS);
     generateCalculators(domiciles, SHARED_HELPERS);
+    generateGuides(domiciles, SHARED_HELPERS);
 
     // Generate directory page
     const directoryPath = path.join(ROOT, 'domiciles.html');
