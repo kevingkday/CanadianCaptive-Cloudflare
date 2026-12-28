@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XW6PXCXNZC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XW6PXCXNZC');
+    </script>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="../favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+    <link rel="shortcut icon" href="../favicon.ico" />
+    <meta name="keywords" content="Canadian 10% federal excise tax calculator, Part I Excise Tax Act insurance, unlicensed offshore insurance tax Canada, fronted captive cost vs onshore BC Alberta captive" />
+    <link rel="canonical" href="https://canadiancaptive.com/calculators/excise-tax-calculator.html" />
+    <meta property="og:title" content="Canadian 10% Federal Excise Tax & Captive Cost Calculator (2026) | CanadianCaptive.com" />
+    <meta property="og:description" content="Interactive Canadian 10% Federal Excise Tax calculator (Part I, Excise Tax Act). Compare direct unlicensed offshore placement vs. fronted offshore and onshore BC/Alberta licensed captives over 1, 3, and 5 years." />
+    <meta property="og:image" content="https://canadiancaptive.com/images/og-default.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://canadiancaptive.com/calculators/excise-tax-calculator.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CanadianCaptive.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Canadian 10% Federal Excise Tax & Captive Cost Calculator (2026) | CanadianCaptive.com" />
+    <meta name="twitter:description" content="Interactive Canadian 10% Federal Excise Tax calculator (Part I, Excise Tax Act). Compare direct unlicensed offshore placement vs. fronted offshore and onshore BC/Alberta licensed captives over 1, 3, and 5 years." />
+    <meta name="twitter:image" content="https://canadiancaptive.com/images/og-default.png" />
+    <title>Canadian 10% Federal Excise Tax & Captive Cost Calculator (2026) | CanadianCaptive.com</title>
+    <meta name="description" content="Interactive Canadian 10% Federal Excise Tax calculator (Part I, Excise Tax Act). Compare direct unlicensed offshore placement vs. fronted offshore and onshore BC/Alberta licensed captives over 1, 3, and 5 years." />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://canadiancaptive.com/calculators/excise-tax-calculator.html#app",
+      "name": "Canadian 10% Federal Excise Tax & Onshore vs. Offshore Cost Calculator",
+      "description": "Interactive Canadian 10% Federal Excise Tax calculator (Part I, Excise Tax Act). Compare direct unlicensed offshore placement vs. fronted offshore and onshore BC/Alberta licensed captives over 1, 3, and 5 years.",
+      "url": "https://canadiancaptive.com/calculators/excise-tax-calculator.html",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CAD"
+      },
+      "dateModified": "2026-12-28",
+      "inLanguage": "en",
+      "publisher": {
+        "@type": "Organization",
+        "name": "CanadianCaptive.com",
+        "url": "https://canadiancaptive.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://canadiancaptive.com/calculators/excise-tax-calculator.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://canadiancaptive.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Domiciles",
+          "item": "https://canadiancaptive.com/domiciles.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Canadian 10% Federal Excise Tax & Onshore vs. Offshore Cost Calculator",
+          "item": "https://canadiancaptive.com/calculators/excise-tax-calculator.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script id="tailwind-config">tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-fixed-dim": "#b8c8db",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#d3e4f7",
+                        "tertiary-container": "#426bea",
+                        "primary-fixed-dim": "#ffb3ae",
+                        "on-secondary-fixed-variant": "#394857",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#fffbff",
+                        "on-background": "#0c1d2a",
+                        "surface-variant": "#d3e4f7",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#e2efff",
+                        "primary": "#b41d25",
+                        "on-primary-fixed-variant": "#930014",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#dce1ff",
+                        "inverse-on-surface": "#e7f2ff",
+                        "outline-variant": "#e3bebb",
+                        "background": "#f7f9ff",
+                        "tertiary": "#2250d0",
+                        "secondary": "#506070",
+                        "surface-tint": "#b72027",
+                        "surface-bright": "#f7f9ff",
+                        "primary-fixed": "#ffdad7",
+                        "secondary-fixed": "#d3e4f7",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#003ab1",
+                        "on-surface-variant": "#5a403e",
+                        "on-secondary-container": "#566676",
+                        "on-primary-container": "#fffbff",
+                        "on-primary-fixed": "#410004",
+                        "inverse-primary": "#ffb3ae",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#d3e4f7",
+                        "primary-container": "#d7383a",
+                        "surface-container-high": "#d9eafd",
+                        "surface-container-low": "#edf4ff",
+                        "surface": "#f7f9ff",
+                        "on-surface": "#0c1d2a",
+                        "inverse-surface": "#223240",
+                        "outline": "#8f706d",
+                        "on-secondary-fixed": "#0c1d2a",
+                        "tertiary-fixed-dim": "#b6c4ff",
+                        "surface-dim": "#cbdcef",
+                        "on-tertiary-fixed": "#001550"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }</script>
+    <style>
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; display: inline-block; vertical-align: middle; }
+        .horizon-line { height: 2px; background: linear-gradient(90deg, #b41d25 0%, transparent 100%); width: 40%; }
+        .glass-nav { background-color: rgba(255, 255, 255, 0.8); backdrop-filter: blur(24px); }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+    <nav class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+        <div class="flex justify-between items-center max-w-7xl mx-auto px-4 sm:px-6 py-3.5 md:py-4">
+            <a href="../index.html" class="flex items-center gap-2.5 text-xl sm:text-2xl font-bold tracking-tighter text-red-700 hover:opacity-80 transition-opacity shrink-0">
+                <img src="../favicon.png" alt="CanadianCaptive.com logo" class="w-7 h-7 sm:w-8 sm:h-8 rounded-md shadow-sm" />
+                <span>CanadianCaptive.com</span>
+            </a>
+            <div class="hidden lg:flex items-center gap-x-6 xl:gap-x-8 text-sm xl:text-base">
+                <a class="text-slate-600 hover:text-red-600 transition-colors font-sans antialiased tracking-tight whitespace-nowrap"
+                    href="../index.html">Home</a>
+                <a class="text-slate-600 hover:text-red-600 transition-colors font-sans antialiased tracking-tight whitespace-nowrap"
+                    href="../index.html#services">Captive Lifecycle Phases</a>
+                <a class="text-slate-600 hover:text-red-600 transition-colors font-sans antialiased tracking-tight whitespace-nowrap"
+                    href="../captive-advantages.html">Captive Advantages</a>
+                <div class="relative group">
+                    <a class="text-red-700 font-semibold border-b-2 border-red-700 pb-1 font-sans antialiased tracking-tight cursor-pointer flex items-center gap-1 whitespace-nowrap"
+                        href="../domiciles.html">Domiciles <span class="material-symbols-outlined text-sm">expand_more</span></a>
+                    <div class="absolute top-full left-0 pt-2 hidden group-hover:block z-50">
+                        <div class="bg-white rounded-xl shadow-lg border border-slate-200 py-2 min-w-[240px] max-h-[400px] overflow-y-auto">
+                            <div class="px-4 py-1.5 text-[0.65rem] font-bold uppercase tracking-widest text-red-700">Canadian</div>
+                            <a class="block px-5 py-2 text-sm text-slate-600 hover:text-red-600 hover:bg-slate-50 transition-colors"
+                                href="../domiciles/british-columbia.html">British Columbia</a>
+                            <a class="block px-5 py-2 text-sm text-slate-600 hover:text-red-600 hover:bg-slate-50 transition-colors"
+                                href="../domiciles/alberta.html">Alberta</a>
+                            <div class="border-t border-slate-100 my-1"></div>
+                            <a class="block px-5 py-2.5 text-sm text-red-700 font-semibold hover:bg-red-50 transition-colors flex items-center gap-1"
+                                href="../domiciles.html">Browse All 86 Domiciles <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+                        </div>
+                    </div>
+                </div>
+                <a class="text-slate-600 hover:text-red-600 transition-colors font-sans antialiased tracking-tight whitespace-nowrap"
+                    href="../service-providers.html">Service Providers</a>
+                <a class="text-slate-600 hover:text-red-600 transition-colors font-sans antialiased tracking-tight whitespace-nowrap"
+                    href="../index.html#news">Captive News</a>
+            </div>
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="../domiciles.html"
+                    class="lg:hidden inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-red-700 text-white hover:bg-red-100 transition-colors whitespace-nowrap">
+                    <span class="material-symbols-outlined text-sm">public</span>
+                    Domiciles
+                </a>
+                <a href="../index.html#contact"
+                    class="hidden sm:inline-flex bg-primary text-on-primary px-4 md:px-6 py-2 rounded-xl text-sm md:text-base font-semibold hover:opacity-90 transition-all whitespace-nowrap">
+                    Contact Us
+                </a>
+                <button type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+                    onclick="const m=document.getElementById('mobile-nav-menu'); const icon=this.querySelector('.material-symbols-outlined'); const open=m.classList.toggle('hidden'); this.setAttribute('aria-expanded', !open); icon.textContent = open ? 'menu' : 'close';"
+                    class="lg:hidden inline-flex items-center justify-center p-2 rounded-xl text-slate-700 hover:text-red-700 hover:bg-slate-100 transition-colors focus:outline-none">
+                    <span class="material-symbols-outlined text-2xl">menu</span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-nav-menu" class="hidden lg:hidden border-t border-slate-200/80 bg-white/95 backdrop-blur-xl shadow-xl max-h-[calc(100vh-4rem)] overflow-y-auto">
+            <div class="max-w-7xl mx-auto px-6 py-5 space-y-2">
+                <div class="p-3.5 rounded-xl bg-red-50/70 border border-red-200/70 mb-3">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-[0.7rem] font-bold uppercase tracking-widest text-red-700 flex items-center gap-1">
+                            <span class="material-symbols-outlined text-sm">public</span> Featured Domiciles
+                        </span>
+                        <a href="../domiciles.html" class="text-xs font-bold text-red-700 hover:underline flex items-center gap-0.5">
+                            View All 86 <span class="material-symbols-outlined text-xs">arrow_forward</span>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2">
+                        <a href="../domiciles/british-columbia.html" class="bg-white px-3 py-2 rounded-lg text-xs font-semibold text-slate-800 hover:text-red-700 border border-slate-200/80 flex items-center justify-between">
+                            <span>British Columbia</span>
+                            <span class="material-symbols-outlined text-xs text-red-700">chevron_right</span>
+                        </a>
+                        <a href="../domiciles/alberta.html" class="bg-white px-3 py-2 rounded-lg text-xs font-semibold text-slate-800 hover:text-red-700 border border-slate-200/80 flex items-center justify-between">
+                            <span>Alberta</span>
+                            <span class="material-symbols-outlined text-xs text-red-700">chevron_right</span>
+                        </a>
+                    </div>
+                    <a href="../domiciles.html" class="mt-2 w-full bg-red-700 text-white py-2.5 px-4 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5 shadow-sm hover:opacity-95 transition-opacity">
+                        Browse All 86 Global Domiciles <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </div>
+                <a href="../index.html" onclick="document.getElementById('mobile-nav-menu').classList.add('hidden')"
+                    class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-red-700 transition-colors">
+                    Home
+                </a>
+                <a href="../index.html#services" onclick="document.getElementById('mobile-nav-menu').classList.add('hidden')"
+                    class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-red-700 transition-colors">
+                    Captive Lifecycle Phases
+                </a>
+                <a href="../captive-advantages.html" onclick="document.getElementById('mobile-nav-menu').classList.add('hidden')"
+                    class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-red-700 transition-colors">
+                    Captive Advantages
+                </a>
+                <a href="../service-providers.html" onclick="document.getElementById('mobile-nav-menu').classList.add('hidden')"
+                    class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-red-700 transition-colors">
+                    Service Providers
+                </a>
+                <a href="../index.html#news" onclick="document.getElementById('mobile-nav-menu').classList.add('hidden')"
+                    class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-red-700 transition-colors">
+                    Captive News
+                </a>
+                <div class="pt-2 border-t border-slate-100">
+                    <a href="../index.html#contact" onclick="document.getElementById('mobile-nav-menu').classList.add('hidden')"
+                        class="w-full bg-primary text-on-primary py-3 px-6 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-all">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-24">
+        <!-- Hero -->
+        <section class="relative py-14 md:py-20 bg-surface overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-wrap items-center gap-2.5 mb-5 text-sm">
+                    <a href="../domiciles.html" class="text-secondary hover:text-primary transition-colors inline-flex items-center gap-1">
+                        <span class="material-symbols-outlined text-sm">arrow_back</span> Domiciles &amp; Tools
+                    </a>
+                    <span class="text-outline-variant">/</span>
+                    <span class="text-on-surface font-medium">10% Federal Excise Tax Calculator</span>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3 mb-5">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold uppercase tracking-wider bg-inverse-surface text-inverse-on-surface">
+                        <span class="material-symbols-outlined text-sm">calculate</span>
+                        Interactive Modeling Tool &bull; Free &amp; Ungated
+                    </span>
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold uppercase tracking-wider border bg-red-50 text-red-700 border-red-200">
+                        Part I &bull; Excise Tax Act (Canada)
+                    </span>
+                </div>
+
+                <h1 class="text-4xl md:text-5xl font-headline font-extrabold tracking-tight text-on-surface leading-[1.1] mb-5 max-w-4xl">
+                    Canadian <span class="text-primary">10% Federal Excise Tax</span> &amp; Onshore vs. Offshore Calculator
+                </h1>
+                <div class="horizon-line mb-6"></div>
+                <p class="text-lg text-secondary max-w-3xl leading-relaxed">
+                    Model the annual and multi-year tax and fronting friction of placing Canadian-situs commercial risks into an unlicensed offshore insurer versus a fronted offshore captive or a licensed onshore Canadian captive (British Columbia or Alberta).
+                </p>
+            </div>
+            <div class="absolute top-0 right-0 w-1/3 h-full bg-surface-container-low -z-10 opacity-50"></div>
+        </section>
+
+        <!-- Calculator Workspace -->
+        <section class="py-12 md:py-16 bg-surface-container-low border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6 space-y-8">
+                <!-- Inputs Card -->
+                <div class="bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/15 overflow-hidden">
+                    <div class="bg-inverse-surface text-inverse-on-surface px-6 md:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
+                        <div class="text-sm font-bold tracking-tight flex items-center gap-2">
+                            <span class="material-symbols-outlined text-base text-primary-fixed-dim">tune</span>
+                            Model Parameters
+                        </div>
+                        <div class="inline-flex items-center gap-1.5 bg-white/10 p-1 rounded-xl" role="group" aria-label="Projection horizon">
+                            <button type="button" data-horizon="1" class="horizon-btn px-3 py-1 rounded-lg text-xs font-bold text-white/80 hover:text-white transition-all">1-Year</button>
+                            <button type="button" data-horizon="3" class="horizon-btn px-3 py-1 rounded-lg text-xs font-bold text-white/80 hover:text-white transition-all">3-Year</button>
+                            <button type="button" data-horizon="5" class="horizon-btn px-3 py-1 rounded-lg text-xs font-bold bg-primary text-on-primary shadow-sm transition-all">5-Year</button>
+                        </div>
+                    </div>
+
+                    <div class="p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+                        <!-- Premium Slider + Input -->
+                        <div class="lg:col-span-5 space-y-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <label for="calc-premium-input" class="text-xs font-label font-bold uppercase tracking-wider text-on-surface">
+                                    Annual Commercial Premium (CAD)
+                                </label>
+                                <span id="calc-premium-display" class="text-base font-extrabold text-primary">CAD $1,500,000</span>
+                            </div>
+                            <input id="calc-premium-slider" type="range" min="250000" max="10000000" step="50000" value="1500000"
+                                class="w-full accent-[#b41d25] cursor-pointer" aria-label="Annual commercial premium slider" />
+                            <div class="flex justify-between text-[11px] text-secondary font-medium">
+                                <span>$250K</span>
+                                <span>$2.5M</span>
+                                <span>$5M</span>
+                                <span>$10M</span>
+                            </div>
+                            <div class="relative pt-1">
+                                <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-xs font-bold text-secondary pt-1">CAD $</span>
+                                <input id="calc-premium-input" type="number" min="50000" max="50000000" step="25000" value="1500000"
+                                    class="w-full pl-16 pr-4 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm font-semibold text-on-surface focus:border-primary focus:ring-1 focus:ring-primary" />
+                            </div>
+                        </div>
+
+                        <!-- Province & Provincial Premium Tax Override -->
+                        <div class="lg:col-span-4 space-y-3">
+                            <label for="calc-province" class="block text-xs font-label font-bold uppercase tracking-wider text-on-surface">
+                                Province of Risk
+                            </label>
+                            <select id="calc-province"
+                                class="w-full px-3.5 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm font-medium text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                                <option value="bc" data-rate="4.0">British Columbia (4.0% general / 4.4% property)</option>
+                                <option value="ab" data-rate="4.0">Alberta (4.0% P&amp;C / 3.0% life &amp; A&amp;S)</option>
+                                <option value="on" data-rate="3.0">Ontario (3.0% illustrative P&amp;C)</option>
+                                <option value="qc" data-rate="3.48">Quebec (3.48% illustrative P&amp;C)</option>
+                                <option value="other" data-rate="3.5">Other / Multi-Province (3.5% illustrative)</option>
+                            </select>
+                            <div class="flex items-center justify-between gap-3 pt-1">
+                                <label for="calc-prov-tax" class="text-xs font-medium text-secondary">Provincial Premium Tax Rate (%)</label>
+                                <div class="relative w-28">
+                                    <input id="calc-prov-tax" type="number" min="0" max="15" step="0.1" value="4.0"
+                                        class="w-full pl-3 pr-7 py-1.5 rounded-lg border border-outline-variant/30 bg-surface text-sm font-semibold text-on-surface text-right focus:border-primary focus:ring-1 focus:ring-primary" />
+                                    <span class="absolute right-2.5 top-1/2 -translate-y-1/2 text-xs text-secondary font-bold">%</span>
+                                </div>
+                            </div>
+                            <p class="text-[11px] text-secondary leading-snug">Editable override so CFOs can match exact statutory rates by line of business.</p>
+                        </div>
+
+                        <!-- Fronting Fee Override -->
+                        <div class="lg:col-span-3 space-y-3">
+                            <label for="calc-fronting-fee" class="block text-xs font-label font-bold uppercase tracking-wider text-on-surface">
+                                Fronting Carrier Fee (%)
+                            </label>
+                            <div class="relative">
+                                <input id="calc-fronting-fee" type="number" min="0" max="20" step="0.5" value="7.0"
+                                    class="w-full pl-4 pr-8 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm font-semibold text-on-surface focus:border-primary focus:ring-1 focus:ring-primary" />
+                                <span class="absolute right-3.5 top-1/2 -translate-y-1/2 text-xs text-secondary font-bold">%</span>
+                            </div>
+                            <p class="text-[11px] text-secondary leading-relaxed">
+                                Illustrative fronting fee (typically 5%–10% of ceded premium) used in the Fronted Offshore column. Does not include letter-of-credit (LOC) or collateral fees.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Savings Highlight Strip -->
+                <div class="bg-inverse-surface text-inverse-on-surface rounded-2xl p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-sm">
+                    <div>
+                        <div class="text-xs font-label uppercase tracking-widest text-emerald-300 font-semibold mb-1">
+                            Potential <span class="horizon-label">5-Year</span> Savings Avoiding 10% Federal Excise Tax
+                        </div>
+                        <div class="text-3xl md:text-4xl font-headline font-extrabold text-white" id="calc-savings-headline">CAD $750,000</div>
+                        <p class="text-xs sm:text-sm text-secondary-fixed-dim mt-1.5" id="calc-savings-subtext">
+                            Direct 10% federal excise tax avoided over 5 years by placing Canadian risks into a licensed onshore captive instead of an unlicensed direct offshore placement.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap gap-3 shrink-0">
+                        <a id="calc-project-brief-cta" href="../index.html#project-brief"
+                            class="bg-primary text-on-primary px-6 py-3.5 rounded-xl font-bold text-sm hover:opacity-90 transition-all inline-flex items-center gap-2 shadow-sm">
+                            <span>Model This in a Feasibility Study</span>
+                            <span class="material-symbols-outlined text-base">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3 Side-by-Side Structure Cards -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Card 1: Onshore Licensed Canadian Captive -->
+                    <div class="bg-surface-container-lowest rounded-2xl border-2 border-emerald-500/40 shadow-sm p-6 md:p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold uppercase tracking-wider bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                    Lowest Tax / Fronting Friction
+                                </span>
+                                <span class="text-xs font-bold text-emerald-700" id="onshore-eff-rate">4.0%</span>
+                            </div>
+                            <h2 class="text-xl font-headline font-bold text-on-surface mb-1">Onshore Licensed Captive</h2>
+                            <p class="text-xs text-secondary mb-5">Licensed domestically in British Columbia or Alberta.</p>
+
+                            <div class="grid grid-cols-2 gap-3 p-4 rounded-xl bg-surface-container-low mb-5">
+                                <div>
+                                    <div class="text-[10px] font-label uppercase tracking-wider text-secondary">Annual Friction</div>
+                                    <div class="text-lg font-extrabold text-on-surface mt-0.5" id="onshore-annual">$60,000</div>
+                                </div>
+                                <div>
+                                    <div class="text-[10px] font-label uppercase tracking-wider text-secondary"><span class="horizon-label">5-Year</span> Total</div>
+                                    <div class="text-lg font-extrabold text-emerald-700 mt-0.5" id="onshore-total">$300,000</div>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2.5 text-sm border-t border-outline-variant/15 pt-4">
+                                <div class="flex justify-between">
+                                    <span class="text-secondary">10% Federal Excise Tax</span>
+                                    <span class="font-bold text-emerald-700">$0 (Exempt)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-secondary">Provincial Premium Tax</span>
+                                    <span class="font-semibold text-on-surface" id="onshore-ptax">$60,000/yr</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-secondary">Fronting Carrier Fee</span>
+                                    <span class="font-semibold text-on-surface">$0 (Direct)</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-outline-variant/15">
+                            <a href="../compare/bc-vs-alberta.html" class="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1">
+                                Compare BC vs. Alberta Onshore <span class="material-symbols-outlined text-xs">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Fronted Offshore Captive -->
+                    <div class="bg-surface-container-lowest rounded-2xl border border-outline-variant/20 shadow-sm p-6 md:p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold uppercase tracking-wider bg-blue-50 text-blue-700 border border-blue-200">
+                                    Licensed Front + Reinsurance
+                                </span>
+                                <span class="text-xs font-bold text-blue-700" id="fronted-eff-rate">11.0%</span>
+                            </div>
+                            <h2 class="text-xl font-headline font-bold text-on-surface mb-1">Fronted Offshore Captive</h2>
+                            <p class="text-xs text-secondary mb-5">Licensed Canadian insurer fronts the policy and cedes risk to an offshore captive.</p>
+
+                            <div class="grid grid-cols-2 gap-3 p-4 rounded-xl bg-surface-container-low mb-5">
+                                <div>
+                                    <div class="text-[10px] font-label uppercase tracking-wider text-secondary">Annual Friction</div>
+                                    <div class="text-lg font-extrabold text-on-surface mt-0.5" id="fronted-annual">$165,000</div>
+                                </div>
+                                <div>
+                                    <div class="text-[10px] font-label uppercase tracking-wider text-secondary"><span class="horizon-label">5-Year</span> Total</div>
+                                    <div class="text-lg font-extrabold text-on-surface mt-0.5" id="fronted-total">$825,000</div>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2.5 text-sm border-t border-outline-variant/15 pt-4">
+                                <div class="flex justify-between">
+                                    <span class="text-secondary">10% Federal Excise Tax</span>
+                                    <span class="font-bold text-emerald-700">$0 (Avoided)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-secondary">Provincial Premium Tax</span>
+                                    <span class="font-semibold text-on-surface" id="fronted-ptax">$60,000/yr</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-secondary">Fronting Fee (<span id="fronted-fee-pct">7.0</span>%)</span>
+                                    <span class="font-semibold text-on-surface" id="fronted-fee-amt">$105,000/yr</span>
+                                </div>
+                            </div>
+                            <p class="text-[11px] text-secondary mt-3 leading-snug">Note: Fronting carriers typically also require collateral (LOC or trust), adding bank fees not modeled above.</p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-outline-variant/15">
+                            <a href="../compare/alberta-vs-barbados.html" class="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1">
+                                Compare Alberta vs. Barbados <span class="material-symbols-outlined text-xs">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Unlicensed Direct Offshore Placement -->
+                    <div class="bg-surface-container-lowest rounded-2xl border border-red-200 shadow-sm p-6 md:p-7 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold uppercase tracking-wider bg-red-50 text-red-700 border border-red-200">
+                                    10% Excise Tax Exposure
+                                </span>
+                                <span class="text-xs font-bold text-primary" id="offshore-eff-rate">14.0%</span>
+                            </div>
+                            <h2 class="text-xl font-headline font-bold text-on-surface mb-1">Unlicensed Direct Offshore</h2>
+                            <p class="text-xs text-secondary mb-5">Direct placement with a non-Canadian insurer not licensed in Canada.</p>
+
+                            <div class="grid grid-cols-2 gap-3 p-4 rounded-xl bg-red-50/60 border border-red-100 mb-5">
+                                <div>
+                                    <div class="text-[10px] font-label uppercase tracking-wider text-secondary">Annual Friction</div>
+                                    <div class="text-lg font-extrabold text-primary mt-0.5" id="offshore-annual">$210,000</div>
+                                </div>
+                                <div>
+                                    <div class="text-[10px] font-label uppercase tracking-wider text-secondary"><span class="horizon-label">5-Year</span> Total</div>
+                                    <div class="text-lg font-extrabold text-primary mt-0.5" id="offshore-total">$1,050,000</div>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2.5 text-sm border-t border-outline-variant/15 pt-4">
+                                <div class="flex justify-between">
+                                    <span class="text-secondary">10% Federal Excise Tax</span>
+                                    <span class="font-bold text-primary" id="offshore-excise">$150,000/yr</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-secondary">Provincial / Unlicensed Tax</span>
+                                    <span class="font-semibold text-on-surface" id="offshore-ptax">$60,000/yr</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-secondary">Fronting Carrier Fee</span>
+                                    <span class="font-semibold text-on-surface">$0</span>
+                                </div>
+                            </div>
+                            <p class="text-[11px] text-secondary mt-3 leading-snug">Several Canadian provinces also impose elevated provincial unlicensed insurance taxes (which may exceed standard licensed rates) unless an exemption applies.</p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-outline-variant/15">
+                            <a href="capital-estimator.html" class="text-xs font-bold text-primary hover:underline inline-flex items-center gap-1">
+                                Compare Statutory Capital &amp; Fees <span class="material-symbols-outlined text-xs">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Legal / Tax Disclaimer -->
+                <div class="bg-amber-50 border border-amber-200 text-amber-950 rounded-2xl p-6 text-xs sm:text-sm leading-relaxed">
+                    <div class="font-bold mb-1 flex items-center gap-1.5">
+                        <span class="material-symbols-outlined text-base">gavel</span>
+                        Illustrative Modeling Estimate &amp; Canadian Tax Disclaimer
+                    </div>
+                    <p>
+                        This calculator provides illustrative estimates for preliminary feasibility planning only and does not constitute legal, tax, or actuarial advice. Under <strong>Part I of the Excise Tax Act (Canada)</strong>, a 10% federal excise tax generally applies to net premiums paid for insurance placed with an insurer not authorized under Canadian federal or provincial law (unless a statutory exemption applies, such as coverage unavailable in Canada or certain marine/nuclear classes). Provincial unlicensed insurance taxes, corporate income tax, Foreign Accrual Property Income (FAPI) rules, and fronting collateral terms vary significantly by province and corporate structure. Confirm all tax and licensing conclusions with qualified Canadian tax and insurance counsel.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Next Steps CTA -->
+        <section class="py-16 bg-surface border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <a href="../compare/bc-vs-alberta.html" class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-center justify-between gap-3 group">
+                        <div>
+                            <div class="text-[10px] font-label uppercase tracking-widest text-primary font-bold mb-1">Onshore Comparison</div>
+                            <div class="font-bold text-on-surface group-hover:text-primary transition-colors">British Columbia vs. Alberta</div>
+                        </div>
+                        <span class="material-symbols-outlined text-secondary group-hover:text-primary">arrow_forward</span>
+                    </a>
+                    <a href="../compare/alberta-vs-barbados.html" class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-center justify-between gap-3 group">
+                        <div>
+                            <div class="text-[10px] font-label uppercase tracking-widest text-primary font-bold mb-1">Onshore vs. Offshore</div>
+                            <div class="font-bold text-on-surface group-hover:text-primary transition-colors">Alberta vs. Barbados</div>
+                        </div>
+                        <span class="material-symbols-outlined text-secondary group-hover:text-primary">arrow_forward</span>
+                    </a>
+                    <a href="capital-estimator.html" class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-center justify-between gap-3 group">
+                        <div>
+                            <div class="text-[10px] font-label uppercase tracking-widest text-primary font-bold mb-1">Companion Tool</div>
+                            <div class="font-bold text-on-surface group-hover:text-primary transition-colors">Global Captive Capital &amp; Fee Estimator</div>
+                        </div>
+                        <span class="material-symbols-outlined text-secondary group-hover:text-primary">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="w-full border-t border-slate-200 bg-slate-50">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto px-8 py-16">
+            <div class="md:col-span-1">
+                <div class="text-xl font-black text-slate-900 mb-6">CanadianCaptive.com</div>
+                <p class="text-slate-500 text-sm leading-relaxed">
+                    Setting the standard for excellence in Canadian captive insurance consultancy. Experts in risk
+                    sovereignty and financial stability.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 mb-6">Services</h4>
+                <ul class="space-y-4">
+                    <li><a class="text-slate-500 hover:text-red-600 transition-colors text-sm"
+                            href="../feasibility-studies.html">Feasibility Studies</a></li>
+                    <li><a class="text-slate-500 hover:text-red-600 transition-colors text-sm"
+                            href="../formation-structuring.html">Formation &amp; Structuring</a></li>
+                    <li><a class="text-slate-500 hover:text-red-600 transition-colors text-sm"
+                            href="../captive-management.html">Captive Management</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-slate-900 mb-6">Legal</h4>
+                <ul class="space-y-4">
+                    <li><a class="text-slate-500 hover:text-red-600 transition-colors text-sm"
+                            href="../privacy-policy.html">Privacy Policy</a></li>
+                    <li><a class="text-slate-500 hover:text-red-600 transition-colors text-sm"
+                            href="../terms-of-service.html">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-8 py-8 border-t border-slate-200 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p class="text-slate-500 text-xs opacity-80">&copy; 2026 CanadianCaptive.com. All rights
+                reserved. Powered by <a href="https://kevinday.ai" target="_blank" rel="noopener noreferrer" class="text-red-700 hover:underline">kevinday.ai</a></p>
+            <div class="flex items-center gap-4">
+                <a href="https://x.com/canadiancaptive" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-slate-700 transition-colors" aria-label="X (Twitter)">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                </a>
+                <a href="https://www.facebook.com/canadiancaptive" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-slate-700 transition-colors" aria-label="Facebook">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/company/canadian-captive" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-slate-700 transition-colors" aria-label="LinkedIn">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    (function () {
+        var sliderEl = document.getElementById('calc-premium-slider');
+        var inputEl = document.getElementById('calc-premium-input');
+        var displayEl = document.getElementById('calc-premium-display');
+        var provinceEl = document.getElementById('calc-province');
+        var provTaxEl = document.getElementById('calc-prov-tax');
+        var frontingEl = document.getElementById('calc-fronting-fee');
+        var horizonBtns = Array.prototype.slice.call(document.querySelectorAll('.horizon-btn'));
+        var briefCta = document.getElementById('calc-project-brief-cta');
+
+        var years = 5;
+
+        function fmtCad(n) {
+            return '$' + Math.round(n).toLocaleString('en-CA');
+        }
+
+        function updateHorizonButtons() {
+            horizonBtns.forEach(function (btn) {
+                var active = Number(btn.getAttribute('data-horizon')) === years;
+                if (active) {
+                    btn.className = 'horizon-btn px-3 py-1 rounded-lg text-xs font-bold bg-primary text-on-primary shadow-sm transition-all';
+                } else {
+                    btn.className = 'horizon-btn px-3 py-1 rounded-lg text-xs font-bold text-white/80 hover:text-white transition-all';
+                }
+            });
+            document.querySelectorAll('.horizon-label').forEach(function (el) {
+                el.textContent = years + '-Year';
+            });
+        }
+
+        function syncUrl(premium, prov, ptax, fronting) {
+            try {
+                var p = new URLSearchParams();
+                p.set('premium', String(Math.round(premium)));
+                p.set('province', prov);
+                p.set('ptax', String(ptax));
+                p.set('fronting', String(fronting));
+                p.set('years', String(years));
+                window.history.replaceState(null, '', window.location.pathname + '?' + p.toString());
+            } catch (e) {}
+        }
+
+        function recalc(shouldSyncUrl) {
+            var premium = Math.max(0, Number(inputEl.value) || 0);
+            var provTaxPct = Math.max(0, Math.min(25, Number(provTaxEl.value) || 0));
+            var frontingPct = Math.max(0, Math.min(30, Number(frontingEl.value) || 0));
+
+            displayEl.textContent = 'CAD ' + fmtCad(premium);
+
+            var provTaxAmt = premium * (provTaxPct / 100);
+            var frontingAmt = premium * (frontingPct / 100);
+            var exciseAmt = premium * 0.10;
+
+            var onshoreAnnual = provTaxAmt;
+            var frontedAnnual = provTaxAmt + frontingAmt;
+            var offshoreAnnual = exciseAmt + provTaxAmt;
+
+            var onshoreTotal = onshoreAnnual * years;
+            var frontedTotal = frontedAnnual * years;
+            var offshoreTotal = offshoreAnnual * years;
+            var exciseSavedTotal = exciseAmt * years;
+
+            document.getElementById('onshore-annual').textContent = fmtCad(onshoreAnnual);
+            document.getElementById('onshore-total').textContent = fmtCad(onshoreTotal);
+            document.getElementById('onshore-ptax').textContent = fmtCad(provTaxAmt) + '/yr';
+            document.getElementById('onshore-eff-rate').textContent = provTaxPct.toFixed(1) + '%';
+
+            document.getElementById('fronted-annual').textContent = fmtCad(frontedAnnual);
+            document.getElementById('fronted-total').textContent = fmtCad(frontedTotal);
+            document.getElementById('fronted-ptax').textContent = fmtCad(provTaxAmt) + '/yr';
+            document.getElementById('fronted-fee-pct').textContent = frontingPct.toFixed(1);
+            document.getElementById('fronted-fee-amt').textContent = fmtCad(frontingAmt) + '/yr';
+            document.getElementById('fronted-eff-rate').textContent = (provTaxPct + frontingPct).toFixed(1) + '%';
+
+            document.getElementById('offshore-annual').textContent = fmtCad(offshoreAnnual);
+            document.getElementById('offshore-total').textContent = fmtCad(offshoreTotal);
+            document.getElementById('offshore-excise').textContent = fmtCad(exciseAmt) + '/yr';
+            document.getElementById('offshore-ptax').textContent = fmtCad(provTaxAmt) + '/yr';
+            document.getElementById('offshore-eff-rate').textContent = (10 + provTaxPct).toFixed(1) + '%';
+
+            document.getElementById('calc-savings-headline').textContent = 'CAD ' + fmtCad(exciseSavedTotal);
+            document.getElementById('calc-savings-subtext').textContent =
+                'Direct 10% federal excise tax avoided over ' + years + (years === 1 ? ' year' : ' years') +
+                ' on ' + fmtCad(premium) + ' annual premium (vs. ' + fmtCad(frontedAnnual - onshoreAnnual) + '/yr in modeled fronting fees).';
+
+            if (briefCta) {
+                briefCta.href = '../index.html?modeled_premium=' + Math.round(premium) + '#project-brief';
+            }
+
+            if (shouldSyncUrl) {
+                syncUrl(premium, provinceEl.value, provTaxPct, frontingPct);
+            }
+        }
+
+        // Load initial URL params if bookmarked
+        try {
+            var q = new URLSearchParams(window.location.search);
+            if (q.get('premium')) {
+                var premVal = Number(q.get('premium'));
+                if (premVal >= 50000) {
+                    inputEl.value = premVal;
+                    sliderEl.value = Math.min(10000000, Math.max(250000, premVal));
+                }
+            }
+            if (q.get('province') && provinceEl.querySelector('option[value="' + q.get('province') + '"]')) {
+                provinceEl.value = q.get('province');
+            }
+            if (q.get('ptax') !== null && q.get('ptax') !== '') {
+                provTaxEl.value = Number(q.get('ptax'));
+            }
+            if (q.get('fronting') !== null && q.get('fronting') !== '') {
+                frontingEl.value = Number(q.get('fronting'));
+            }
+            if (q.get('years') && [1, 3, 5].indexOf(Number(q.get('years'))) !== -1) {
+                years = Number(q.get('years'));
+            }
+        } catch (e) {}
+
+        sliderEl.addEventListener('input', function () {
+            inputEl.value = sliderEl.value;
+            recalc(true);
+        });
+        inputEl.addEventListener('input', function () {
+            var v = Number(inputEl.value) || 0;
+            sliderEl.value = Math.min(10000000, Math.max(250000, v));
+            recalc(true);
+        });
+        provinceEl.addEventListener('change', function () {
+            var opt = provinceEl.options[provinceEl.selectedIndex];
+            if (opt && opt.getAttribute('data-rate')) {
+                provTaxEl.value = opt.getAttribute('data-rate');
+            }
+            recalc(true);
+        });
+        provTaxEl.addEventListener('input', function () { recalc(true); });
+        frontingEl.addEventListener('input', function () { recalc(true); });
+        horizonBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                years = Number(btn.getAttribute('data-horizon')) || 5;
+                updateHorizonButtons();
+                recalc(true);
+            });
+        });
+
+        updateHorizonButtons();
+        recalc(false);
+    })();
+    </script>
+</body>
+</html>

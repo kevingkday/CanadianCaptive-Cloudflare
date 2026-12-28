@@ -16,7 +16,7 @@ const compareFiles = COMPARISONS.map(c => `${c.slug}.html`);
 const errors = [];
 
 function checkHtmlLinks(filePath) {
-    const html = fs.readFileSync(filePath, 'utf8');
+    const html = fs.readFileSync(filePath, 'utf8').replace(/<script\b[\s\S]*?<\/script>/gi, '');
     const dir = path.dirname(filePath);
     const hrefRegex = /href="([^"]+)"/g;
     let m;
@@ -288,10 +288,59 @@ if (!fs.existsSync(spDir)) {
     }
 }
 
+// 5c. Verify /calculators/*.html interactive tools
+const calcFiles = ['excise-tax-calculator.html', 'capital-estimator.html'];
+for (const f of calcFiles) {
+    const fp = path.join(ROOT, 'calculators', f);
+    if (!fs.existsSync(fp)) {
+        errors.push(`Missing calculator page: calculators/${f}`);
+        continue;
+    }
+    const html = fs.readFileSync(fp, 'utf8');
+    if (!html.includes(`rel="canonical" href="https://canadiancaptive.com/calculators/${f}"`)) {
+        errors.push(`Missing apex canonical in calculators/${f}`);
+    }
+    if (!html.includes('property="og:title"') || !html.includes('name="twitter:card"')) {
+        errors.push(`Missing OG/X in calculators/${f}`);
+    }
+    const m = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    if (!m) {
+        errors.push(`Missing JSON-LD in calculators/${f}`);
+    } else {
+        try {
+            const parsed = JSON.parse(m[1]);
+            const graph = parsed['@graph'] || [parsed];
+            const app = graph.find(n => n['@type'] === 'WebApplication');
+            const bc = graph.find(n => n['@type'] === 'BreadcrumbList');
+            if (!app || !app.dateModified) errors.push(`Missing WebApplication JSON-LD or dateModified in calculators/${f}`);
+            if (!bc) errors.push(`Missing BreadcrumbList JSON-LD in calculators/${f}`);
+        } catch (e) {
+            errors.push(`Invalid JSON-LD in calculators/${f}: ${e.message}`);
+        }
+    }
+    const inlineScripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)];
+    const calcScript = inlineScripts.find(s => s[1].includes('function ') && !s[1].includes('gtag('));
+    if (!calcScript) {
+        errors.push(`Missing inline calculator script in calculators/${f}`);
+    } else {
+        try {
+            new Function(calcScript[1]);
+        } catch (e) {
+            errors.push(`Syntax error in calculators/${f} inline script: ${e.message}`);
+        }
+    }
+    checkHtmlLinks(fp);
+}
+
 // 6. Verify sitemap.xml
 const sitemap = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
 if (!sitemap.includes(`https://canadiancaptive.com/${auditFile}`)) {
     errors.push(`sitemap.xml missing ${auditFile}`);
+}
+for (const f of calcFiles) {
+    if (!sitemap.includes(`https://canadiancaptive.com/calculators/${f}`)) {
+        errors.push(`sitemap.xml missing calculators/${f}`);
+    }
 }
 for (const f of compareFiles) {
     if (!sitemap.includes(`https://canadiancaptive.com/compare/${f}`)) {
@@ -304,7 +353,7 @@ for (const f of spDomicileFiles) {
     }
 }
 
-console.log(`Checked ${domiciles.length} domicile pages, ${compareFiles.length} comparison pages, ${spDomicileFiles.length} domicile provider pages, 1 audit report, domiciles.html (${rowMatches.length} static screener rows), service-providers.html, and sitemap.xml.`);
+console.log(`Checked ${domiciles.length} domicile pages, ${compareFiles.length} comparison pages, ${spDomicileFiles.length} domicile provider pages, ${calcFiles.length} calculators, 1 audit report, domiciles.html (${rowMatches.length} static screener rows), service-providers.html, and sitemap.xml.`);
 console.log(`Verification errors: ${errors.length}`);
 if (errors.length > 0) {
     console.error(errors.join('\n'));

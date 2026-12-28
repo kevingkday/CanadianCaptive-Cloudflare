@@ -28,6 +28,10 @@ const {
     AUDIT_REPORT_FILENAME,
     generateAuditReport
 } = require('./generate-audit-report');
+const {
+    CALCULATOR_PAGES,
+    generateCalculators
+} = require('./generate-calculators');
 
 const ROOT = path.join(__dirname, '..');
 const DATA_FILE = path.join(ROOT, 'data', 'domiciles.json');
@@ -1630,6 +1634,47 @@ ${buildNav('', 'domiciles', totalCount)}
             </div>
         </section>
 
+        <!-- Tools & Calculators -->
+        <section id="tools-calculators" class="py-12 bg-surface-container-low border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+                    <div>
+                        <span class="text-primary font-label text-xs tracking-widest uppercase block mb-1">Free Interactive Modeling</span>
+                        <h2 class="text-2xl font-headline font-bold text-on-surface">Tools &amp; Calculators</h2>
+                    </div>
+                    <p class="text-xs text-secondary">Ungated, zero-signup modeling tools powered by verified regulatory data</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <a href="calculators/excise-tax-calculator.html"
+                        class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-start justify-between gap-4 group">
+                        <div class="flex items-start gap-3.5">
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-red-50 text-red-700 border border-red-200 shrink-0 mt-0.5">
+                                <span class="material-symbols-outlined text-xl">calculate</span>
+                            </span>
+                            <div>
+                                <div class="font-bold text-base text-on-surface group-hover:text-primary transition-colors">Canadian 10% Federal Excise Tax Calculator</div>
+                                <p class="text-xs text-secondary mt-1 leading-relaxed">Model direct unlicensed offshore placement vs. fronted offshore and onshore BC/Alberta licensed captives over 1, 3, and 5 years.</p>
+                            </div>
+                        </div>
+                        <span class="material-symbols-outlined text-secondary group-hover:text-primary group-hover:translate-x-0.5 transition-all shrink-0">arrow_forward</span>
+                    </a>
+                    <a href="calculators/capital-estimator.html"
+                        class="bg-surface-container-lowest p-6 rounded-2xl border border-outline-variant/15 hover:border-primary/40 hover:shadow-sm transition-all flex items-start justify-between gap-4 group">
+                        <div class="flex items-start gap-3.5">
+                            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-inverse-surface text-emerald-300 shrink-0 mt-0.5">
+                                <span class="material-symbols-outlined text-xl">compare</span>
+                            </span>
+                            <div>
+                                <div class="font-bold text-base text-on-surface group-hover:text-primary transition-colors">Global Captive Capital &amp; Fee Estimator</div>
+                                <p class="text-xs text-secondary mt-1 leading-relaxed">Compare up to 3 global domiciles side-by-side on verified pure-captive capital floors, fees, and licensing timelines with shareable URLs.</p>
+                            </div>
+                        </div>
+                        <span class="material-symbols-outlined text-secondary group-hover:text-primary group-hover:translate-x-0.5 transition-all shrink-0">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
         <!-- Popular Domicile Comparisons -->
         <section id="popular-comparisons" class="py-16 bg-surface border-t border-outline-variant/10">
             <div class="max-w-7xl mx-auto px-6">
@@ -1914,6 +1959,12 @@ function generateSitemap(domiciles) {
         { loc: `${DOMAIN}/`, lastmod: latestVerified, changefreq: 'weekly', priority: '1.0' },
         { loc: `${DOMAIN}/domiciles.html`, lastmod: latestVerified, changefreq: 'weekly', priority: '0.9' },
         { loc: `${DOMAIN}/${AUDIT_REPORT_FILENAME}`, lastmod: latestVerified, changefreq: 'monthly', priority: '0.90' },
+        ...CALCULATOR_PAGES.map(c => ({
+            loc: `${DOMAIN}/calculators/${c.filename}`,
+            lastmod: latestVerified,
+            changefreq: 'monthly',
+            priority: '0.90'
+        })),
         { loc: `${DOMAIN}/captive-management.html`, lastmod: latestVerified, changefreq: 'monthly', priority: '0.8' },
         { loc: `${DOMAIN}/feasibility-studies.html`, lastmod: latestVerified, changefreq: 'monthly', priority: '0.8' },
         { loc: `${DOMAIN}/formation-structuring.html`, lastmod: latestVerified, changefreq: 'monthly', priority: '0.8' },
@@ -1971,10 +2022,10 @@ function generateSitemap(domiciles) {
     ];
 
     const allEntries = [
-        ...staticEntries.slice(0, 3),
+        ...staticEntries.slice(0, 3 + CALCULATOR_PAGES.length),
         ...canadianDomicileEntries,
         ...compareEntries,
-        ...staticEntries.slice(3),
+        ...staticEntries.slice(3 + CALCULATOR_PAGES.length),
         ...serviceProviderDomicileEntries,
         ...otherDomicileEntries,
         ...legalEntries
@@ -2084,8 +2135,9 @@ if (require.main === module) {
     // Generate comparison pages
     const generatedComparisons = generateComparisons(domiciles, SHARED_HELPERS);
 
-    // Generate 2026 Audit Report
+    // Generate 2026 Audit Report & Interactive Calculators
     generateAuditReport(domiciles, SHARED_HELPERS);
+    generateCalculators(domiciles, SHARED_HELPERS);
 
     // Generate directory page
     const directoryPath = path.join(ROOT, 'domiciles.html');
