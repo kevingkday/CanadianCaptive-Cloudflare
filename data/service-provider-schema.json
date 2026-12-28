@@ -65,6 +65,34 @@
       "items": { "type": "string", "format": "uri" }
     },
     "last_verified": { "type": "string", "format": "date" },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "When true, pins the provider to the top of its category on /service-providers.html with a Featured Partner pill."
+    },
+    "sponsor_domiciles": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+      "description": "Domicile slugs (e.g., ['bahamas']) where this firm holds an exclusive Featured Domicile Partner slot."
+    },
+    "logo_url": {
+      "type": ["string", "null"],
+      "description": "Optional relative or absolute logo image URL for Featured Partner cards."
+    },
+    "featured_tagline": {
+      "type": ["string", "null"],
+      "maxLength": 140,
+      "description": "Optional short value proposition (max 140 chars) displayed on Featured Partner cards."
+    },
+    "featured_cta_label": {
+      "type": ["string", "null"],
+      "description": "Optional primary CTA button text for Featured Partner cards (defaults to 'Request Introduction')."
+    },
+    "featured_cta_url": {
+      "type": ["string", "null"],
+      "description": "Optional direct URL or mailto: for the Featured Partner CTA (defaults to website or project brief)."
+    },
     "offices": {
       "type": "object",
       "description": "Optional per-domicile office overrides keyed by exact domicile name (e.g., 'Alberta', 'Bermuda') for local contact details, local license numbers, and featured/sponsored placement.",

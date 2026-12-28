@@ -1186,6 +1186,12 @@ ${relatedComparisonsSection}
                         <span class="material-symbols-outlined text-sm">arrow_forward</span>
                     </a>
                 </div>
+                <div class="mt-3 text-right">
+                    <a href="${pathPrefix}service-providers.html?domicile=${encodeURIComponent(domicile.name)}#submit-provider"
+                        class="text-xs font-semibold text-secondary hover:text-primary transition-colors inline-flex items-center gap-1">
+                        Become the Featured ${escapeTemplateValue(domicile.name)} Partner &rarr;
+                    </a>
+                </div>
             </div>
         </section>
 

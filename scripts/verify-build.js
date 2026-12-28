@@ -247,10 +247,18 @@ if (!fs.existsSync(spPath)) {
         'id="sp-description"',
         'id="sp-sponsorship"',
         "fetch('/api/submit'",
-        'Service Provider Verification'
+        'Service Provider Verification',
+        'id="verified-badge"',
+        'id="badge-domicile-select"',
+        'id="badge-embed-code"',
+        'assets/verified-provider-badge-2026.svg'
     ];
     for (const token of spRequiredTokens) {
         if (!spHtml.includes(token)) errors.push(`service-providers.html missing ${token}`);
+    }
+    const badgeSvgPath = path.join(ROOT, 'assets', 'verified-provider-badge-2026.svg');
+    if (!fs.existsSync(badgeSvgPath)) {
+        errors.push('Missing assets/verified-provider-badge-2026.svg');
     }
     const spScripts = [...spHtml.matchAll(/<script>([\s\S]*?)<\/script>/g)];
     const spFormScript = spScripts.find(m => m[1].includes('provider-submission-form'));

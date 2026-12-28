@@ -76,6 +76,9 @@ function loadProviders() {
         if (!/^\d{4}-\d{2}-\d{2}$/.test(record.last_verified || '')) {
             throw new Error(`${record.slug} needs last_verified YYYY-MM-DD`);
         }
+        if (record.featured_tagline && String(record.featured_tagline).length > 140) {
+            throw new Error(`${record.slug} featured_tagline must be 140 characters or fewer`);
+        }
     });
     return data;
 }
@@ -158,7 +161,76 @@ function linkRow(provider, claimUrl, claimLabel) {
     </div>`;
 }
 
+function isDomicileSponsor(provider, domicileSlug, domicileName) {
+    if (Array.isArray(provider.sponsor_domiciles) && domicileSlug && provider.sponsor_domiciles.includes(domicileSlug)) {
+        return true;
+    }
+    return Boolean(provider.offices && domicileName && provider.offices[domicileName] && provider.offices[domicileName].featured);
+}
+
+function resolveLogoUrl(logoUrl, pathPrefix) {
+    if (!logoUrl) return null;
+    if (/^https?:\/\//i.test(logoUrl) || logoUrl.startsWith('/')) return logoUrl;
+    return `${pathPrefix}${logoUrl}`;
+}
+
+function buildFeaturedSponsorCard(provider, domicileName, pathPrefix) {
+    const view = resolveOfficeView(provider, domicileName);
+    const logoSrc = resolveLogoUrl(view.logo_url, pathPrefix);
+    const tagline = view.featured_tagline || view.description;
+    const ctaLabel = view.featured_cta_label || 'Request Introduction';
+    const ctaUrl = view.featured_cta_url || view.website || `${pathPrefix}index.html#project-brief`;
+    const isExternal = /^https?:\/\//i.test(ctaUrl);
+    const externalAttrs = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
+
+    return `            <div class="rounded-2xl border-2 border-amber-400/90 bg-gradient-to-br from-[#0c1d2a] to-[#1e3040] text-white p-6 md:p-8 shadow-lg mb-8">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                    <div class="space-y-3 max-w-3xl">
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-[11px] font-bold uppercase tracking-wider bg-amber-400/20 text-amber-300 border border-amber-400/50">
+                                <span class="material-symbols-outlined text-sm">workspace_premium</span>
+                                Featured ${escapeHtml(domicileName)} Partner
+                            </span>
+                            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-white/10 text-slate-200 border border-white/15">
+                                ${escapeHtml(view.category)}
+                            </span>
+                            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">
+                                <span class="material-symbols-outlined text-xs">verified</span> Verified ${escapeHtml(view.last_verified)}
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            ${logoSrc ? `<div class="bg-white rounded-xl px-3 py-2 shrink-0 shadow-sm"><img src="${escapeHtml(logoSrc)}" alt="${escapeHtml(view.firm_name)} logo" class="h-8 w-auto object-contain" /></div>` : ''}
+                            <div>
+                                <h3 class="text-2xl font-headline font-extrabold tracking-tight text-white">${escapeHtml(view.firm_name)}</h3>
+                                ${view.regulatory_license_ref ? `<div class="text-xs text-amber-200/90 mt-0.5 inline-flex items-center gap-1"><span class="material-symbols-outlined text-xs">badge</span> ${escapeHtml(view.regulatory_license_ref)}</div>` : ''}
+                            </div>
+                        </div>
+                        <p class="text-sm text-secondary-fixed-dim leading-relaxed">${escapeHtml(tagline)}</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+                        <a href="${escapeHtml(ctaUrl)}"${externalAttrs}
+                            class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-amber-400 text-[#0c1d2a] font-extrabold text-sm hover:bg-amber-300 transition-all shadow-sm whitespace-nowrap">
+                            <span>${escapeHtml(ctaLabel)}</span>
+                            <span class="material-symbols-outlined text-base">${isExternal ? 'open_in_new' : 'arrow_forward'}</span>
+                        </a>
+                        ${view.website && ctaUrl !== view.website ? `<a href="${escapeHtml(view.website)}" target="_blank" rel="noopener noreferrer" class="text-center text-xs font-semibold text-amber-200 hover:text-white transition-colors">Visit Firm Website</a>` : ''}
+                    </div>
+                </div>
+            </div>`;
+}
+
+function buildSponsorPitchLink(domicileName, pathPrefix) {
+    return `<div class="mb-6 flex items-center justify-between flex-wrap gap-2 text-xs">
+                    <span class="text-secondary">Represent a licensed advisor in ${escapeHtml(domicileName)}?</span>
+                    <a href="${pathPrefix}service-providers.html?domicile=${encodeURIComponent(domicileName)}#submit-provider" class="font-bold text-primary hover:underline inline-flex items-center gap-1">
+                        Become the Featured ${escapeHtml(domicileName)} Partner <span class="material-symbols-outlined text-xs">arrow_forward</span>
+                    </a>
+                </div>`;
+}
+
 function buildCard(provider) {
+    const isFeatured = Boolean(provider.featured);
+    const logoSrc = resolveLogoUrl(provider.logo_url, '');
     const domiciles = domicileList(provider).map((name) =>
         `<span class="inline-block bg-red-50 text-red-700 border border-red-200 px-2 py-0.5 rounded text-[11px] font-semibold">${escapeHtml(name)}</span>`
     ).join(' ');
@@ -167,11 +239,21 @@ function buildCard(provider) {
     ).join(' ');
     const categories = [provider.category, ...(provider.secondary_categories || [])].join('|');
     const claimUrl = buildClaimUrl(provider, null, '');
-    return `            <article class="provider-card bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-7 shadow-sm flex flex-col justify-between hover:shadow-md transition-all" data-category="${escapeHtml(categories)}" data-domiciles="${escapeHtml(domicileList(provider).join('|'))}" data-name="${escapeHtml(provider.firm_name).toLowerCase()}">
+    const cardBorder = isFeatured
+        ? 'border-2 border-amber-400/90 ring-1 ring-amber-200/60 shadow-md'
+        : 'border border-outline-variant/10 shadow-sm';
+    const featuredPill = isFeatured
+        ? `<span class="inline-flex items-center gap-1 bg-amber-50 border border-amber-300 text-amber-800 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider"><span class="material-symbols-outlined text-[12px]">workspace_premium</span> Featured Partner</span>`
+        : '';
+    return `            <article class="provider-card bg-surface-container-lowest ${cardBorder} rounded-xl p-7 flex flex-col justify-between hover:shadow-md transition-all" data-featured="${isFeatured ? '1' : '0'}" data-category="${escapeHtml(categories)}" data-domiciles="${escapeHtml(domicileList(provider).join('|'))}" data-name="${escapeHtml(provider.firm_name).toLowerCase()}">
                 <div>
                     <div class="flex items-start justify-between gap-4 mb-4">
                         <div>
-                            <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200 mb-2">${escapeHtml(provider.category)}</span>
+                            <div class="flex flex-wrap items-center gap-1.5 mb-2">
+                                <span class="inline-block bg-slate-100 text-slate-700 px-2.5 py-1 rounded text-xs font-semibold tracking-wide border border-slate-200">${escapeHtml(provider.category)}</span>
+                                ${featuredPill}
+                            </div>
+                            ${logoSrc ? `<img src="${escapeHtml(logoSrc)}" alt="${escapeHtml(provider.firm_name)} logo" class="h-7 w-auto object-contain mb-2" />` : ''}
                             <h3 class="font-headline font-bold text-xl text-on-surface leading-tight">${escapeHtml(provider.firm_name)}</h3>
                         </div>
                         <span class="inline-flex items-center gap-1 bg-emerald-50 border border-emerald-200 text-emerald-700 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider shrink-0">
@@ -180,7 +262,7 @@ function buildCard(provider) {
                     </div>
                     ${secondary ? `<div class="flex flex-wrap gap-1.5 mb-3">${secondary}</div>` : ''}
                     <div class="flex flex-wrap gap-1.5 mb-4">${domiciles}</div>
-                    <p class="text-secondary text-sm leading-relaxed mb-6">${escapeHtml(provider.description)}</p>
+                    <p class="text-secondary text-sm leading-relaxed mb-6">${escapeHtml(isFeatured && provider.featured_tagline ? provider.featured_tagline : provider.description)}</p>
                     <div class="space-y-2.5 border-t border-outline-variant/10 pt-4 mb-6 text-sm">
                         ${contactBlock(provider)}
                     </div>
@@ -274,19 +356,24 @@ function generateDomicileProviderPages(providers) {
     }
 
     entries.forEach((entry) => {
-        const sortedProviders = entry.providers.slice().sort((a, b) => {
-            const af = Boolean(a.offices && a.offices[entry.name] && a.offices[entry.name].featured);
-            const bf = Boolean(b.offices && b.offices[entry.name] && b.offices[entry.name].featured);
-            if (af !== bf) return af ? -1 : 1;
-            return a.category.localeCompare(b.category) || a.firm_name.localeCompare(b.firm_name);
-        });
+        const sponsors = entry.providers.filter((p) => isDomicileSponsor(p, entry.slug, entry.name));
+        const sponsorSlugs = new Set(sponsors.map((p) => p.slug));
+        const standardProviders = entry.providers
+            .filter((p) => !sponsorSlugs.has(p.slug))
+            .slice()
+            .sort((a, b) => (Boolean(b.featured) - Boolean(a.featured)) || a.category.localeCompare(b.category) || a.firm_name.localeCompare(b.firm_name));
+
+        const sortedProviders = [...sponsors, ...standardProviders];
+        const sponsorBannerHtml = sponsors.length > 0
+            ? sponsors.map((p) => buildFeaturedSponsorCard(p, entry.name, '../')).join('\n')
+            : buildSponsorPitchLink(entry.name, '../');
 
         const badge = jurisdictionBadgeColor(entry.jurisdiction);
         const verifiedDate = entry.lastmod;
         const pageTitle = `${entry.name} Captive Service Providers (${entry.count}) | CanadianCaptive.com`;
         const pageDescription = `Verified directory of ${entry.count} captive insurance service providers serving ${entry.name}: captive managers, legal & tax counsel, actuaries, auditors, and fronting carriers. Last verified ${verifiedDate}.`;
         const pageUrl = `${DOMAIN}/service-providers/${entry.slug}.html`;
-        const cardsHtml = sortedProviders.map((p) => buildOfficeCard(p, entry.name)).join('\n');
+        const cardsHtml = standardProviders.map((p) => buildOfficeCard(p, entry.name)).join('\n');
 
         const activeCategories = CATEGORIES.filter((cat) => sortedProviders.some((p) => providerMatchesCategory(p, cat)));
         const categoryButtons = ['All', ...activeCategories].map((category, index) => {
@@ -409,9 +496,11 @@ ${buildNav('../', 'service-providers', totalDomicileCount)}
 
         <section class="py-12 md:py-16 bg-surface-container-low border-t border-outline-variant/10">
             <div class="max-w-7xl mx-auto px-6">
-                <div class="bg-amber-50 border border-amber-200 text-amber-950 rounded-xl px-5 py-4 mb-8 text-sm leading-relaxed">
+                <div class="bg-amber-50 border border-amber-200 text-amber-950 rounded-xl px-5 py-4 mb-6 text-sm leading-relaxed">
                     ${escapeHtml(disclaimerText(verifiedDate))} Represent a firm in ${escapeHtml(entry.name)}? Click <strong>Claim / update ${escapeHtml(entry.name)} office</strong> on your card to verify local contact details or inquire about domicile sponsorship.
                 </div>
+
+${sponsorBannerHtml}
 
                 <div class="bg-white p-5 md:p-6 rounded-2xl shadow-sm border border-outline-variant/10 mb-8 flex flex-col gap-5">
                     <div class="flex flex-col sm:flex-row gap-4 justify-between items-center">
@@ -520,9 +609,16 @@ ${buildFooter('../')}
 
 function buildSection(domicileName, domicileSlug, providers, pathPrefix) {
     const verifiedDate = latestVerified(providers);
+    const sponsors = providers.filter((p) => isDomicileSponsor(p, domicileSlug, domicileName));
+    const sponsorSlugs = new Set(sponsors.map((p) => p.slug));
+    const sponsorHtml = sponsors.length > 0
+        ? sponsors.map((p) => buildFeaturedSponsorCard(p, domicileName, pathPrefix)).join('\n')
+        : buildSponsorPitchLink(domicileName, pathPrefix);
+
     const cards = providers
+        .filter((p) => !sponsorSlugs.has(p.slug))
         .slice()
-        .sort((a, b) => a.category.localeCompare(b.category) || a.firm_name.localeCompare(b.firm_name))
+        .sort((a, b) => (Boolean(b.featured) - Boolean(a.featured)) || a.category.localeCompare(b.category) || a.firm_name.localeCompare(b.firm_name))
         .map((provider) => {
             const view = resolveOfficeView(provider, domicileName);
             const practice = view.captive_practice_url || view.website;
@@ -539,13 +635,14 @@ function buildSection(domicileName, domicileSlug, providers, pathPrefix) {
 
     return `        <section id="service-providers" class="py-16 bg-surface border-t border-outline-variant/10">
             <div class="max-w-7xl mx-auto px-6">
-                <div class="mb-8 max-w-3xl">
+                <div class="mb-6 max-w-3xl">
                     <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-red-50 border border-red-200 text-red-700 mb-4">
                         <span class="material-symbols-outlined text-sm">handshake</span> Service providers
                     </span>
                     <h2 class="text-3xl font-headline font-bold text-on-surface mb-3">${escapeHtml(domicileName)} Service Providers</h2>
                     <p class="text-secondary text-sm leading-relaxed">${escapeHtml(disclaimerText(verifiedDate))} A firm is listed for ${escapeHtml(domicileName)} when a regulator names it there, or when the firm's own site states captive services in ${escapeHtml(domicileName)} or in Canada.</p>
                 </div>
+${sponsorHtml}
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     ${cards}
                 </div>
@@ -609,7 +706,11 @@ function generatePage(providers) {
     const pageTitle = 'Captive Insurance Service Providers | CanadianCaptive.com';
     const pageDescription = `Domicile-organized directory of ${providers.length} captive managers, counsel, actuaries, auditors, fronting carriers, and asset managers across ${domicileEntries.length} domiciles. Last verified ${verifiedDate}.`;
     const pageUrl = 'https://canadiancaptive.com/service-providers.html';
-    const cards = providers.map(buildCard).join('\n');
+    const sortedMainProviders = providers.slice().sort((a, b) => (Boolean(b.featured) - Boolean(a.featured)) || a.firm_name.localeCompare(b.firm_name));
+    const cards = sortedMainProviders.map(buildCard).join('\n');
+    const badgeDomicileOptions = ['<option value="">Main Service Provider Directory (All Domiciles)</option>']
+        .concat(domicileEntries.map((e) => `<option value="${escapeHtml(e.slug)}">${escapeHtml(e.name)} Service Providers (${e.count})</option>`))
+        .join('\n                                        ');
     const domicileDirectoryCards = domicileEntries.map((entry) => {
         const badge = jurisdictionBadgeColor(entry.jurisdiction);
         return `                    <a href="service-providers/${entry.slug}.html"
@@ -921,6 +1022,55 @@ ${cards}
                                         Email supporting credentials to hello@canadiancaptive.com
                                     </a>
                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Verified Provider 2026 Embeddable Backlink Badge -->
+        <section id="verified-badge" class="py-16 bg-surface border-t border-outline-variant/10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="bg-surface-container-lowest rounded-2xl border border-outline-variant/15 shadow-sm p-6 md:p-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-5 space-y-4">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-semibold uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-200">
+                                <span class="material-symbols-outlined text-sm">workspace_premium</span>
+                                Official 2026 Verification Seal
+                            </span>
+                            <h2 class="text-2xl md:text-3xl font-headline font-bold text-on-surface">Verified Firm? Display Your 2026 Badge</h2>
+                            <p class="text-sm text-secondary leading-relaxed">
+                                Verified captive service providers listed in our directory are welcome to embed the official 2026 CanadianCaptive.com badge on their website, footer, or captive practice page.
+                            </p>
+                            <div class="p-5 rounded-xl bg-surface-container-low border border-outline-variant/15 inline-flex items-center justify-center">
+                                <img src="assets/verified-provider-badge-2026.svg" alt="Verified Provider on CanadianCaptive.com 2026" width="220" height="56" />
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-7 space-y-4">
+                            <div>
+                                <label for="badge-domicile-select" class="block text-xs font-label font-bold uppercase tracking-wider text-on-surface mb-1.5">
+                                    Link Badge To
+                                </label>
+                                <select id="badge-domicile-select"
+                                    class="w-full px-3.5 py-2.5 rounded-xl border border-outline-variant/30 bg-surface text-sm font-medium text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                                    ${badgeDomicileOptions}
+                                </select>
+                            </div>
+                            <div>
+                                <div class="flex items-center justify-between mb-1.5">
+                                    <label for="badge-embed-code" class="text-xs font-label font-bold uppercase tracking-wider text-on-surface">
+                                        Copy-Paste HTML Embed Snippet
+                                    </label>
+                                    <button type="button" id="badge-copy-btn"
+                                        class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-inverse-surface text-inverse-on-surface text-xs font-bold hover:opacity-90 transition-all">
+                                        <span class="material-symbols-outlined text-sm">content_copy</span>
+                                        <span id="badge-copy-label">Copy HTML Snippet</span>
+                                    </button>
+                                </div>
+                                <textarea id="badge-embed-code" readonly rows="4"
+                                    class="w-full px-4 py-3 rounded-xl border border-outline-variant/30 bg-surface font-mono text-xs text-on-surface leading-relaxed focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
                             </div>
                         </div>
                     </div>
@@ -1253,6 +1403,40 @@ ${buildFooter('')}
                     form.classList.remove('hidden');
                 });
             }
+        })();
+
+        // --- 2026 Verified Provider Embeddable Badge Generator ---
+        (function () {
+            var selectEl = document.getElementById('badge-domicile-select');
+            var codeEl = document.getElementById('badge-embed-code');
+            var copyBtn = document.getElementById('badge-copy-btn');
+            var copyLabel = document.getElementById('badge-copy-label');
+            if (!selectEl || !codeEl) return;
+
+            function updateSnippet() {
+                var slug = (selectEl.value || '').trim();
+                var targetUrl = slug
+                    ? 'https://canadiancaptive.com/service-providers/' + slug + '.html'
+                    : 'https://canadiancaptive.com/service-providers.html';
+                var altText = slug
+                    ? 'Verified Captive Service Provider on CanadianCaptive.com (2026)'
+                    : 'Verified Provider on CanadianCaptive.com (2026)';
+                codeEl.value = '<a href="' + targetUrl + '" target="_blank" rel="noopener noreferrer">\\n  <img src="https://canadiancaptive.com/assets/verified-provider-badge-2026.svg" alt="' + altText + '" width="220" height="56" />\\n</a>';
+            }
+
+            selectEl.addEventListener('change', updateSnippet);
+            if (copyBtn) {
+                copyBtn.addEventListener('click', function () {
+                    codeEl.select();
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(codeEl.value).then(function () {
+                            if (copyLabel) copyLabel.textContent = 'Copied!';
+                            setTimeout(function () { if (copyLabel) copyLabel.textContent = 'Copy HTML Snippet'; }, 2000);
+                        }).catch(function () {});
+                    }
+                });
+            }
+            updateSnippet();
         })();
     </script>
 </body>
