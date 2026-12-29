@@ -1,5 +1,32 @@
 [
   {
+    "slug": "advantage-insurance-management",
+    "firm_name": "Advantage Insurance Management (USA) LLC",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "District of Columbia",
+      "Montana",
+      "Nevada"
+    ],
+    "headquarters": null,
+    "website": "https://www.advantagelife.com/insurance/",
+    "captive_practice_url": "https://www.advantagelife.com/insurance/",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Advantage Insurance Inc. publishes captive management through Advantage Insurance Management (USA) LLC. Nevada, the District of Columbia, and Montana list the firm as an approved captive manager.",
+    "source_urls": [
+      "https://www.advantagelife.com/insurance/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3287"
+    ],
+    "last_verified": "2026-12-29"
+  },
+  {
     "slug": "aig-insurance-management-services",
     "firm_name": "AIG Insurance Management Services, Inc.",
     "category": "Captive Manager",
@@ -8,9 +35,12 @@
     ],
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "Hawaii",
+      "Nevada",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -24,14 +54,17 @@
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
       "https://www.aig.com/captives",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ],
     "contact_email": null,
     "phone": null,
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "alakai-global",
@@ -61,6 +94,8 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Nevada",
       "North Carolina",
       "South Carolina",
       "Utah"
@@ -74,14 +109,40 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://insurance.utah.gov/captive/providers/",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ],
     "secondary_categories": [],
     "phone": null,
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
+  },
+  {
+    "slug": "allegiant-actuarial-group",
+    "firm_name": "Allegiant Actuarial Group, LLC",
+    "category": "Actuarial & Feasibility",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Montana",
+      "Nevada"
+    ],
+    "headquarters": "P.O. Box 95361, South Jordan, UT 84095",
+    "website": "https://allegiantactuarial.com/",
+    "captive_practice_url": "https://allegiantactuarial.com/",
+    "contact_email": null,
+    "phone": "801-204-9192",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Allegiant Actuarial publishes captive actuarial consulting. Nevada lists the firm as an approved captive actuary, and the Montana Captive Insurance Association lists it for actuarial services.",
+    "source_urls": [
+      "https://allegiantactuarial.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3293"
+    ],
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "amethyst-captive-insurance-solutions",
@@ -89,6 +150,7 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "Hawaii",
       "Utah",
       "Vermont"
@@ -101,7 +163,8 @@
       "https://dfr.vermont.gov/sites/finreg/files/documents/Approved%20Management%20Companies-12012025.pdf",
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
       "https://insurance.utah.gov/captive/providers/",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -109,7 +172,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "amphora-captive-insurance-managers",
@@ -148,13 +211,17 @@
       "British Columbia",
       "Cayman Islands",
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "Guernsey",
       "Hawaii",
       "Isle of Man",
       "Luxembourg",
+      "Nevada",
       "North Carolina",
       "South Carolina",
       "Tennessee",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -191,9 +258,14 @@
       "https://www.aon.com/en/locations/luxembourg",
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://treasury.tn.gov/Portals/0/Documents/Annual%20Reports/Financial%20Statements/2025/2025TNCaptiveFinancialStatements.pdf"
+      "https://treasury.tn.gov/Portals/0/Documents/Annual%20Reports/Financial%20Statements/2025/2025TNCaptiveFinancialStatements.pdf",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ],
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "appleby",
@@ -243,6 +315,29 @@
     ]
   },
   {
+    "slug": "arsenal-insurance-management",
+    "firm_name": "Arsenal Insurance Management, LLC",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Georgia"
+    ],
+    "headquarters": "5151 Hampstead High Street, Suite 200, Montgomery, AL 36116",
+    "website": "https://arsenalrmi.com/",
+    "captive_practice_url": "https://arsenalrmi.com/",
+    "contact_email": "info@arsenalrmi.com",
+    "phone": "(855) 250-5550",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Georgia lists Arsenal Insurance Management, LLC as an approved captive manager. The firm publishes captive formation and management services and a contact inbox.",
+    "source_urls": [
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://arsenalrmi.com/",
+      "https://arsenalrmi.com/contact-us/"
+    ],
+    "last_verified": "2026-12-29"
+  },
+  {
     "slug": "artex-risk-solutions",
     "firm_name": "Artex Risk Solutions",
     "category": "Captive Manager",
@@ -250,10 +345,15 @@
     "domiciles_served": [
       "Bermuda",
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "Guernsey",
       "Hawaii",
+      "Montana",
+      "Nevada",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -275,9 +375,14 @@
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
       "https://www.gfsc.gg/commission/regulated-entities/87181",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ],
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "atlantic-security",
@@ -354,6 +459,7 @@
     "category": "Independent Auditor",
     "domiciles_served": [
       "Delaware",
+      "Nevada",
       "South Carolina",
       "Utah",
       "Vermont"
@@ -366,7 +472,8 @@
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-cpas-10312025.pdf",
       "https://insurance.utah.gov/captive/providers/",
       "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -374,7 +481,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "beeghly-ricoy-law-group",
@@ -424,6 +531,30 @@
     "last_verified": "2026-12-15"
   },
   {
+    "slug": "bickmore-actuarial",
+    "firm_name": "Bickmore Actuarial",
+    "category": "Captive Manager",
+    "secondary_categories": [
+      "Actuarial & Feasibility"
+    ],
+    "domiciles_served": [
+      "Nevada"
+    ],
+    "headquarters": "180 Promenade Circle, Suite 300, Sacramento, CA 95834",
+    "website": "https://www.bickmoreactuarial.net/",
+    "captive_practice_url": "https://www.bickmoreactuarial.net/",
+    "contact_email": null,
+    "phone": "(916) 244-1160",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Nevada lists Bickmore as an approved captive manager. The firm publishes actuarial services for public entities and risk pools.",
+    "source_urls": [
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://www.bickmoreactuarial.net/"
+    ],
+    "last_verified": "2026-12-29"
+  },
+  {
     "slug": "borden-ladner-gervais",
     "firm_name": "Borden Ladner Gervais LLP",
     "category": "Legal & Tax Counsel",
@@ -455,9 +586,13 @@
     ],
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "Hawaii",
+      "Nevada",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -471,14 +606,41 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ],
     "contact_email": null,
     "phone": null,
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
+  },
+  {
+    "slug": "browning-kaleczyc-berry-hoven",
+    "firm_name": "Browning, Kaleczyc, Berry & Hoven, P.C.",
+    "category": "Legal & Tax Counsel",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Montana"
+    ],
+    "headquarters": null,
+    "website": "https://www.bkbh.com/",
+    "captive_practice_url": "https://www.bkbh.com/practice-area/business-law-and-healthcare-law/captive-insurance/",
+    "contact_email": null,
+    "phone": "(406) 585-0888",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "BKBH publishes a Montana captive insurance practice covering formation, licensing, and compliance. The Montana Captive Insurance Association lists the firm for legal services.",
+    "source_urls": [
+      "https://www.bkbh.com/practice-area/business-law-and-healthcare-law/captive-insurance/",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3544"
+    ],
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -531,6 +693,8 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "Utah",
       "Vermont"
     ],
@@ -541,7 +705,9 @@
       "https://cmcaptives.com/",
       "https://dfr.vermont.gov/sites/finreg/files/documents/Approved%20Management%20Companies-12012025.pdf",
       "https://insurance.utah.gov/captive/providers/",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -549,7 +715,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -558,19 +724,21 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "capstone-associated-services",
     "firm_name": "Capstone Associated Services, LTD",
     "category": "Captive Manager",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "Texas"
     ],
     "website": "https://www.capstoneassociated.com/",
     "captive_practice_url": "https://www.capstoneassociated.com/",
     "description": "Delaware lists Capstone Associated Services, LTD as an authorized captive manager. The firm publishes capstoneassociated.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://www.capstoneassociated.com/"
+      "https://www.capstoneassociated.com/",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx"
     ]
   },
   {
@@ -648,13 +816,14 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "captive-insurance-group",
     "firm_name": "Captive Insurance Group, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
-      "North Carolina"
+      "North Carolina",
+      "Texas"
     ],
     "website": "https://www.captiveinsuranceusa.com/",
     "captive_practice_url": "https://www.captiveinsuranceusa.com/",
@@ -662,7 +831,8 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.captiveinsuranceusa.com/"
+      "https://www.captiveinsuranceusa.com/",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx"
     ]
   },
   {
@@ -715,6 +885,8 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Montana",
       "North Carolina",
       "South Carolina",
       "Utah"
@@ -727,7 +899,9 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://insurance.utah.gov/captive/providers/",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -735,7 +909,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -786,6 +960,7 @@
     "firm_name": "Captivedge, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
+      "District of Columbia",
       "South Carolina"
     ],
     "website": "https://thecaptivedge.com/",
@@ -793,7 +968,8 @@
     "description": "Captivedge, LLC publishes a site under that name. South Carolina lists Captivedge, LLC as an approved captive manager.",
     "source_urls": [
       "https://thecaptivedge.com/",
-      "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers"
+      "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -801,7 +977,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "carey-olsen",
@@ -849,11 +1025,34 @@
     "last_verified": "2026-12-15"
   },
   {
+    "slug": "cervus",
+    "firm_name": "Cervus Inc.",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Montana"
+    ],
+    "headquarters": "157 Chalburn Road, Vestal, NY 13850",
+    "website": "https://cervus.global/",
+    "captive_practice_url": "https://cervus.global/",
+    "contact_email": "info@cervus.global",
+    "phone": "607.296.4503",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Montana lists Cervus Inc. as an approved captive manager. The firm publishes captive management services and a corporate inbox.",
+    "source_urls": [
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://cervus.global/"
+    ],
+    "last_verified": "2026-12-29"
+  },
+  {
     "slug": "chelsea-rhone",
     "firm_name": "Chelsea Rhone Captive Services, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "South Carolina",
       "Utah"
     ],
@@ -864,7 +1063,8 @@
       "https://www.chelsearhone.com",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://insurance.utah.gov/captive/providers/",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -872,7 +1072,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -903,11 +1103,12 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "cherry-bekaert-advisors",
     "firm_name": "Cherry Bekaert Advisors, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
+      "District of Columbia",
       "North Carolina"
     ],
     "website": "https://www.cbh.com/",
@@ -915,7 +1116,8 @@
     "description": "North Carolina lists Cherry Bekaert Advisors, LLC as an approved captive manager and publishes cbh.com.",
     "source_urls": [
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.cbh.com/"
+      "https://www.cbh.com/",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ]
   },
   {
@@ -924,9 +1126,11 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "Montana",
       "North Carolina",
       "South Carolina",
       "Tennessee",
+      "Texas",
       "Utah"
     ],
     "headquarters": "9721 Cogdill Road, Suite 202, Knoxville, TN 37932",
@@ -940,13 +1144,37 @@
       "https://insurance.utah.gov/captive/providers/",
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.captivatingthinking.com/cic-services-dylan-lawhorn-earns-aci-designation/"
+      "https://www.captivatingthinking.com/cic-services-dylan-lawhorn-earns-aci-designation/",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
+  },
+  {
+    "slug": "complete-captive-management-services",
+    "firm_name": "Complete Captive Management Services, LLC",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Nevada"
+    ],
+    "headquarters": "706 Rochester Road, Pittsburgh, PA 15237",
+    "website": "https://completecaptive.com/",
+    "captive_practice_url": "https://completecaptive.com/",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Nevada lists Complete Captive Management Services, LLC as an approved captive manager. The firm publishes employee-benefit captive management.",
+    "source_urls": [
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://completecaptive.com/"
+    ],
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "conyers",
@@ -977,12 +1205,13 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "crossroads-risk-management",
     "firm_name": "Crossroads Risk Management, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "Georgia",
       "North Carolina"
     ],
     "website": "https://www.crossroadsrisk.com/",
@@ -991,8 +1220,31 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.crossroadsrisk.com/"
+      "https://www.crossroadsrisk.com/",
+      "https://oci.georgia.gov/approved-captive-managers"
     ]
+  },
+  {
+    "slug": "crowe",
+    "firm_name": "Crowe LLP",
+    "category": "Independent Auditor",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Nevada"
+    ],
+    "headquarters": null,
+    "website": "https://www.crowe.com/",
+    "captive_practice_url": "https://www.crowe.com/industries/financial-services/insurance",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Crowe LLP publishes insurance services, including captive insurance formation and structuring. Nevada lists Crowe LLP as an approved captive CPA.",
+    "source_urls": [
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf",
+      "https://www.crowe.com/industries/financial-services/insurance"
+    ],
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "csi-international-underwriting",
@@ -1023,7 +1275,8 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
-      "South Carolina"
+      "South Carolina",
+      "Texas"
     ],
     "website": "https://www.charlestaylor.com/en/",
     "captive_practice_url": "https://www.charlestaylor.com/en/",
@@ -1031,7 +1284,8 @@
     "source_urls": [
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://www.charlestaylor.com/en/",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -1039,7 +1293,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "david-w-huber-professional-corporation",
@@ -1068,8 +1322,12 @@
     "firm_name": "Davies Captive Management",
     "category": "Captive Manager",
     "domiciles_served": [
+      "District of Columbia",
       "Guernsey",
+      "Montana",
+      "Nevada",
       "North Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -1081,7 +1339,11 @@
       "https://dfr.vermont.gov/sites/finreg/files/documents/Approved%20Management%20Companies-12012025.pdf",
       "https://insurance.utah.gov/captive/providers/",
       "https://www.gfsc.gg/commission/regulated-entities/2696405",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -1089,7 +1351,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -1125,6 +1387,7 @@
       "British Columbia",
       "Delaware",
       "Luxembourg",
+      "Nevada",
       "South Carolina",
       "Utah",
       "Vermont"
@@ -1147,9 +1410,10 @@
       "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
       "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
       "https://www.deloitte.com/lu/en/services/consulting/services/captive-reinsurance.html",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf"
     ],
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "dgm-captive-management-alberta",
@@ -1229,13 +1493,15 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "elevate-risk-solutions",
     "firm_name": "Elevate Risk Solutions, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
-      "North Carolina"
+      "District of Columbia",
+      "North Carolina",
+      "Texas"
     ],
     "website": "https://elevaterisk.solutions/",
     "captive_practice_url": "https://elevaterisk.solutions/",
@@ -1243,7 +1509,10 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://elevaterisk.solutions/"
+      "https://elevaterisk.solutions/",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://elevatecaptives.com/"
     ]
   },
   {
@@ -1274,19 +1543,25 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "enterprise-risk-strategies",
     "firm_name": "Enterprise Risk Strategies, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "Georgia",
+      "Montana",
+      "Texas"
     ],
     "website": "https://erscaptive.com/",
     "captive_practice_url": "https://erscaptive.com/",
     "description": "Delaware lists Enterprise Risk Strategies, LLC as an authorized captive manager, with a Scottsdale office. The firm publishes erscaptive.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://erscaptive.com/"
+      "https://erscaptive.com/",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ]
   },
   {
@@ -1296,6 +1571,7 @@
     "domiciles_served": [
       "Delaware",
       "Luxembourg",
+      "Nevada",
       "South Carolina",
       "Utah",
       "Vermont"
@@ -1312,7 +1588,8 @@
       "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
       "https://www.ey.com/en_lu/newsroom/2026/06/ey-luxembourg-launches-a-new-entity-fully-dedicated-to-the-insurance-sector",
       "https://www.ey.com/en_lu",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -1320,7 +1597,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -1329,12 +1606,13 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "faegre-drinker-group",
     "firm_name": "Faegre Drinker Group, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "North Carolina"
     ],
     "website": "https://www.faegredrinker.com/en/",
@@ -1343,7 +1621,8 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.faegredrinker.com/en/"
+      "https://www.faegredrinker.com/en/",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ]
   },
   {
@@ -1375,12 +1654,13 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "first-state-captive-managers",
     "firm_name": "First State Captive Managers, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "North Carolina"
     ],
     "website": "https://www.ghinsuranceadvisors.com/",
@@ -1389,7 +1669,8 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.ghinsuranceadvisors.com/"
+      "https://www.ghinsuranceadvisors.com/",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ]
   },
   {
@@ -1399,19 +1680,21 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "forvis-mazars",
     "firm_name": "FORVIS, LLP",
     "category": "Independent Auditor",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "Nevada"
     ],
     "website": "https://www.forvismazars.us/",
     "captive_practice_url": "https://www.forvismazars.us/",
     "description": "Delaware lists FORVIS, LLP as an authorized captive certified public accountant. The firm publishes forvismazars.us.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://www.forvismazars.us/"
+      "https://www.forvismazars.us/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf"
     ]
   },
   {
@@ -1443,6 +1726,7 @@
     "secondary_categories": [],
     "domiciles_served": [
       "Cayman Islands",
+      "District of Columbia",
       "North Carolina",
       "South Carolina",
       "Utah"
@@ -1461,9 +1745,10 @@
       "https://www.cima.ky/upimages/commonfiles/FullListofInsuranceLicenseesbyLicenceTypeQ42022_1675280279.pdf",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://insurance.utah.gov/captive/providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ],
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "global-insurance-management-consulting",
@@ -1471,6 +1756,7 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "Vermont"
     ],
     "website": "https://globalinsmgt.com/",
@@ -1479,7 +1765,8 @@
     "source_urls": [
       "https://globalinsmgt.com/",
       "https://dfr.vermont.gov/sites/finreg/files/documents/Approved%20Management%20Companies-12012025.pdf",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -1487,7 +1774,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -1521,9 +1808,13 @@
     "domiciles_served": [
       "Arizona",
       "Delaware",
+      "District of Columbia",
       "Hawaii",
+      "Montana",
+      "Nevada",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -1542,13 +1833,18 @@
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
       "https://www.gpwa.com/formation",
-      "https://www.gpwa.com/about"
+      "https://www.gpwa.com/about",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ],
     "contact_email": null,
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "granite-management",
@@ -1656,7 +1952,9 @@
     "firm_name": "Helio Risk, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
+      "Nevada",
       "North Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -1669,14 +1967,16 @@
       "https://heliorisk.com/contact/",
       "https://dfr.vermont.gov/sites/finreg/files/documents/Approved%20Management%20Companies-12012025.pdf",
       "https://insurance.utah.gov/captive/providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf"
     ],
     "secondary_categories": [],
     "phone": null,
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -1728,6 +2028,7 @@
     "firm_name": "HUB International",
     "category": "Captive Manager",
     "domiciles_served": [
+      "Nevada",
       "South Carolina"
     ],
     "website": "https://www.hubinternational.com/en-us/",
@@ -1735,7 +2036,8 @@
     "description": "South Carolina lists HUB International as an approved captive manager. The firm's published site is hubinternational.com.",
     "source_urls": [
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
-      "https://www.hubinternational.com/en-us/"
+      "https://www.hubinternational.com/en-us/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -1743,7 +2045,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "hylant-global-captive-solutions",
@@ -1751,9 +2053,13 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "Hawaii",
+      "Montana",
+      "Nevada",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -1769,14 +2075,19 @@
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://hylant.com/solutions/consulting/captive"
+      "https://hylant.com/solutions/consulting/captive",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3287"
     ],
     "secondary_categories": [],
     "contact_email": null,
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -1785,19 +2096,23 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "hyperion-insurance-management-cayman",
     "firm_name": "Hyperion Insurance Management (Cayman) Limited",
     "category": "Captive Manager",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "District of Columbia",
+      "Georgia"
     ],
     "website": "https://hyperion-risk.com/",
     "captive_practice_url": "https://hyperion-risk.com/",
     "description": "Delaware lists Hyperion Insurance Management (Cayman) Limited as an authorized captive manager. The published contact domain is hyperion-risk.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://hyperion-risk.com/"
+      "https://hyperion-risk.com/",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ]
   },
   {
@@ -1879,19 +2194,25 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "innovative-captive-strategies",
     "firm_name": "Innovative Captive Strategies, Inc.",
     "category": "Captive Manager",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "District of Columbia",
+      "Montana",
+      "Nevada"
     ],
     "website": "https://yourcaptive.com/",
     "captive_practice_url": "https://yourcaptive.com/",
     "description": "Delaware lists Innovative Captive Strategies, Inc. as an authorized captive manager. The published contact domain is yourcaptive.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://yourcaptive.com/"
+      "https://yourcaptive.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ]
   },
   {
@@ -1901,13 +2222,18 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "intuitive-captive-solutions",
     "firm_name": "Intuitive Captive Solutions, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
-      "North Carolina"
+      "District of Columbia",
+      "Georgia",
+      "Montana",
+      "Nevada",
+      "North Carolina",
+      "Texas"
     ],
     "website": "https://www.intuitivecaptivesolutions.com/",
     "captive_practice_url": "https://www.intuitivecaptivesolutions.com/",
@@ -1915,7 +2241,12 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.intuitivecaptivesolutions.com/"
+      "https://www.intuitivecaptivesolutions.com/",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ]
   },
   {
@@ -1946,6 +2277,7 @@
     "category": "Independent Auditor",
     "domiciles_served": [
       "Delaware",
+      "Nevada",
       "South Carolina",
       "Utah",
       "Vermont"
@@ -1960,13 +2292,14 @@
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-cpas-10312025.pdf",
       "https://insurance.utah.gov/captive/providers/",
       "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf"
     ],
     "secondary_categories": [],
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -2044,8 +2377,13 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Georgia",
+      "Montana",
+      "Nevada",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -2058,7 +2396,12 @@
       "https://insurance.utah.gov/captive/providers/",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -2066,7 +2409,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -2097,6 +2440,7 @@
     "domiciles_served": [
       "Delaware",
       "Luxembourg",
+      "Nevada",
       "South Carolina",
       "Utah",
       "Vermont"
@@ -2111,7 +2455,8 @@
       "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs",
       "https://kpmg.com/lu/en/industries/insurance.html",
       "https://kpmg.com/lu/en/contacts/s/stephaniesmets.html",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -2119,7 +2464,31 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
+  },
+  {
+    "slug": "larson-and-company",
+    "firm_name": "Larson & Company",
+    "category": "Independent Auditor",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Montana",
+      "Nevada",
+      "Texas"
+    ],
+    "headquarters": null,
+    "website": "https://larsco.com/",
+    "captive_practice_url": "https://larsco.com/industries/captive-insurance/",
+    "contact_email": null,
+    "phone": "801-313-1900",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Larson & Company publishes captive audit and tax services and states that it works with captives in Texas, Nevada, and Montana. Nevada lists the firm as an approved captive CPA.",
+    "source_urls": [
+      "https://larsco.com/industries/captive-insurance/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf"
+    ],
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [
@@ -2269,11 +2638,12 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "management-services-international",
     "firm_name": "Management Services International, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
+      "Nevada",
       "North Carolina"
     ],
     "website": "https://themsicorp.com/",
@@ -2281,7 +2651,8 @@
     "description": "North Carolina lists Management Services International, LLC as an approved captive manager and publishes themsicorp.com.",
     "source_urls": [
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://themsicorp.com/"
+      "https://themsicorp.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf"
     ]
   },
   {
@@ -2320,13 +2691,18 @@
       "British Columbia",
       "Cayman Islands",
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "Guernsey",
       "Hawaii",
       "Isle of Man",
       "Luxembourg",
+      "Montana",
+      "Nevada",
       "North Carolina",
       "South Carolina",
       "Tennessee",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -2358,9 +2734,15 @@
       "https://www.caa.lu/en/operators/domicilaries/domicilaries",
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.marsh.com/tn/services/captive-insurance.html"
+      "https://www.marsh.com/tn/services/captive-insurance.html",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ],
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "mijs",
@@ -2368,6 +2750,9 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "Georgia",
+      "Montana",
+      "Nevada",
       "North Carolina",
       "South Carolina",
       "Utah"
@@ -2381,7 +2766,11 @@
       "https://insurance.utah.gov/captive/providers/",
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.mijs.com/captive/"
+      "https://www.mijs.com/captive/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3287"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -2389,7 +2778,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "milliman",
@@ -2398,6 +2787,7 @@
     "domiciles_served": [
       "Delaware",
       "Luxembourg",
+      "Nevada",
       "South Carolina",
       "Utah",
       "Vermont"
@@ -2413,7 +2803,8 @@
       "https://www.caa.lu/en/operators/psa/professionals-of-the-insurance-sector",
       "https://www.caa.lu/uploads/documents/files/csv/EN_ProfessionnelsDuSecteurDesAssurances.csv",
       "https://lu.milliman.com/en-gb/insurance",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -2421,7 +2812,52 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
+  },
+  {
+    "slug": "moreton-and-company",
+    "firm_name": "Fred A. Moreton & Company",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Texas"
+    ],
+    "headquarters": null,
+    "website": "https://www.moreton.com/",
+    "captive_practice_url": "https://www.moreton.com/captives/",
+    "contact_email": null,
+    "phone": "1-800-594-8949",
+    "regulatory_license_ref": "Texas captive management registration 2440790",
+    "canadian_parent_experience": false,
+    "description": "Texas registers Fred A. Moreton & Company as a captive management company. Moreton & Company publishes captive formation and management services.",
+    "source_urls": [
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://www.moreton.com/captives/",
+      "https://www.moreton.com/contact-us/"
+    ],
+    "last_verified": "2026-12-29"
+  },
+  {
+    "slug": "moulton-bellingham",
+    "firm_name": "Moulton Bellingham PC",
+    "category": "Legal & Tax Counsel",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Montana"
+    ],
+    "headquarters": "27 North 27th Street, Suite 1900, Billings, MT 59103-2559",
+    "website": "https://www.moultonbellingham.com/",
+    "captive_practice_url": "https://www.moultonbellingham.com/practice-area/31/Insurance-Financial-Services",
+    "contact_email": null,
+    "phone": "(406) 248-7731",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Moulton Bellingham PC publishes captive and risk-retention legal services. The Montana Captive Insurance Association lists the firm for legal services.",
+    "source_urls": [
+      "https://www.moultonbellingham.com/practice-area/31/Insurance-Financial-Services",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3544"
+    ],
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [
@@ -2453,8 +2889,11 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Nevada",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -2467,7 +2906,10 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://www.nfp.com",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -2475,7 +2917,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -2497,6 +2939,28 @@
     "source_urls": [
       "https://nicholactuarial.com/"
     ]
+  },
+  {
+    "slug": "npia",
+    "firm_name": "NPIA, Inc.",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Nevada"
+    ],
+    "headquarters": "21034 Heron Way, Suite 107, Lakeville, MN 55044",
+    "website": "https://npiainc.com/",
+    "captive_practice_url": "https://npiainc.com/",
+    "contact_email": null,
+    "phone": "(952) 469-5963",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Nevada lists NPIA, Inc. as an approved captive manager. The firm states that it is a captive manager for nonprofit insurance programs.",
+    "source_urls": [
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://npiainc.com/"
+    ],
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "ogier",
@@ -2526,6 +2990,7 @@
     "category": "Actuarial & Feasibility",
     "domiciles_served": [
       "Delaware",
+      "Nevada",
       "South Carolina",
       "Utah",
       "Vermont"
@@ -2538,7 +3003,8 @@
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-actuaries-10312025.pdf",
       "https://insurance.utah.gov/captive/providers/",
       "https://www.captives.sc.gov/DocumentCenter/View/667/Approved-Actuaries",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -2546,7 +3012,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -2577,12 +3043,13 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "oxford-risk-management-group",
     "firm_name": "Oxford Risk Management Group",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "Montana",
       "North Carolina"
     ],
     "website": "https://www.oxfordrmg.com/",
@@ -2591,7 +3058,9 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.oxfordrmg.com/"
+      "https://www.oxfordrmg.com/",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3287"
     ]
   },
   {
@@ -2600,6 +3069,7 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Hawaii",
+      "Montana",
       "Utah"
     ],
     "headquarters": "707 Richards Street, Suite 518, Honolulu, Hawaii 96813",
@@ -2609,14 +3079,15 @@
     "source_urls": [
       "https://pacificrisksolutions.com/",
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
-      "https://insurance.utah.gov/captive/providers/"
+      "https://insurance.utah.gov/captive/providers/",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-17"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -2625,12 +3096,15 @@
     "phone": "803-904-8461",
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "palmetto-consulting-columbia",
     "firm_name": "Palmetto Consulting of Columbia, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Montana",
+      "Nevada",
       "North Carolina"
     ],
     "website": "https://www.palmettoconsulting.us/",
@@ -2639,7 +3113,11 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.palmettoconsulting.us/"
+      "https://www.palmettoconsulting.us/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3287"
     ]
   },
   {
@@ -2648,7 +3126,9 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "Hawaii",
+      "Montana",
       "North Carolina",
       "South Carolina",
       "Vermont"
@@ -2662,7 +3142,10 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://www.epicbrokers.com/services/captives/",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3287"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -2670,7 +3153,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -2703,19 +3186,24 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "perr-knight",
     "firm_name": "Perr&Knight",
     "category": "Captive Manager",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "Montana",
+      "Nevada"
     ],
     "website": "https://www.perrknight.com/",
     "captive_practice_url": "https://www.perrknight.com/",
     "description": "Delaware lists Perr&Knight as an authorized captive manager and Perr & Knight as an authorized captive actuary. The firm publishes perrknight.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://www.perrknight.com/"
+      "https://www.perrknight.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3293"
     ]
   },
   {
@@ -2725,19 +3213,23 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "pinnacle-actuarial-resources",
     "firm_name": "Pinnacle Actuarial Resources, Inc.",
     "category": "Actuarial & Feasibility",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "Montana",
+      "Nevada"
     ],
     "website": "https://pinnacleactuaries.com/",
     "captive_practice_url": "https://pinnacleactuaries.com/",
     "description": "Delaware lists Pinnacle Actuarial Resources, Inc. as an authorized captive actuary. The firm publishes pinnacleactuaries.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://pinnacleactuaries.com/"
+      "https://pinnacleactuaries.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3293"
     ]
   },
   {
@@ -2779,19 +3271,21 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "plante-moran",
     "firm_name": "Plante & Moran, PLLC",
     "category": "Independent Auditor",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "Nevada"
     ],
     "website": "https://www.plantemoran.com/",
     "captive_practice_url": "https://www.plantemoran.com/",
     "description": "Delaware lists Plante & Moran, PLLC as an authorized captive certified public accountant. The firm publishes plantemoran.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://www.plantemoran.com/"
+      "https://www.plantemoran.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf"
     ]
   },
   {
@@ -2822,6 +3316,8 @@
     "firm_name": "POPIC, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
+      "Georgia",
+      "Montana",
       "North Carolina",
       "South Carolina",
       "Utah"
@@ -2833,7 +3329,10 @@
       "https://popicllc.com/",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://insurance.utah.gov/captive/providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3287"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -2841,7 +3340,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "premier-insurance-management-services",
@@ -2986,18 +3485,65 @@
     ]
   },
   {
+    "slug": "rcmd",
+    "firm_name": "Riggs, Counselman, Michaels & Downes, Inc.",
+    "category": "Captive Manager",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "District of Columbia"
+    ],
+    "headquarters": null,
+    "website": "https://www.rcmd.com/",
+    "captive_practice_url": "https://www.rcmd.com/",
+    "contact_email": null,
+    "phone": null,
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "The District of Columbia lists Riggs, Counselman, Michaels & Downes, Inc. as an approved captive manager. The firm publishes risk-management and insurance services.",
+    "source_urls": [
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://www.rcmd.com/"
+    ],
+    "last_verified": "2026-12-29"
+  },
+  {
+    "slug": "rh-cpas",
+    "firm_name": "RH CPAs, PLLC",
+    "category": "Independent Auditor",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Montana",
+      "Nevada"
+    ],
+    "headquarters": "212 West Center Street, Lexington, NC 27292",
+    "website": "https://www.rh-accounting.com/",
+    "captive_practice_url": "https://www.rh-accounting.com/what-we-do/captive-insurance",
+    "contact_email": null,
+    "phone": "(336) 248-8281",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "RH CPAs, PLLC publishes captive audit services. Nevada lists the firm as an approved captive CPA, and the Montana Captive Insurance Association lists it for accounting.",
+    "source_urls": [
+      "https://www.rh-accounting.com/what-we-do/captive-insurance",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3292"
+    ],
+    "last_verified": "2026-12-29"
+  },
+  {
     "secondary_categories": [],
     "headquarters": null,
     "contact_email": null,
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "rhodium-program-management",
     "firm_name": "Rhodium Program Management, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "North Carolina"
     ],
     "website": "https://rhodiumprograms.com/",
@@ -3006,7 +3552,8 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://rhodiumprograms.com/"
+      "https://rhodiumprograms.com/",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ]
   },
   {
@@ -3061,9 +3608,12 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "Georgia",
       "Hawaii",
+      "Montana",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -3077,7 +3627,11 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.riskmgmtadvisors.com/atlas-insurance-management"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -3085,13 +3639,15 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "risk-partners",
     "firm_name": "Risk Partners Incorporated",
     "category": "Captive Manager",
     "domiciles_served": [
+      "District of Columbia",
+      "Georgia",
       "Hawaii",
       "North Carolina",
       "South Carolina",
@@ -3105,7 +3661,9 @@
       "https://cca.hawaii.gov/wp-content/uploads/2026/07/2026-Captive-Approved-Managers.pdf",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://insurance.utah.gov/captive/providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -3113,7 +3671,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "risk-services",
@@ -3121,6 +3679,7 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
       "North Carolina",
       "South Carolina",
       "Vermont"
@@ -3133,7 +3692,8 @@
       "https://dfr.vermont.gov/sites/finreg/files/documents/Approved%20Management%20Companies-12012025.pdf",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -3141,15 +3701,18 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "river-oak-risk",
     "firm_name": "River Oak Risk",
     "category": "Captive Manager",
     "domiciles_served": [
+      "District of Columbia",
+      "Georgia",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah"
     ],
     "website": "https://riveroakrisk.com/",
@@ -3161,14 +3724,17 @@
       "https://riveroakrisk.com/contact/",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://insurance.utah.gov/captive/providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ],
     "secondary_categories": [],
     "phone": null,
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -3201,12 +3767,13 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "rmc-consultants",
     "firm_name": "RMC Consultants, Ltd.",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "Nevada",
       "North Carolina"
     ],
     "website": "https://rmcgp.com/",
@@ -3215,7 +3782,8 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://rmcgp.com/"
+      "https://rmcgp.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf"
     ]
   },
   {
@@ -3246,6 +3814,7 @@
     "category": "Independent Auditor",
     "domiciles_served": [
       "Delaware",
+      "Nevada",
       "South Carolina",
       "Utah",
       "Vermont"
@@ -3258,7 +3827,8 @@
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-cpas-10312025.pdf",
       "https://insurance.utah.gov/captive/providers/",
       "https://www.captives.sc.gov/DocumentCenter/View/668/Approved-CPAs",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20CPA%20List%2002.05.2025.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -3266,7 +3836,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -3275,12 +3845,14 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "sbc-risk-management",
     "firm_name": "SBC Risk Management, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "North Carolina"
     ],
     "website": "https://www.sbcrisk.com/",
@@ -3289,7 +3861,9 @@
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
       "https://ww2.ncdoi.com/ApprovedManagers",
-      "https://www.sbcrisk.com/"
+      "https://www.sbcrisk.com/",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ]
   },
   {
@@ -3298,6 +3872,7 @@
     "category": "Actuarial & Feasibility",
     "domiciles_served": [
       "Delaware",
+      "Nevada",
       "South Carolina",
       "Utah",
       "Vermont"
@@ -3313,20 +3888,24 @@
       "https://dfr.vermont.gov/sites/finreg/files/documents/approved-actuaries-10312025.pdf",
       "https://insurance.utah.gov/captive/providers/",
       "https://www.captives.sc.gov/DocumentCenter/View/667/Approved-Actuaries",
-      "https://captive.delaware.gov/authorized-service-providers/"
+      "https://captive.delaware.gov/authorized-service-providers/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf"
     ],
     "secondary_categories": [],
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "somers-risk-consulting",
     "firm_name": "Somers Risk Consulting, Inc.",
     "category": "Captive Manager",
     "domiciles_served": [
+      "District of Columbia",
+      "Georgia",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah"
     ],
     "website": "https://somersriskconsulting.com/",
@@ -3336,7 +3915,10 @@
       "https://somersriskconsulting.com/",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://insurance.utah.gov/captive/providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -3344,7 +3926,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -3353,19 +3935,21 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "sotera-global-management",
     "firm_name": "Sotera Global Management",
     "category": "Captive Manager",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "Nevada"
     ],
     "website": "https://soteragm.com/",
     "captive_practice_url": "https://soteragm.com/",
     "description": "Delaware lists Sotera Global Management as an authorized captive manager. The firm publishes soteragm.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://soteragm.com/"
+      "https://soteragm.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf"
     ]
   },
   {
@@ -3373,6 +3957,7 @@
     "firm_name": "Specialty Captive Group, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
+      "Nevada",
       "North Carolina",
       "Utah",
       "Vermont"
@@ -3384,7 +3969,8 @@
       "https://dfr.vermont.gov/sites/finreg/files/documents/Approved%20Management%20Companies-12012025.pdf",
       "https://insurance.utah.gov/captive/providers/",
       "https://www.specialtyprogramgroup.com/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -3392,7 +3978,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -3401,19 +3987,21 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "spring-consulting-group",
     "firm_name": "Spring Consulting Group, LLC",
     "category": "Actuarial & Feasibility",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "Nevada"
     ],
     "website": "https://www.springgroup.com/",
     "captive_practice_url": "https://www.springgroup.com/",
     "description": "Delaware lists Spring Consulting Group, LLC as an authorized captive actuarial firm. The firm publishes springgroup.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://www.springgroup.com/"
+      "https://www.springgroup.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf"
     ]
   },
   {
@@ -3444,9 +4032,13 @@
     "category": "Captive Manager",
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "Hawaii",
+      "Nevada",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah"
     ],
     "website": "https://sternrisk.com/",
@@ -3458,7 +4050,11 @@
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://insurance.utah.gov/captive/providers/",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ],
     "secondary_categories": [],
     "contact_email": null,
@@ -3466,7 +4062,7 @@
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "stikeman-elliott",
@@ -3527,12 +4123,17 @@
       "British Columbia",
       "Cayman Islands",
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "Guernsey",
       "Hawaii",
       "Luxembourg",
+      "Montana",
+      "Nevada",
       "North Carolina",
       "South Carolina",
       "Tennessee",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -3563,9 +4164,14 @@
       "https://www.strategicrisks.com/wp-content/uploads/2026/02/Captive-Management-Services-Brochure-SW.-2.11.26.pdf",
       "https://www.strategicrisks.com/wp-content/uploads/2025/07/SRS-DomicileFlyer-North-Carolina.pdf",
       "https://www.strategicrisks.com/wp-content/uploads/2025/07/SRS-DomicileFlyer-Tennessee.pdf",
-      "https://www.strategicrisks.com/wp-content/uploads/2025/07/SRS-DomicileFlyer-Arizona.pdf"
+      "https://www.strategicrisks.com/wp-content/uploads/2025/07/SRS-DomicileFlyer-Arizona.pdf",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf"
     ],
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -3598,19 +4204,21 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "synergy-captive-strategies",
     "firm_name": "Synergy Captive Strategies, LLC",
     "category": "Captive Manager",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "Nevada"
     ],
     "website": "https://synergycaptives.com/",
     "captive_practice_url": "https://synergycaptives.com/",
     "description": "Delaware lists Synergy Captive Strategies, LLC as an authorized captive manager. The firm publishes synergycaptives.com.",
     "source_urls": [
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://synergycaptives.com/"
+      "https://synergycaptives.com/",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf"
     ]
   },
   {
@@ -3634,6 +4242,28 @@
       "https://ww2.ncdoi.com/ApprovedManagers",
       "https://synergyinsurance.net/"
     ]
+  },
+  {
+    "slug": "taylor-walker-consulting",
+    "firm_name": "Taylor-Walker Consulting, LLC",
+    "category": "Actuarial & Feasibility",
+    "secondary_categories": [],
+    "domiciles_served": [
+      "Nevada"
+    ],
+    "headquarters": "10619 So. Jordan Gateway, Suite 335, South Jordan, Utah 84095",
+    "website": "https://www.taylor-walker.com/",
+    "captive_practice_url": "https://www.taylor-walker.com/captive-insurance/",
+    "contact_email": null,
+    "phone": "(801) 562-5748",
+    "regulatory_license_ref": null,
+    "canadian_parent_experience": false,
+    "description": "Taylor-Walker Consulting, LLC publishes captive actuarial services. Nevada lists the firm as an approved captive actuary.",
+    "source_urls": [
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf",
+      "https://www.taylor-walker.com/captive-insurance/"
+    ],
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -3717,6 +4347,8 @@
       "British Virgin Islands",
       "Cayman Islands",
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "Missouri",
       "Nevada",
       "North Carolina",
@@ -3740,9 +4372,13 @@
       "https://www.cima.ky/upimages/commonfiles/FullListofInsuranceLicenseesbyLicenceTypeQ42022_1675280279.pdf",
       "https://www.captives.sc.gov/DocumentCenter/View/657/Approved-Captive-Managers",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers"
     ],
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "slug": "vnas-risk",
@@ -3777,12 +4413,17 @@
     ],
     "domiciles_served": [
       "Delaware",
+      "District of Columbia",
+      "Georgia",
       "Guernsey",
       "Hawaii",
       "Isle of Man",
       "Luxembourg",
+      "Montana",
+      "Nevada",
       "North Carolina",
       "South Carolina",
+      "Texas",
       "Utah",
       "Vermont"
     ],
@@ -3805,14 +4446,21 @@
       "https://www.caa.lu/en/operators/domicilaries/domicilaries",
       "https://www.wtwco.com/fr-lu/solutions/captives",
       "https://captive.delaware.gov/authorized-service-providers/",
-      "https://ww2.ncdoi.com/ApprovedManagers"
+      "https://ww2.ncdoi.com/ApprovedManagers",
+      "https://www.tdi.texas.gov/agent/documents/registered-captive-management-companies.xlsx",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Managers%20List%2002.10.2025.pdf",
+      "https://doi.nv.gov/uploadedFiles/doi.nv.gov/Content/Captive_Insurance/Captive%20Actuary%20List%2002042025.pdf",
+      "https://disb.dc.gov/page/approved-captive-managers",
+      "https://oci.georgia.gov/approved-captive-managers",
+      "https://csimt.gov/wp-content/uploads/2026/07/7-22-26-ApprovedCaptiveMgrs_-update-ongoing.pdf",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3287"
     ],
     "contact_email": null,
     "phone": null,
     "regulatory_license_ref": null,
     "headquarters": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24"
+    "last_verified": "2026-12-29"
   },
   {
     "secondary_categories": [],
@@ -3821,19 +4469,21 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "wilmington-trust",
     "firm_name": "Wilmington Trust",
     "category": "Banking & Asset Management",
     "domiciles_served": [
-      "Delaware"
+      "Delaware",
+      "District of Columbia"
     ],
     "website": "https://www.wilmingtontrust.com/",
     "captive_practice_url": "https://www.wilmingtontrust.com/institutional-client-services/corporate-trust/insurance-solutions/insurance-collateral-solutions",
     "description": "Wilmington Trust publishes insurance collateral solutions, including captive and corporate deductible trusts. The firm is part of M&T Bank.",
     "source_urls": [
       "https://www.wilmingtontrust.com/institutional-client-services/corporate-trust/insurance-solutions/insurance-collateral-solutions",
-      "https://www.wilmingtontrust.com/"
+      "https://www.wilmingtontrust.com/",
+      "https://disb.dc.gov/page/approved-captive-managers"
     ]
   },
   {
@@ -3911,21 +4561,23 @@
     "phone": null,
     "regulatory_license_ref": null,
     "canadian_parent_experience": false,
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-29",
     "slug": "womble-bond-dickinson",
     "firm_name": "Womble Bond Dickinson (US) LLP",
     "category": "Legal & Tax Counsel",
     "domiciles_served": [
+      "Arizona",
       "Delaware",
+      "Montana",
       "North Carolina",
-      "Tennessee",
-      "Arizona"
+      "Tennessee"
     ],
     "website": "https://www.womblebonddickinson.com/us/",
     "captive_practice_url": "https://www.womblebonddickinson.com/us/sectors/insurance/captive-insurance",
     "description": "Womble Bond Dickinson publishes a captive insurance practice and states that it is present in Delaware, North Carolina, and Tennessee and has captive experience in Arizona.",
     "source_urls": [
-      "https://www.womblebonddickinson.com/us/sectors/insurance/captive-insurance"
+      "https://www.womblebonddickinson.com/us/sectors/insurance/captive-insurance",
+      "https://www.mtcaptives.org/i4a/pages/index.cfm?pageid=3544"
     ]
   }
 ]
