@@ -4318,7 +4318,7 @@
   {
     "slug": "rhode-island",
     "name": "Rhode Island",
-    "summary": "Rhode Island licenses captive insurance companies under R.I. Gen. Laws chapter 27-43 (Captive Insurance Companies), first enacted by P.L. 1988, ch. 76, and regulates them through the Captive Insurance Unit of the Insurance Division of the Department of Business Regulation (DBR), under 230-RICR-20-45-10 (Captive Insurance Financial Regulation). Chapter 27-43 defines subsidiary (pure), association, and industrial insured captive insurance companies, and includes captives organized as protected cell companies under the Protected Cell Companies Act (chapter 27-64); DBR's captive page and application form also list risk retention group, sponsored, branch, agency, and special purpose financial captives, although chapter 27-43 does not define those types. Minimum capital and surplus totals $250,000 for a subsidiary captive, $750,000 for an association captive, and $500,000 for an industrial insured captive (§§ 27-43-4, 27-43-5). Fees are a $1,000 nonrefundable application fee and a $500 annual license fee (§ 27-43-3(d)), and premium tax is tiered from 0.2% down to 0.0375% on direct premiums with a $2,500 minimum (§ 27-43-9). DBR does not publish a list or count of Rhode Island-domiciled captives, a captive-unit staff count, or licensing turnaround time, and no official Rhode Island captive insurance association site was found.",
+    "summary": "Rhode Island licenses captive insurance companies under R.I. Gen. Laws chapter 27-43 (Captive Insurance Companies), first enacted by P.L. 1988, ch. 76, and regulates them through the Captive Insurance Unit of the Insurance Division of the Department of Business Regulation (DBR), under 230-RICR-20-45-10 (Captive Insurance Financial Regulation). Chapter 27-43 defines subsidiary (pure), association, and industrial insured captive insurance companies, and includes captives organized as protected cell companies under the Protected Cell Companies Act (chapter 27-64); DBR's captive page and application form also list risk retention group, sponsored, branch, agency, and special purpose financial captives, although chapter 27-43 does not define those types. Minimum capital and surplus totals $250,000 for a subsidiary captive, $750,000 for an association captive, and $500,000 for an industrial insured captive (§§ 27-43-4, 27-43-5). Fees are a $1,000 nonrefundable application fee and a $500 annual license fee (§ 27-43-3(d)), and premium tax is tiered from 0.2% down to 0.0375% on direct premiums with a $2,500 minimum (§ 27-43-9). Rhode Island had zero domiciled captive insurers as of December 2026, per regulator correspondence, December 2026, and the regulator gave the captive-unit staff count and licensing turnaround time as not applicable, and no official Rhode Island captive insurance association site was found.",
     "jurisdiction": "Onshore (USA)",
     "legislation": "R.I. Gen. Laws chapter 27-43 (Captive Insurance Companies), §§ 27-43-1 to 27-43-13",
     "min_capital": {
@@ -4332,7 +4332,7 @@
     "tax_notes": "Under R.I. Gen. Laws § 27-43-9, each captive insurance company pays the Division of Taxation on or before 1 March. Direct premiums (net of return premiums, including dividends on unabsorbed premiums or premium deposits) are taxed at 0.2% on the first $20 million, 0.15% on the next $20 million, 0.1% on the next $20 million, and 0.0375% thereafter (§ 27-43-9(a)). Assumed reinsurance premiums are taxed at 0.1125% on the first $20 million, 0.075% on the next $20 million, 0.025% on the next $20 million, and 0.0125% thereafter, excluding risks taxed on a direct basis and certain loss-reserve assumption transfers (§ 27-43-9(b)). If aggregate tax is less than $2,500, the captive pays $2,500 (§ 27-43-9(c)). Two or more captives under common ownership and control are taxed as a single captive (§ 27-43-9(d)–(e)). Captives are not subject to the gross premium tax under chapter 17 of title 44 (§ 27-43-9(f)). Ten percent of premiums taxed under § 27-43-9 and fees and assessments from administering chapter 27-43 are credited to the Captive Insurance Regulatory and Supervision Fund (§ 27-43-13).",
     "contact_name": null,
     "contact_email": "DBR.companylicensing@dbr.ri.gov",
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-29",
     "source_urls": [
       "https://dbr.ri.gov/insurance/insurance-companies/captive-insurance",
       "https://dbr.ri.gov/sites/g/files/xkgbur696/files/2024-11/INS_RI%20Captive%20Insurance%20Application_10-31-2024.pdf",
@@ -4349,7 +4349,10 @@
       "https://rules.sos.ri.gov/regulations/part/230-20-45-10"
     ],
     "legislation_year": 1988,
-    "stats": null,
+    "stats": {
+      "reporting_year": 2026,
+      "total_captives": 0
+    },
     "types_allowed": [
       "Subsidiary captive insurance companies (pure captives)",
       "Association captive insurance companies",
