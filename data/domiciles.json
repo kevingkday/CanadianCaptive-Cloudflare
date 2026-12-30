@@ -609,6 +609,66 @@
     }
   },
   {
+    "slug": "belize",
+    "name": "Belize",
+    "summary": "Belize licenses insurers, including captives, under the Insurance Act, No. 30 of 2023, which the Office of the Supervisor of Insurance and Private Pensions says came into effect on 1 October 2023 and replaced the Insurance Act, Chapter 251, and the International Insurance Act, Chapter 269. The Supervisor's 5 October 2023 news release states that the Act categorises licences for insurers conducting business in Belize and from within Belize, including international insurers, captives, reinsurers and other classes. Category 2 is insurance business, other than reinsurance, carried on outside Belize from within Belize, divided by the share of net written premium that originates from the insurer's related business and by whether annual net earned premium is below BZ$15 million. Category 3 is reinsurance and such other related business as the Supervisor approves. The Insurance (Fees) Regulations 2026, Statutory Instrument No. 19 of 2026, in force from 1 January 2026, list a separate Captive row under Category 3 Reinsurance. The Act text published by the Supervisor uses the phrase related business in section 14 and does not define that phrase in the interpretation section reviewed. Minimum capital under section 17 is BZ$100,000, BZ$200,000 or BZ$300,000 for Category 2(i) general, long-term or composite business; BZ$150,000, BZ$300,000 or BZ$450,000 for Category 2(ii); and BZ$200,000, BZ$400,000 or BZ$600,000 for Category 2(iii). Section 17 does not state a capital floor for Category 2(iv). Category 3 capital is BZ$25,000,000 for general or long-term business and BZ$50,000,000 for composite business, and section 17 does not state a separate capital amount for the captive row in the fees schedule. A Category 2, 3 or 4 insurer files the name of a licensed insurance manager resident in Belize, keeps a registered office in Belize, and has either management in Belize and at least one resident director, or a registered insurance manager and an approved attorney-at-law resident in Belize. A segregated company may be used; each portfolio and the company is allocated to a category, and the company minimum capital is the highest minimum of any of its portfolios. The Supervisor does not publish a captive census, a staff count, or a licensing-day standard. The published contact email is info@osipp.gov.bz.",
+    "jurisdiction": "Offshore",
+    "legislation": "Insurance Act, No. 30 of 2023, and the Insurance (Fees) Regulations 2026, Statutory Instrument No. 19 of 2026",
+    "legislation_year": 2023,
+    "min_capital": {
+      "Category 2(i)": "General BZ$100,000; long-term BZ$200,000; composite BZ$300,000 (Insurance Act, section 17(2)(a), and the Supervisor's licensing page). Category 2(i) is insurance outside Belize from within Belize where at least 95 percent of net written premiums originate from the insurer's related business and annual net earned premiums are less than BZ$15 million (section 14(b)(i)).",
+      "Category 2(ii)": "General BZ$150,000; long-term BZ$300,000; composite BZ$450,000 (section 17(2)(b)). Over 50 percent of net premiums written originate from related business, and annual net earned premiums are less than BZ$15 million (section 14(b)(ii)).",
+      "Category 2(iii)": "General BZ$200,000; long-term BZ$400,000; composite BZ$600,000 (section 17(2)(c)). Fifty percent or less of net premiums written originate from related business, and annual net earned premiums are less than BZ$15 million (section 14(b)(iii)).",
+      "Category 2(iv)": "Fifty percent or less of net written premiums originate from related business, and annual net earned premiums are equal to or greater than BZ$15 million (section 14(b)(iv)). Section 17(2) and the Supervisor's licensing page state capital for Category 2(i), 2(ii) and 2(iii) and do not state a Category 2(iv) capital floor.",
+      "Category 3": "General BZ$25,000,000; long-term BZ$25,000,000; composite BZ$50,000,000 (section 17(2)(d)). Category 3 is reinsurance and such other related business as the Supervisor approves (section 14(c)). The 2026 fees schedule lists a Captive row under Category 3. Section 17 does not state a separate capital amount for that captive row.",
+      "Segregated company": "Each segregated portfolio and the company is allocated to a licence category. The minimum capital requirement applies to the overall company and is the highest minimum corresponding to the licence category of any of its segregated portfolios (section 17(3)).",
+      "Form and additional capital": "Capital is fully paid-up in cash or cash equivalent, maintained as a minimum, deposited with an approved financial institution in Belize, and not removed without the Supervisor's prior written permission (section 17(2)). The Supervisor may require capital above the stated minima (section 17(6)). Categories 2(ii), 2(iii), 3 and 4(ii) must also comply with a prescribed capital requirement defined in regulations (section 126)."
+    },
+    "tax_notes": "The Insurance Act does not impose a premium tax. Section 123 exempts contracts of insurance of a Category 2, 3 or 4 licensee from stamp duty, exempts that insurance business from currency exchange-control restrictions, and provides that no foreign exchange levy is payable on that business. The Insurance (Fees) Regulations 2026 charge a premium-based licence fee of 1 percent of gross premium income for each Category 2 row and for a Category 3 captive. The Income and Business Tax (Amendment) Act, No. 40 of 2024, in force on 1 January 2025, provides that from the first day of the basis year 2020 no tax is charged on the chargeable income of any person other than an employed person, subject to the petroleum and designated-processing-area rates in that section. The Belize Tax Service Business Tax Guide of 29 September 2025 reprints the Ninth Schedule, which taxes receipts of an insurance company licensed under the Insurance Act at 1.75 percent. The same 2024 amendment allows the Commissioner, on application, to grant a company not carrying on trade or business in Belize a Certificate of Tax Exemption. Whether a particular Category 2 or Category 3 captive is carrying on business in Belize, and whether that certificate is granted, is determined under those tax provisions and is not set by the Insurance Act.",
+    "contact_name": null,
+    "contact_email": "info@osipp.gov.bz",
+    "last_verified": "2026-12-30",
+    "source_urls": [
+      "https://osipp.gov.bz/insurance-4/",
+      "https://osipp.gov.bz/licensing-information/",
+      "https://osipp.gov.bz/insurance-legislation/",
+      "https://osipp.gov.bz/wp-content/uploads/2023/10/Act-No.-30-of-2023-Insurance.pdf",
+      "https://osipp.gov.bz/wp-content/uploads/2024/09/Act-No.-18-of-2024-Insurance-Amendment-Act-2024.pdf",
+      "https://osipp.gov.bz/wp-content/uploads/2026/03/SI-No-19-of-2026-insurance.pdf",
+      "https://osipp.gov.bz/wp-content/uploads/2024/04/WB-Press-Release-Belize-Insurance-Act-.pdf",
+      "https://media.bts.gov.bz/uploads/Act_No_40_of_2024_Income_and_Business_Tax_Amendment_Act_2024_b6bf496b66.pdf",
+      "https://media.bts.gov.bz/uploads/Business_Tax_Guide_20250929_fc95296232.pdf"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Category 2(i) insurer, insurance other than reinsurance outside Belize from within Belize, with at least 95 percent of net written premiums from related business and annual net earned premiums below BZ$15 million",
+      "Category 2(ii), 2(iii) and 2(iv) insurers, with lower related-business premium shares, and with Category 2(iv) covering annual net earned premiums of BZ$15 million or more",
+      "Category 3 reinsurance, including the Captive row in the Insurance (Fees) Regulations 2026",
+      "Segregated companies, with each portfolio allocated to a licence category",
+      "Category 1 domestic insurance and Category 4 capital-raising or Supervisor-agreed insurance, which are separate licence categories"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Insurance (Fees) Regulations 2026, in force 1 January 2026: Category 2 application fee $1,000 and initial licence fee $5,000 for each Category 2 row. Category 3 captive application fee $500 and initial licence fee $1,000. Other Category 3 reinsurers pay an application fee of $1,000 and an initial licence fee of $5,000. Application fees are non-refundable. Initial licence fees are payable on approval and before business starts. A segregated portfolio company allocated to any category pays an application fee of $500 and an initial licence fee of $4,000. The Supervisor's licensing page still states an insurance-company application fee of BZ$500 and an initial licence fee of BZ$5,000; the 2026 regulations are the current schedule.",
+      "annual_fees": "Category 2 annual licence or renewal fee $5,000 plus 1 percent of gross premium income. Category 3 captive annual fee $500 plus 1 percent of gross premium income. A segregated portfolio company pays $4,000 plus $1,000 per cell. Regulation 4 requires the flat fee of $5,000 to be paid to the Financial Secretary by 1 January, and the premium-based fee within four months of the close of the financial year under section 243 of the Insurance Act. The captive annual flat fee in the schedule is $500, not $5,000.",
+      "premium_tax_rate": "No premium tax is imposed by the Insurance Act. The 2026 fees regulations charge 1 percent of gross premium income as part of the annual licence fee for Category 2 insurers and for a Category 3 captive. The Belize Tax Service guide lists business tax of 1.75 percent on receipts of an insurance company licensed under the Insurance Act."
+    },
+    "annual_filing_requirements": "Section 91 requires a company, within four months of the end of each financial year, or within an extension of not more than two months allowed in writing, to submit two copies of a balance sheet and cash-flow statement prepared under International Financial Reporting Standards, a profit and loss account, separate revenue accounts for each class, an analysis of long-term policies in force, an asset certificate, an independent auditor's certificate that the company is not in breach of the minimum allowable risk-based solvency requirement, the auditor's management letter, and any other documents the Supervisor requires. Unaudited quarterly financial statements are due within 30 days of the end of the quarter. The Supervisor may require licensed insurers other than Category 1 insurers to provide financial data in the manner prescribed by regulations. A Category 2, 3 or 4 insurer keeps a registered office in Belize and files the name and address of its insurance manager where that appointment corresponds (section 13(1)(g) and section 90).",
+    "applicable_legislation": "Insurance Act, No. 30 of 2023, gazetted 25 July 2023. The Supervisor's news release of 5 October 2023 states that the Act came into effect on 1 October 2023 and replaced the Insurance Act, Chapter 251, and the International Insurance Act, Chapter 269. Section 249 provides that the Act comes into operation on a day appointed by the Minister by Gazette order. Licence categories are section 14. Capital is section 17. Category 2, 3 and 4 requirements, including the stamp-duty, exchange-control and foreign-exchange-levy exemptions, are Part IV, sections 121 to 128. Financial filings are section 91. The Insurance (Amendment) Act, No. 18 of 2024, gazetted 17 August 2024, amends the 2023 Act. Fees are the Insurance (Fees) Regulations 2026, Statutory Instrument No. 19 of 2026, gazetted 24 January 2026, in force 1 January 2026, which revoke the Insurance (Fees) Regulations 2011. Income tax and the certificate of exemption for a company not carrying on trade or business in Belize are the Income and Business Tax (Amendment) Act, No. 40 of 2024. Business-tax rates are the Ninth Schedule as reprinted in the Belize Tax Service Business Tax Guide of 29 September 2025.",
+    "captive_administrator": {
+      "name": "Office of the Supervisor of Insurance and Private Pensions",
+      "email": "info@osipp.gov.bz",
+      "phone": "+501 822-3808",
+      "fax": null
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Office of the Supervisor of Insurance and Private Pensions",
+      "address": "Mountain View Complex, 1643 Mountain View Boulevard, City of Belmopan, Belize C.A.",
+      "website": "https://osipp.gov.bz/insurance-4/"
+    }
+  },
+  {
     "name": "Bermuda",
     "slug": "bermuda",
     "jurisdiction": "Offshore",
@@ -4429,6 +4489,67 @@
     ]
   },
   {
+    "slug": "seychelles",
+    "name": "Seychelles",
+    "summary": "Seychelles licenses captive insurance business under the Insurance Act, 2008 (Act 11 of 2008), in force from 1 April 2008. The Financial Services Authority publishes a consolidated text showing the law to 20 December 2018. Captive insurance business means insurance business where the insured is an affiliated company of the insurer. An affiliated company includes a holding company, subsidiary, or member of the same group by common ownership or control. Non-domestic insurance business is restricted to non-Seychelles policies and includes captive insurance business. The Insurance (Non-Domestic Insurance Business) Regulations, 2009, require paid-up capital of at least $25,000, or the equivalent in a freely convertible currency, where the applicant proposes to carry on solely captive insurance business, maintained in a bank licensed in Seychelles. The margin of solvency of a non-domestic captive insurer is its paid-up capital. The Authority may specify a lesser paid-up capital if the applicant provides an adequate guarantee. The Authority's licensing and registration fee schedule, version 5 July 2022, lists a captive insurer application fee of US$1,000 and an annual licence fee of US$1,500. The Insurance Fees Regulations, 2009, as reproduced with the Act text on the Authority's site, state a non-domestic insurer application fee of $1,000 and an annual licence fee of $1,000 for a non-domestic insurer solely carrying on captive insurance business. The 2022 schedule says that legislation prevails if the two differ. The Insurance (Amendment) Act, 2018, in force on 1 January 2019, repealed section 122 and the Second Schedule, which had granted non-domestic insurers exemptions including from the Business Tax Act. The Authority's Circular No. 7 of 2021 states that, from 1 July 2021, no non-domestic insurer can enjoy that tax exemption and that non-domestic insurers are subject to the general rates under the Business Tax Act. The Seychelles Revenue Commission states that, from January 2022, a company pays business tax of 15 percent on the first SCR 1 million of taxable income and 25 percent above that, and its rates sheet lists insurance companies at 25 percent on the first SR 1,000,000 and 33 percent on the remainder. The Authority's insurance register lists Acclime Captive Insurance Limited as carrying on captive general insurance business. The register does not publish a captive census total, a staff count, or a licensing-day standard. Insurance-sector queries are published at igp.supervision@fsaseychelles.sc.",
+    "jurisdiction": "Offshore",
+    "legislation": "Insurance Act, 2008 (Act 11 of 2008), consolidated to 20 December 2018, and the Insurance (Non-Domestic Insurance Business) Regulations, 2009",
+    "legislation_year": 2008,
+    "min_capital": {
+      "Non-domestic insurer solely carrying on captive insurance business": "Paid-up capital of at least $25,000, or its equivalent in a currency fully convertible to other internationally accepted currency (Insurance (Non-Domestic Insurance Business) Regulations, 2009, regulation 4(1)(a)(iii)). The regulations use $ for the United States dollar.",
+      "Other non-domestic insurer": "Paid-up capital of at least $100,000 for general insurance business, long-term insurance business, or both, and at least $50,000 where the applicant proposes to carry on solely reinsurance business (regulation 4(1)(a)(i) and (ii)).",
+      "Bank account": "The paid-up capital is maintained in an account of the applicant with a bank licensed under the Financial Institutions Act to carry on banking business in Seychelles, evidenced by a bank certificate, when the application is made and at any later time the Authority requires (regulation 4(1)(b)). The Authority's insurance FAQ states that domestic and non-domestic insurers maintain paid-up capital in a Seychelles bank account at all times.",
+      "Lower capital": "The Authority may, having regard to the extent and volume of the proposed business, specify a lesser amount of paid-up capital if the applicant provides an adequate guarantee on terms acceptable to the Authority (regulation 4(2)).",
+      "Margin of solvency": "The margin of solvency of a non-domestic captive insurer is its paid-up capital (regulation 5(4)). A non-domestic insurer carrying on general insurance business, other than as stated for a captive, maintains the asset-over-liability margins in regulation 5(1)."
+    },
+    "tax_notes": "The Insurance (Amendment) Act, 2018, Act 20 of 2018, in force on 1 January 2019, repealed section 122 and the Second Schedule of the Insurance Act. Those provisions had entitled a person licensed for non-domestic insurance business to exemptions that included the whole of the Business Tax Act. The amendment continued the former exemption until 30 June 2021 only for a person licensed for non-domestic insurance business on or before 16 October 2017. The Financial Services Authority's Circular No. 7 of 2021, dated 30 June 2021, states that from 1 July 2021 no non-domestic insurer can enjoy the tax exemption and that non-domestic insurers are subject to the general tax rates under the Business Tax Act. Captive insurance business is included in non-domestic insurance business. The Seychelles Revenue Commission FAQ states that, effective January 2022, a company pays business tax of 15 percent on the first SCR 1 million and 25 percent above SCR 1 million. The Commission's rates sheet, effective 1 January 2022, lists telecommunication service providers, banks, insurance companies, and alcohol and tobacco manufacturers at 25 percent on the first SR 1,000,000 of taxable income and 33 percent on the remainder, and says the rates did not change. The Insurance Act does not impose a premium tax. No captive-specific business-tax rate was found in the Commission pages reviewed.",
+    "contact_name": null,
+    "contact_email": "igp.supervision@fsaseychelles.sc",
+    "last_verified": "2026-12-30",
+    "source_urls": [
+      "https://fsaseychelles.sc/component/edocman/consolidated-insurance-act-2008-to-20th-december-2018/download?Itemid=0",
+      "https://fsaseychelles.sc/component/edocman/insurance-amendment-act-2018/download?Itemid=0",
+      "https://fsaseychelles.sc/component/edocman/non-domestic-insurance-business-regulations-2009/download?Itemid=0",
+      "https://fsaseychelles.sc/images/Insurance-Act-2008.pdf",
+      "https://fsaseychelles.sc/images/Licensing_and_Registration_Fees.pdf",
+      "https://fsaseychelles.sc/regulated-entities/insurance",
+      "https://fsaseychelles.sc/media-corner/faqs",
+      "https://fsaseychelles.sc/media-corner/press-releases/general-announcements/seychelles-legislation-complies-to-beps-standard",
+      "https://fsaseychelles.sc/component/edocman/circular-no-7-of-2021-cessation-of-the-grandfathering-period/download?Itemid=0",
+      "https://fsaseychelles.sc/legal-framework/legislations",
+      "https://src.gov.sc/faq/",
+      "https://www.src.gov.sc/wp-content/uploads/2023/02/rates.pdf",
+      "https://src.gov.sc/seychelles-tax-system/"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Non-domestic insurer solely carrying on captive insurance business, where the insured is an affiliated company of the insurer",
+      "Other non-domestic insurance business, restricted to non-Seychelles policies",
+      "Domestic insurers, reinsurers, insurance managers and principal insurance representatives, which are separate licence types",
+      "Protected cell companies appear on the Authority's insurance register; the Insurance Act text reviewed allows the Authority to specify additional requirements for the audited financial statements of protected cell companies"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "The Financial Services Authority's licensing and registration fee schedule, version 5 July 2022, lists a captive insurer application fee of US$1,000. The Insurance Fees Regulations, 2009, First Schedule, state an application fee of $1,000 for a non-domestic insurer. The schedule says it is indicative and that legislation prevails in a discrepancy. Company incorporation fees are not set in the Insurance Act.",
+      "annual_fees": "The Authority's 5 July 2022 fee schedule lists a captive insurer annual licence fee of US$1,500. The Insurance Fees Regulations, 2009, Second Schedule, state an annual licence fee of $1,000 for a non-domestic insurer solely carrying on captive insurance business, and $1,500 for a non-domestic insurer carrying on general or long-term insurance business. The Insurance Fees Amendment Regulations, 2020, are published by the Authority as a scanned instrument; the figures used here are the Authority's 2022 schedule, which the schedule itself says yields to the legislation if they differ. The Act provides that a licence is issued on payment of the prescribed fee. The one-month lapse rule in sections 73 and 76 applies to a principal insurance representative and a sub-agent, and is not restated here as an insurer-licence rule.",
+      "premium_tax_rate": "No premium tax is imposed by the Insurance Act. From 1 July 2021 a non-domestic insurer, including a captive, is subject to the general rates under the Business Tax Act (Circular No. 7 of 2021). The Seychelles Revenue Commission states a company rate of 15 percent on the first SCR 1 million and 25 percent above that from January 2022, and its rates sheet lists insurance companies at 25 percent on the first SR 1,000,000 and 33 percent on the remainder."
+    },
+    "annual_filing_requirements": "An insurer has its financial condition assessed annually by its actuary (section 45). Accounts are audited annually (section 48). At the end of each financial year the insurer prepares a balance sheet, a profit and loss account or revenue account, and a revenue account for each category of business for which separate accounts are required (section 47). Those accounts, certificates, reports and returns are signed by two directors and by the auditor or actuary and submitted to the Authority within 3 months after the end of the period to which they relate (section 49). A foreign company carrying on non-domestic insurance business submits the financial statements and returns required by the Act only to the Authority (section 49(4)). The Authority may specify additional requirements for the audited financial statements of protected cell companies (section 47(7)). Amounts are shown in Seychelles rupees or in another currency the Authority approves. The insurance FAQ states that a non-domestic insurer without a physical presence in Seychelles is not required to appoint a principal insurance representative and that the company secretary may suffice.",
+    "applicable_legislation": "Insurance Act, 2008, Act 11 of 2008, in force 1 April 2008. The Financial Services Authority publishes a consolidated text to 20 December 2018, in which captive insurance business is defined in the interpretation section, non-domestic insurance business includes captive insurance business, section 122 is marked repealed, and the Second Schedule is marked repealed. Insurance (Amendment) Act, 2018, Act 20 of 2018, in force 1 January 2019, repealed section 122 and the Second Schedule and preserved the former exemption until 30 June 2021 for a non-domestic insurer licensed on or before 16 October 2017. Insurance (Non-Domestic Insurance Business) Regulations, 2009, in force 2 February 2009, regulation 4 on paid-up capital and regulation 5(4) on the captive margin of solvency. Insurance Fees Regulations, 2009, and Insurance Fees Amendment Regulations, 2020. The Authority's fee schedule of 5 July 2022. Circular No. 7 of 2021 on cessation of the grandfathering period. Business tax rates are published by the Seychelles Revenue Commission.",
+    "captive_administrator": {
+      "name": "Financial Services Authority Seychelles",
+      "email": "igp.supervision@fsaseychelles.sc",
+      "phone": "+248 438 0800",
+      "fax": "+248 438 0888"
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Financial Services Authority Seychelles",
+      "address": "Bois De Rose Avenue, P.O. Box 991, Victoria, Mahe, Seychelles",
+      "website": "https://fsaseychelles.sc/regulated-entities/insurance"
+    }
+  },
+  {
     "name": "Singapore",
     "summary": "Singapore licenses captive insurers under the Insurance Act 1966. A captive insurer is an insurer whose licence is restricted to insurance business that consists principally of the risks of its related corporations. Before licensing, the applicant must have paid-up ordinary share capital, or an equivalent the Monetary Authority of Singapore recognises, of at least S$400,000. Shareholders' equity and surplus, less contingent liabilities, must at all times be at least S$400,000 plus the GSIF amount defined for a Singapore-policy general fund. The prescribed annual fee is S$6,000. IRAS publishes a flat corporate income tax rate of 17 percent of chargeable income. Qualifying income of an approved captive insurer is exempt, taxed at 10 percent, or taxed at 10 or 15 percent, depending on when the approval was granted and which rate was approved. On 14 December 2026 the MAS Financial Institutions Directory listed 86 captive insurer licences: 1 life, 78 general and 7 composite. An MAS overview page still states that Singapore had 79 captive insurers as of 15 January 2021. MAS says processing a complete application takes up to 3 months. The Singapore Captive Insurance Association is the domicile association.",
     "jurisdiction": "Onshore",
@@ -4679,6 +4800,72 @@
       "name": "South Dakota Division of Insurance, Department of Labor and Regulation",
       "address": "124 South Euclid Avenue, 2nd Floor, Pierre, SD 57501",
       "website": "https://dlr.sd.gov/insurance/default.aspx"
+    }
+  },
+  {
+    "slug": "st-kitts",
+    "name": "St. Kitts",
+    "summary": "St. Kitts licenses captive insurance companies under the Captive Insurance Companies Act, Chapter 21.20. The Act is Act 12 of 2006, in force on 7 September 2006, and the Law Commission revised edition shows the law as at 31 December 2017, incorporating Acts 1 and 36 of 2011. The Act defines the State as the Island of St. Christopher, also known as St. Kitts, and is distinct from the Nevis international-insurance regime. The Financial Services Regulatory Commission, St. Kitts Branch, publishes the captive pages, and the Registrar of Captive Insurance Companies grants the licence. A captive is a pure, association or group captive. A pure captive insures only the risks of its parent and affiliated companies or controlled unaffiliated businesses. An association captive insures the member organisations of its association and their affiliated companies. A group captive may insure risks of unaffiliated persons for not more than one-third of its insurance business. A small captive is a captive whose annual net written premiums, or if greater direct written premiums, do not exceed EC$4,050,000. A captive may establish segregated accounts. Minimum unimpaired capital and surplus is EC$607,000 for a pure captive, EC$810,000 for an association captive and EC$1,080,000 for a group captive, and EC$54,000, EC$67,000 and EC$81,000 for the corresponding small captives. The Registrar sets capital for a segregated account. A captive other than a small captive pays a non-refundable application fee of EC$1,620 and a licence and renewal fee of EC$8,100. A small captive pays EC$540 and EC$2,160. The Commission's licensing page states the same amounts as US$600 and US$3,000, and US$200 and US$800. A captive licensed under the Act and underwriting solely insurance risks outside the State is eligible for exemption from income tax on those profits under the Exempt Insurance Companies Act, Chapter 21.08, and the licence application is deemed an application for that exemption. The Law Commission index still lists Chapter 21.08 as at 31 December 2020, showing the law as at 31 December 2002. The St. Kitts and Nevis Information Service reported that the corporate income tax rate for corporations registered in the Federation was set at 25 percent from 1 January 2024. The Commission does not publish a captive census, a staff count, or a licensing-day standard. The published contact email is info@fsrc.kn.",
+    "jurisdiction": "Offshore",
+    "legislation": "Captive Insurance Companies Act, Chapter 21.20 (Act 12 of 2006), as amended by Acts 1 and 36 of 2011",
+    "legislation_year": 2006,
+    "min_capital": {
+      "Pure captive insurance company": "Unimpaired paid-in capital and surplus of not less than EC$607,000 (Captive Insurance Companies Act, section 15(1)(a), and the Commission's licensing page).",
+      "Association captive insurance company": "Not less than EC$810,000 (section 15(1)(b)).",
+      "Group captive insurance company": "Not less than EC$1,080,000 (section 15(1)(c)).",
+      "Small pure captive insurance company": "Not less than EC$54,000 (section 15(2)(a)). A small captive is a captive whose annual net written premiums, or if greater direct written premiums, do not exceed EC$4,050,000.",
+      "Small association captive insurance company": "Not less than EC$67,000 (section 15(2)(b)).",
+      "Small group captive insurance company": "Not less than EC$81,000 (section 15(2)(c)).",
+      "Segregated account": "An amount determined by the Registrar (section 15(1)(d)).",
+      "Additional capital and provisional licence": "The Registrar may prescribe additional capital and surplus based on the class, volume and nature of the business (section 15(3)), and must develop guidelines for additional capital for a small captive with annual premium income of more than EC$270,000 (section 15(4)). Earned premium accrued within 90 days of licensing may be applied to surplus, but a captive other than a small captive must have at least EC$135,000 of capital and surplus on the date the licence is issued, and a small captive must have at least one-tenth of the amount required by section 15(2) and (3). Until full compliance, the licence is provisional and does not permit insurance of unaffiliated persons other than controlled unaffiliated businesses. If full compliance is not established within 90 days, the Registrar rescinds the licence (section 15(6) and (7)).",
+      "Margin of solvency": "The margin of solvency in section 54 of the Insurance Act, Chapter 21.11, applies to captive insurance companies (section 16(1), as amended by Act 1 of 2011). For classes other than life and long-term business, contingent and prospective liabilities do not include incurred-but-not-reported losses or unincurred losses under outstanding contracts (section 16(4)). The Registrar may require a greater margin or a different formula (section 16(5))."
+    },
+    "tax_notes": "Section 33 of the Captive Insurance Companies Act provides that a captive licensed under the Act and underwriting solely insurance risks outside the State is eligible for exemption from income tax on profits or income derived from that business, pursuant to the Exempt Insurance Companies Act, Chapter 21.08. The captive licence application, setting out a business plan to underwrite solely risks outside the State, is deemed an application for that exemption, and no separate application is required. The Exempt Insurance Companies Act, revised edition showing the law as at 31 December 2002, exempts an insurance company carrying on business in accordance with that Act from income tax on profits or income derived from that business, if the underwriting profits and losses arise solely on insurance risks undertaken outside Saint Christopher and Nevis, other than business with other companies granted the same exemption, and if the company complies with prescribed rules. The Law Commission's 2020 revised-edition index still lists Chapter 21.08. The Captive Insurance Companies Act does not impose a premium tax. The St. Kitts and Nevis Information Service reported on 13 December 2023 that the Prime Minister announced the corporate income tax rate for corporations registered in the Federation would be set at 25 percent effective 1 January 2024. The Inland Revenue Department states that a corporation granted a tax holiday must still file an income tax return. Whether a particular St. Kitts captive currently holds an exemption under Chapter 21.08 is determined under that Act and is not restated as a current grant on the Commission's captive pages.",
+    "contact_name": null,
+    "contact_email": "info@fsrc.kn",
+    "last_verified": "2026-12-30",
+    "source_urls": [
+      "https://www.fsrc.kn/insurance/captive-insurance-companies",
+      "https://www.fsrc.kn/insurance/captive-insurance-companies/types-of-captive-insurance-companies",
+      "https://fsrc.kn/insurance/captive-insurance-companies/licensing-requirements-for-captive-insurance-companies",
+      "https://www.fsrc.kn/insurance/captive-insurance-companies/licence-process",
+      "https://fsrc.kn/about",
+      "https://lawcommission.gov.kn/wp-content/documents/Act17TOC/Ch-21_20-Captive-Insurance-Companies-Act.pdf",
+      "https://lawcommission.gov.kn/wp-content/documents/Revised-Acts-of-St-Kitts-and-Nevis/Revised-Acts-of-St-Kitts-and-Nevis-2009/Ch-21_08-Exempt-Insurance-Companies-Act.pdf",
+      "https://lawcommission.gov.kn/wp-content/documents/Revised-Acts-of-St-Kitts-and-Nevis/Revised-Acts-of-St-Kitts-and-Nevis-2020/Ch-21_10-Financial-Services-Regulatory-Commission-Act.pdf",
+      "https://lawcommission.gov.kn/wp-content/documents/Revised-Edition-Indices/2020-St-Kitts-and-Nevis-Rev-Ed-Index-as-at-31-Dec-2020.pdf",
+      "https://www.sknis.gov.kn/2023/12/13/corporate-income-tax-rate-in-st-kitts-and-nevis-set-at-25-from-january-2024/",
+      "https://www.sknird.com/corporate-income-tax/"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Pure captive insurance company, limited to the risks of its parent and affiliated companies or controlled unaffiliated businesses",
+      "Association captive insurance company, limited to the member organisations of its association and their affiliated companies",
+      "Group captive insurance company, which may insure risks of unaffiliated persons for not more than one-third of its insurance business",
+      "Small captive insurance company, a pure, association or group captive within the EC$4,050,000 premium threshold",
+      "Branch captive insurance company, treated as a pure captive for operations in the State unless the Registrar permits otherwise",
+      "Captive insurance company with segregated accounts",
+      "A captive may not provide personal motor vehicle or homeowner's insurance, and may provide excess workers' compensation insurance to its parent and affiliated companies unless prohibited by the law of the jurisdiction of the transaction"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Non-refundable application fee of EC$1,620 for a captive other than a small captive (section 8(2)(d)), and EC$540 for a small captive (section 9(e)). The Commission's licensing page states the same fees as US$600 / EC$1,620 and US$200 / EC$540. Licence fee for the year of registration is EC$8,100, or US$3,000, for a captive other than a small captive, and EC$2,160, or US$800, for a small captive (section 14 and the licensing page).",
+      "annual_fees": "Renewal fee of EC$8,100 for a captive other than a small captive, and EC$2,160 for a small captive, for each year thereafter (section 14). The Commission's licence-process page states that a licence granted between 1 January and 30 June expires on 31 December of the same year, a licence granted between 1 July and 31 December expires on 30 June of the following year, and licences are then renewed annually.",
+      "premium_tax_rate": "No premium tax is imposed by the Captive Insurance Companies Act. A captive underwriting solely risks outside the State is eligible for income-tax exemption under the Exempt Insurance Companies Act, Chapter 21.08, as provided in section 33. The Federation corporate income tax rate was announced at 25 percent from 1 January 2024."
+    },
+    "annual_filing_requirements": "Before 1 March of each year after its first full year of operations, each captive submits a report of its financial condition, verified by oath of two executive officers, managers or directors (section 20(1)). Reporting uses generally accepted accounting principles unless the Registrar approves statutory accounting principles (section 20(2)). The Registrar prescribes a simplified form for a small captive (section 20(3)). A captive engaged in life or long-term business submits certified financial statements each year. A small captive is not required to submit certified financial statements (section 20(4)). A pure captive may apply to report on a fiscal year-end basis, and the annual report is then due 60 days after fiscal year-end (section 20(5)). Captives are not required to make any annual report except as provided in the Act (section 20(6)). A captive maintains a registered office in the State and appoints a registered agent (section 7). It has at least two directors or managers, and a captive formed to underwrite risks within the State, or within and outside the State, has at least one director or manager resident in the State (section 5). A material change in the business plan is notified within 30 days (section 11(2)). Examinations are governed by section 206 of the Insurance Act, Chapter 21.11 (section 35).",
+    "applicable_legislation": "Captive Insurance Companies Act, Chapter 21.20, Act 12 of 2006, in force 7 September 2006, amended by Act 1 of 2011 and Act 36 of 2011. The Law Commission revised edition shows the law as at 31 December 2017. Definitions, including the State as the Island of St. Christopher, are section 3. The Registrar is section 4. Licensing is sections 7 to 13. Fees are section 14. Capital is section 15. Reports are section 20. Income-tax exemption eligibility is section 33. The Second Schedule records the appointment of Miss Tevince Coker as Registrar by S.R.O. 24/2013; the Commission's current captive pages name the office of the Registrar and do not name a current office-holder. Exempt Insurance Companies Act, Chapter 21.08, Act 14 of 1986, revised edition showing the law as at 31 December 2002, remains listed in the Law Commission's 2020 index and in the First Schedule of the Financial Services Regulatory Commission Act, Chapter 21.10, revised edition showing the law as at 31 December 2020. That First Schedule also lists the Captive Insurance Companies Act. The Financial Services Regulatory Commission, St. Kitts Branch, administers captive insurance companies. Nevis captive and international insurance is administered separately by the Nevis Branch under Nevis legislation and is not this profile.",
+    "captive_administrator": {
+      "name": "Financial Services Regulatory Commission, St. Kitts Branch",
+      "email": "info@fsrc.kn",
+      "phone": "1-869-466-5048",
+      "fax": "1-869-466-5317"
+    },
+    "licensing_speed": null,
+    "regulator": {
+      "name": "Financial Services Regulatory Commission, St. Kitts Branch",
+      "address": "P.O. Box 898, South Independence Square Street, Basseterre, St. Kitts",
+      "website": "https://www.fsrc.kn/insurance/captive-insurance-companies"
     }
   },
   {
