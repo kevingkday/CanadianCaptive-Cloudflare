@@ -669,6 +669,67 @@
     }
   },
   {
+    "slug": "belgium",
+    "name": "Belgium",
+    "summary": "Belgium has no separate captive statute. The National Bank of Belgium authorises an insurance or reinsurance undertaking under the Law of 13 March 2016 on the status and supervision of insurance or reinsurance undertakings. Article 15 defines a verzekeringscaptive as an insurance undertaking owned by a financial undertaking that is not an insurer, reinsurer, or group of insurers or reinsurers, or by a non-financial undertaking, whose purpose is to provide insurance cover exclusively for the risks of the undertaking or undertakings to which it belongs or of one or more other undertakings of its group. A herverzekeringscaptive is defined in the same way for reinsurance. Article 17 requires a licence before the activity starts. Article 18 grants an insurance licence for one or more classes and a reinsurance licence for non-life reinsurance, life reinsurance, or both. Article 33 requires a mutual insurance association, cooperative company, public limited company, European company, or European cooperative company, and a non-life insurer may also be a mutual assistance insurance company. The Justel consolidation updated to 7 August 2026 still prints the absolute floor of the minimum capital requirement in article 189 as EUR 2,500,000 for non-life insurance, including insurance captives, EUR 3,700,000 where any of classes 10 to 15 is covered, EUR 3,700,000 for life insurance, including insurance captives, EUR 3,600,000 for reinsurance, and EUR 1,200,000 for a reinsurance captive. The minimum capital requirement must also lie between 25 and 45 percent of the solvency capital requirement. Article 28 requires the Bank to decide a licence application within six months after a complete file is submitted. The Bank's lists dated 22 December 2026 count 31 licensed reinsurance undertakings and do not mark which of them are captives. The insurance-supervision inbox published by the Bank is insurance.supervision@nbb.be.",
+    "jurisdiction": "Onshore (EU)",
+    "legislation": "Law of 13 March 2016 on the status and supervision of insurance or reinsurance undertakings; no separate captive statute",
+    "legislation_year": 2016,
+    "min_capital": {
+      "How the minimum is set": "Article 37 requires an applicant to show eligible basic own funds covering the absolute floor of the minimum capital requirement in article 189, and the ability to hold eligible own funds covering the solvency capital requirement and eligible basic own funds covering the minimum capital requirement on a continuous basis. Article 189 requires the minimum capital requirement to be calculated clearly, to correspond to eligible basic own funds below which policyholders and beneficiaries would be exposed to an unacceptable level of risk, and to be calibrated to an 85 percent value-at-risk over one year.",
+      "Non-life, including an insurance captive": "Absolute floor of EUR 2,500,000, unless all or some of the risks in classes 10 to 15 of Annex I are covered, in which case the floor is not less than EUR 3,700,000 (article 189, section 1, 4°, a), Justel consolidation updated to 7 August 2026).",
+      "Life, including an insurance captive": "Absolute floor of EUR 3,700,000 (article 189, section 1, 4°, b)).",
+      "Reinsurance undertaking other than a reinsurance captive": "Absolute floor of EUR 3,600,000 (article 189, section 1, 4°, c)).",
+      "Reinsurance captive": "Absolute floor of EUR 1,200,000 (article 189, section 1, 4°, c)).",
+      "Life and non-life together": "The sum of the non-life and life floors for the insurance undertakings referred to in article 223, first paragraph (article 189, section 1, 4°, d)).",
+      "Corridor": "Without prejudice to the absolute floor, the minimum capital requirement may not fall below 25 percent and may not exceed 45 percent of the solvency capital requirement, including any capital add-on (article 189, section 3). The undertaking calculates the minimum capital requirement at least quarterly and notifies the Bank (article 189, section 4)."
+    },
+    "tax_notes": "The Law of 13 March 2016 does not impose a premium tax. The Federal Public Service Finance states that the corporate-tax rate is 25 percent from assessment year 2021 for a taxable period beginning on or after 1 January 2020. Article 175/1 of the Code of miscellaneous duties and taxes, in the Justel text, sets the annual tax on insurance transactions at 9.6 percent, reduced to 4.40 percent for life insurance, death insurance, and certain annuity contracts, with further reduced rates in articles 175/2 and 175/3. Article 176/2, 2°, exempts reinsurance contracts from that tax. The Federal Public Service Finance page on the annual insurance tax states that the programme law of 30 May 2026 raised the base rate from 9.25 percent to 9.60 percent for premiums falling due from 1 July 2026. No captive exemption from corporate tax was found.",
+    "contact_name": "Prudential supervision of insurance and reinsurance companies, National Bank of Belgium",
+    "contact_email": "insurance.supervision@nbb.be",
+    "last_verified": "2027-01-01",
+    "source_urls": [
+      "https://www.ejustice.just.fgov.be/eli/wet/2016/03/13/2016011092/justel",
+      "https://www.nbb.be/en/financial-supervision/supervision-financial-institutions/insurance-and-reinsurance-companies",
+      "https://www.nbb.be/en/financial-supervision/cross-cutting-and-international-aspects/financial-supervision-contact-form",
+      "https://www.nbb.be/nl/financieel-toezicht/nieuws/mededeling-nbb201717-mededeling-betreffende-de-procedures-voor-het-verkrijgen-van-een-vergunning-als",
+      "https://www.nbb.be/doc/cp/nl/vo/circ/pdf/memo_03-17.pdf",
+      "https://www.nbb.be/nl/financieel-toezicht/toezicht-op-de-financiele-instellingen/verzekerings-en-herverzekeringsondernemingen/lijsten/verzekerings-herverzekeringsondernemingen",
+      "https://www.nbb.be/nl/activiteiten/financieel-toezicht-en-afwikkeling/toezicht-op-de-financiele-instellingen/verzekerings-en-herverzekeringsondernemingen/lijsten/verzekerings-herverzekeringsondernemingen/herverzekeringsondernemingen-waaraan-een-vergunning-verleend",
+      "https://financien.belgium.be/nl/ondernemingen/vennootschapsbelasting/aangifte",
+      "https://financien.belgium.be/nl/ondernemingen/overige-belastingen/diverse-taksen/jaarlijkse-taks-verzekeringsverrichtingen",
+      "https://www.ejustice.just.fgov.be/eli/wet/1927/03/02/1927030201/justel",
+      "https://www.ejustice.just.fgov.be/eli/loi/2026/05/30/2026003986/justel"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Insurance captive (verzekeringscaptive), authorised as an insurance undertaking and limited to the risks of the owner or of its group",
+      "Reinsurance captive (herverzekeringscaptive), authorised for non-life reinsurance, life reinsurance, or both",
+      "Mutual insurance association, cooperative company, public limited company, European company, or European cooperative company, and a mutual assistance insurance company for a non-life insurer",
+      "No protected-cell or sponsored-captive regime is stated in the Law of 13 March 2016 provisions reviewed"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "The Law of 13 March 2016 and the National Bank of Belgium licensing communication reviewed do not state an application fee for a licence as an insurance or reinsurance undertaking. Company-formation costs are not set in that law.",
+      "annual_fees": "The National Bank of Belgium recovers the operating costs of prudential supervision from supervised institutions under the royal decree of 17 July 2012. A captive-specific annual euro amount was not published on the Bank pages reviewed.",
+      "premium_tax_rate": "No premium tax is imposed by the Law of 13 March 2016. The annual tax on insurance transactions is 9.6 percent under article 175/1 of the Code of miscellaneous duties and taxes, with reduced rates for specified classes. Reinsurance contracts are exempt under article 176/2, 2°. Corporate tax is 25 percent."
+    },
+    "annual_filing_requirements": "Article 189, section 4, requires the minimum capital requirement to be calculated at least quarterly and the result to be notified to the Bank. Where the 25 percent or 45 percent boundary determines the minimum capital requirement, the undertaking gives the Bank information allowing the reasons to be understood. A standard week-count for the solvency and financial condition report was not extracted from the Justel text in this review.",
+    "applicable_legislation": "Law of 13 March 2016 on the status and supervision of insurance or reinsurance undertakings, published in the Belgian Official Gazette on 23 March 2016. Justel records the consolidated text as updated to 7 August 2026. Captive definitions are article 15, 21° and 22°. The licence requirement is article 17. The scope of a licence is article 18. Legal form is article 33. Own-funds conditions for a licence are article 37. The six-month decision period is article 28. The minimum capital requirement and its absolute floors are article 189. Corporate tax is administered by the Federal Public Service Finance. The annual tax on insurance transactions is the Code of miscellaneous duties and taxes, articles 175/1, 175/2, 175/3 and 176/2. The programme law of 30 May 2026 raised the base insurance-tax rate to 9.6 percent.",
+    "captive_administrator": {
+      "name": "Prudential supervision of insurance and reinsurance companies, National Bank of Belgium",
+      "email": "insurance.supervision@nbb.be",
+      "phone": "+32 2 221 27 31",
+      "fax": null
+    },
+    "licensing_speed": "Article 28 of the Law of 13 March 2016 requires the National Bank of Belgium to decide a licence application within six months after a complete file is submitted. The Bank's March 2017 licensing memorandum states the same six-month period and says the period starts when the Bank has received the information needed to assess the file.",
+    "regulator": {
+      "name": "National Bank of Belgium",
+      "address": "Counters: Boulevard de Berlaimont 18, 1000 Brussels. Postal address: National Bank of Belgium, Boulevard de Berlaimont 14, 1000 Brussels",
+      "website": "https://www.nbb.be/en/financial-supervision/supervision-financial-institutions/insurance-and-reinsurance-companies"
+    }
+  },
+  {
     "name": "Bermuda",
     "slug": "bermuda",
     "jurisdiction": "Offshore",
@@ -1235,6 +1296,68 @@
     ]
   },
   {
+    "slug": "cyprus",
+    "name": "Cyprus",
+    "summary": "Cyprus has no separate captive statute. The Superintendent of Insurance, head of the Insurance Companies Control Service, authorises a Cypriot insurance or reinsurance undertaking under the Law on Insurance and Reinsurance Business and Other Related Issues of 2016, Law 38(I)/2016. The English translation published by the Service defines a captive insurance undertaking as an insurance undertaking owned by a financial undertaking other than an insurer or reinsurer, or a group of insurers or reinsurers, or by a non-financial undertaking, whose purpose is to provide cover exclusively for the risks of the undertaking or undertakings to which it belongs or of the group of which it is a member. A captive reinsurance undertaking is defined in the same way for reinsurance. Section 14 requires prior authorisation. Section 17 requires a Cypriot insurance undertaking to be a limited liability company, with or without shares, and a Cypriot reinsurance undertaking to be a limited liability company with shares. The English translation of section 136 published by the Service sets the absolute floor of the minimum capital requirement at EUR 2,500,000 for non-life insurance, including captive insurance undertakings, EUR 3,700,000 where classes 10 to 15 are covered, EUR 3,700,000 for life insurance, including captive insurance undertakings, EUR 3,600,000 for reinsurance, and EUR 1,200,000 for a captive reinsurance undertaking. The minimum capital requirement must also lie between 25 and 45 percent of the solvency capital requirement. The Service's application guide says the Superintendent must examine a properly completed application within six months. The Service's register of Cyprus undertakings does not mark which licensees are captives. The Service contact page publishes insurance@mof.gov.cy.",
+    "jurisdiction": "Onshore (EU)",
+    "legislation": "Law on Insurance and Reinsurance Business and Other Related Issues of 2016, Law 38(I)/2016, and the Insurance and Reinsurance Business and Other Related Issues Regulations of 2016; no separate captive statute",
+    "legislation_year": 2016,
+    "min_capital": {
+      "How the minimum is set": "Section 135 requires eligible basic own funds covering the minimum capital requirement. Section 136 calibrates the linear calculation to an 85 percent value-at-risk over one year and then sets absolute floors. Without prejudice to those floors, the minimum capital requirement may not fall below 25 percent and may not exceed 45 percent of the solvency capital requirement, including any capital add-on. The figures below are those printed in the English translation of Law 38(I)/2016 published by the Insurance Companies Control Service. The Service lists amending laws through Law 17(I)/2025 on its English amending-laws page, and the Greek amending-laws page also lists Law 140(I)/2026. A replacement of the section 136 euro amounts was not extracted from those amending texts in this review.",
+      "Non-life, including a captive insurance undertaking": "Absolute floor of EUR 2,500,000, unless all or some of the risks in classes 10 to 15 are covered, in which case the floor is not less than EUR 3,700,000 (section 136(1)(d)(i) of the English translation published by the Service).",
+      "Life, including a captive insurance undertaking": "Absolute floor of EUR 3,700,000 (section 136(1)(d)(ii)). The English translation prints Euro 3.700.00.",
+      "Reinsurance undertaking other than a captive reinsurance undertaking": "Absolute floor of EUR 3,600,000 (section 136(1)(d)(iii)).",
+      "Captive reinsurance undertaking": "Absolute floor of EUR 1,200,000 (section 136(1)(d)(iii)).",
+      "Life and non-life together": "The sum of the non-life and life floors for an insurance undertaking referred to in section 75(5) (section 136(1)(d)(iv))."
+    },
+    "tax_notes": "Law 38(I)/2016 does not impose a premium tax. The Tax Department's company income-tax return page states that the corporate tax rate is 15 percent from 2026, after 12.5 percent for 2013 to 2025. The Tax Department's 2026 reform note on the Income Tax (Amendment) Law, Law 244(I)/2025, states that from 1 January 2026 the special minimum tax on life insurance business, a charge of up to 1.5 percent of gross premiums where the ordinary tax was lower, is abolished. The government's tax-reform page states that stamp duties are abolished. No captive-specific corporate-tax rate was found.",
+    "contact_name": "Insurance Companies Control Service",
+    "contact_email": "insurance@mof.gov.cy",
+    "last_verified": "2027-01-01",
+    "source_urls": [
+      "https://www.gov.cy/mof-iccs/",
+      "https://www.gov.cy/mof-iccs/en/contact/",
+      "https://www.gov.cy/mof/en/insurance-companies-control-service/",
+      "https://www.gov.cy/mof-iccs/documents/the-law-on-insurance-and-reinsurance-business-and-other-related-issues-of-2016/",
+      "https://www.gov.cy/media/sites/32/2025/10/2.-L-38_%CE%99_2016-The-Law-on-Insurance-and-Reinsurance-Business.pdf",
+      "https://www.gov.cy/mof-iccs/documents/laws-amending-n-38i-2016/",
+      "https://www.gov.cy/mof-iccs/documents/tropopoiitikoi-nomoi/",
+      "https://www.gov.cy/media/sites/32/2025/10/New-company-applic_.pdf",
+      "https://www.gov.cy/media/sites/32/2025/10/8.-Insurance-and-Reinsurance-Business-Regulations-116-2016.pdf",
+      "https://www.gov.cy/mof-iccs/en/documents/regulated-entities/",
+      "https://www.gov.cy/mof-tax/documents/forologiki-dilosi-eisodimatos-etaireias-t-f-4-aytoergodotoymenoy-me-elegmenoys-logariasmoys-t-f-1/",
+      "https://www.gov.cy/media/sites/167/2026/03/2026-%CE%A6%CE%BF%CF%81%CE%9C%CE%B5%CF%84%CE%B1%CF%81%CF%81%CF%8D%CE%B8%CE%BC%CE%B9%CF%83%CE%B7-%CE%A6%CF%8C%CF%81%CE%BF%CF%82-%CE%95%CE%B9%CF%83%CE%BF%CE%B4%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82.pdf",
+      "https://www.gov.cy/taxreform/forologika-ofeli-gia-epixeiriseis-nomika-proswpa/"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive insurance undertaking, authorised as a Cypriot insurance undertaking and limited to the risks of the owner or of its group",
+      "Captive reinsurance undertaking, authorised as a Cypriot reinsurance undertaking",
+      "Cypriot insurance undertaking formed as a limited liability company with or without shares, and Cypriot reinsurance undertaking formed as a limited liability company with shares",
+      "No protected-cell or sponsored-captive regime is stated in the Law 38(I)/2016 provisions reviewed"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Regulation 10 of the Insurance and Reinsurance Business and Other Related Issues Regulations of 2016, in the English text published by the Service, charges EUR 15,000 to examine an application for life insurance business, EUR 10,000 for non-life insurance business, and EUR 20,000 for reinsurance of life and non-life business. If the Superintendent rejects the application, EUR 2,000 is refunded. An extension to life business is EUR 3,000 and an extension to non-life business is EUR 2,000. A later amendment of those regulation fees was not extracted.",
+      "annual_fees": "Regulation 19 charges an annual supervisory fee with the annual supervisory information: EUR 2,000 where annual gross written premiums or reinsurance premiums do not exceed EUR 2,000,000; EUR 2,500 above EUR 2,000,000 and up to EUR 20,000,000; EUR 4,000 above EUR 20,000,000 and up to EUR 90,000,000; and EUR 7,500 above EUR 90,000,000. Spot checks outside the Service may add travel and accommodation costs not exceeding that fee.",
+      "premium_tax_rate": "No premium tax is imposed by Law 38(I)/2016. Corporate tax is 15 percent from 2026. The former life-insurance minimum tax of up to 1.5 percent of gross premiums is abolished from 1 January 2026. The tax-reform page states that stamp duties are abolished."
+    },
+    "annual_filing_requirements": "Section 136(5) requires the minimum capital requirement to be calculated at least quarterly and the result to be reported to the Superintendent. Section 52 requires an annual public report on solvency and financial condition, approved by the board. Regulation 19 charges the annual supervisory fee when that annual supervisory information is submitted. A current week-count for the solvency and financial condition report, after the transitional timetable in the English translation, was not extracted.",
+    "applicable_legislation": "Law on Insurance and Reinsurance Business and Other Related Issues of 2016, Law 38(I)/2016, published in the Official Gazette on 11 April 2016. The Service publishes an English translation and lists amending laws from Law 88(I)/2017 through Law 17(I)/2025, and the Greek list also includes Law 140(I)/2026. Captive definitions are in section 2 of the English translation. Authorisation is section 14. Legal form is section 17. The minimum capital requirement is sections 135 and 136. The solvency and financial condition report is section 52. Application contents and fees are the Insurance and Reinsurance Business and Other Related Issues Regulations of 2016, including Regulation 3, Regulation 10 and Regulation 19. Corporate tax from 2026 is stated by the Tax Department. The life-insurance minimum-tax abolition is described in the Tax Department note on Law 244(I)/2025.",
+    "captive_administrator": {
+      "name": "Insurance Companies Control Service",
+      "email": "insurance@mof.gov.cy",
+      "phone": "22602990",
+      "fax": null
+    },
+    "licensing_speed": "The Service's application guide states that the Superintendent must examine a properly completed application, including all relevant documentation, within six months from the date of application, and that the assessment period does not begin until the required documents are submitted and the fees are paid.",
+    "regulator": {
+      "name": "Superintendent of Insurance, Insurance Companies Control Service",
+      "address": "29, L. Byron Avenue, 1096 Nicosia, Cyprus",
+      "website": "https://www.gov.cy/mof-iccs/en/contact/"
+    }
+  },
+  {
     "name": "Delaware",
     "slug": "delaware",
     "jurisdiction": "Onshore (USA)",
@@ -1588,6 +1711,69 @@
       "name": "FSM Insurance Board",
       "address": "Varner-Boylan Building No. 1, Suite 2A, Pohn Umpomp Place, Nett, Pohnpei. Mailing address: P.O. Box K-2980, Kolonia, Pohnpei, FM 96941",
       "website": "https://www.fsminsuranceboard.com/"
+    }
+  },
+  {
+    "slug": "finland",
+    "name": "Finland",
+    "summary": "Finland has no separate captive statute. Finanssivalvonta grants a licence to a life, non-life, or reinsurance company under the Insurance Companies Act, vakuutusyhtiölaki 521/2008. Chapter 1, section 3 c defines a vakuutuskytkösyhtiö as an insurance company whose purpose is to insure only the risks of its parent undertaking or of the group to which it belongs. An insurance company owned by an insurance undertaking, an insurance group, or another financial-sector undertaking is not a captive insurance company. Section 4 defines a jälleenvakuutuskytkösyhtiö in the same way for reinsurance, and provides that a reinsurance company is otherwise treated as a non-life insurance company. Chapter 2, section 1 a sets founding capital of at least EUR 3,000,000 for life insurance and for non-life classes 10 to 16, EUR 2,000,000 for other non-life insurance, EUR 3,000,000 for a reinsurance company, and EUR 1,000,000 for a captive reinsurance company. Chapter 11, section 4, as amended by Act 215/2022, sets the absolute floor of the minimum capital requirement at EUR 4,000,000 for a non-life company writing classes 10 to 15 and for a life company, EUR 2,700,000 for other non-life business, EUR 3,900,000 for a reinsurance company, and EUR 1,300,000 for a captive reinsurance company. The minimum capital requirement must also lie between 25 and 45 percent of the solvency capital requirement. Finanssivalvonta must decide a licence application within six months after the application is pending and the documents needed to decide it have been submitted, or within eight months in a joint assessment with another EEA supervisor. The 1 January 2027 fee schedule charges EUR 9,400 for a decision on an insurance-company licence. The supervised-entities list does not publish a captive count. Licence applications are sent to the Registry at kirjaamo@finanssivalvonta.fi.",
+    "jurisdiction": "Onshore (EU)",
+    "legislation": "Vakuutusyhtiölaki (Insurance Companies Act) 521/2008; no separate captive statute",
+    "legislation_year": 2008,
+    "min_capital": {
+      "Founding capital, life and non-life classes 10 to 16": "At least EUR 3,000,000 (Insurance Companies Act, chapter 2, section 1 a). Finanssivalvonta's licensing page refers to that section for the minimum founding capital.",
+      "Founding capital, other non-life insurance": "At least EUR 2,000,000 (chapter 2, section 1 a).",
+      "Founding capital, reinsurance company other than a captive reinsurance company": "At least EUR 3,000,000 (chapter 2, section 1 a).",
+      "Founding capital, captive reinsurance company": "At least EUR 1,000,000 (chapter 2, section 1 a).",
+      "Minimum capital requirement, non-life classes 10 to 15, and life insurance": "Absolute floor of EUR 4,000,000 (chapter 11, section 4, as amended by Act 215/2022).",
+      "Minimum capital requirement, other non-life insurance, including a non-life captive that does not write classes 10 to 15": "Absolute floor of EUR 2,700,000 (chapter 11, section 4).",
+      "Minimum capital requirement, reinsurance company other than a captive reinsurance company": "Absolute floor of EUR 3,900,000 (chapter 11, section 4).",
+      "Minimum capital requirement, captive reinsurance company": "Absolute floor of EUR 1,300,000 (chapter 11, section 4).",
+      "Corridor and calculation": "The minimum capital requirement is at least 25 percent and at most 45 percent of the solvency capital requirement. It is calculated at least quarterly and the result is reported to Finanssivalvonta (chapter 11, sections 4 and 5). The solvency capital requirement is calculated at least annually."
+    },
+    "tax_notes": "The Insurance Companies Act does not impose a premium tax. The Finnish Tax Administration states that the corporate income-tax rate for a limited company is 20 percent in tax year 2026 and 18 percent in tax year 2027. The Tax Administration states that insurance premium tax is 25.5 percent from 1 September 2024 on taxable premiums, including property, business-interruption, and liability insurance, and is declared and paid monthly by the 12th day of the following month. The Ministry of Finance states that a premium based solely on a personal-insurance contract, a credit-insurance contract, a reinsurance contract, or a patient-injury insurance contract is exempt, as are specified transport contracts. A direct captive writing a taxable class for a risk located in Finland is therefore not described here as exempt. No captive exemption from corporate tax was found.",
+    "contact_name": "Registry, Financial Supervisory Authority",
+    "contact_email": "kirjaamo@finanssivalvonta.fi",
+    "last_verified": "2027-01-01",
+    "source_urls": [
+      "https://www.finlex.fi/fi/lainsaadanto/2008/521",
+      "https://www.finanssivalvonta.fi/finanssisektorin-toimijalle/vakuutus/toimiluvat-ja-rekisterointi/vahinko--ja-henkivakuutus/toimilupa/",
+      "https://www.finanssivalvonta.fi/en/about-the-fin-fsa/contact-information/",
+      "https://www.finanssivalvonta.fi/finanssivalvonta/yhteystiedot/",
+      "https://www.finanssivalvonta.fi/finanssisektorin-toimijalle/vakuutus/maksut/",
+      "https://www.finanssivalvonta.fi/globalassets/fi/finanssivalvonta/toimivalta-ja-rahoitus/toiminnan-rahoitus/maksut/toimenpidehinnasto_01_01_2027.pdf",
+      "https://www.finlex.fi/fi/lainsaadanto/2023/1209",
+      "https://www.finanssivalvonta.fi/rekisterit/valvottavaluettelo/",
+      "https://www.vero.fi/yritykset-ja-yhteisot/verot-ja-maksut/osakeyhtio-ja-osuuskunta/tuloverotus/",
+      "https://www.vero.fi/yritykset-ja-yhteisot/yritystoiminta/finanssiala/vakuutusmaksuvero/",
+      "https://vm.fi/verotus/arvonlisaverotus/vakuutusmaksuvero"
+    ],
+    "stats": null,
+    "types_allowed": [
+      "Captive insurance company (vakuutuskytkösyhtiö), licensed as an insurance company and limited to the risks of the parent or of its group",
+      "Captive reinsurance company (jälleenvakuutuskytkösyhtiö), licensed for non-life reinsurance, life reinsurance, or all reinsurance, as requested",
+      "Insurance limited company or mutual insurance company, private or public",
+      "No protected-cell or sponsored-captive regime is stated in the Insurance Companies Act provisions reviewed"
+    ],
+    "regulator_staff_count": null,
+    "fees": {
+      "licensing_incorporation": "Finanssivalvonta's schedule of processing fees effective 1 January 2027 charges EUR 9,400 for a decision on a licence for an insurance company or a special purpose vehicle, product code F6001, plus an hourly charge if handling exceeds 65 hours. Amendment of a licence is EUR 4,700. The licensing page states that a processing fee is charged for the licence decision.",
+      "annual_fees": "Act 1209/2023, section 6, sets the annual supervision fee for a non-life insurance company at a basic fee of EUR 8,220 plus 0.00351 percent of the balance-sheet total multiplied by four, and for a life insurance company at EUR 8,220 plus 0.00351 percent of the balance-sheet total. A reinsurance company is treated as a non-life insurance company unless the Insurance Companies Act provides otherwise. A special purpose vehicle pays a basic fee of EUR 2,740 plus 0.00351 percent of the balance-sheet total. Finanssivalvonta states that supervision fees are scaled so that the amount collected matches the year's budgeted costs.",
+      "premium_tax_rate": "No premium tax is imposed by the Insurance Companies Act. Insurance premium tax is 25.5 percent on taxable premiums, with reinsurance contracts and specified other contracts exempt. Corporate income tax is 18 percent in tax year 2027."
+    },
+    "annual_filing_requirements": "Chapter 11, section 5 requires the solvency capital requirement to be calculated at least annually and the minimum capital requirement at least quarterly, and requires both results to be reported to Finanssivalvonta. Chapter 8 a requires the company to publish a board-approved solvency and financial condition report and to submit it to Finanssivalvonta. The wording in force on 1 January 2027 does not state a week-count in the section text reviewed. An amendment entering into force on 30 January 2027 requires submission within 18 weeks of the end of the financial year. Insurance premium tax, where due, is declared and paid monthly.",
+    "applicable_legislation": "Vakuutusyhtiölaki 521/2008, in force from 1 October 2008. The captive insurance company definition is chapter 1, section 3 c, added by Act 303/2015. The captive reinsurance company definition is chapter 1, section 4. Founding capital is chapter 2, section 1 a. The licence decision period is chapter 2. The minimum capital requirement floors are chapter 11, section 4, amended by Act 215/2022. Solvency II was implemented mainly in the Insurance Companies Act from the beginning of 2016. Supervision fees are Act 1209/2023. Processing fees are Finanssivalvonta's schedule effective 1 January 2027. Corporate tax rates are published by the Finnish Tax Administration. Insurance premium tax is published by the Tax Administration and the Ministry of Finance.",
+    "captive_administrator": {
+      "name": "Registry, Financial Supervisory Authority",
+      "email": "kirjaamo@finanssivalvonta.fi",
+      "phone": "+358 9 183 5339",
+      "fax": null
+    },
+    "licensing_speed": "Finanssivalvonta's licensing page, updated 18 December 2026, states that the Authority must decide whether to grant or refuse a licence within six months after the application becomes pending and the documents and reports needed to decide the matter have been submitted. If a supervisory authority of another EEA state asks Finanssivalvonta to assess the application jointly, the period is eight months. The consolidated Insurance Companies Act states the same periods.",
+    "regulator": {
+      "name": "Finanssivalvonta (Financial Supervisory Authority)",
+      "address": "Snellmaninkatu 6, Helsinki. Postal address: Finanssivalvonta, PL 103, 00101 Helsinki, Finland",
+      "website": "https://www.finanssivalvonta.fi/finanssisektorin-toimijalle/vakuutus/toimiluvat-ja-rekisterointi/vahinko--ja-henkivakuutus/toimilupa/"
     }
   },
   {
